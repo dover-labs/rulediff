@@ -1,0 +1,2959 @@
+{
+  "about": "A founding law and, by a separate act meeting the congress's rule exactly, its entrenchment; a census; a regulation proposed then enacted; an amendment; a higher-rank law over the regulator's parameter, which transfers ownership; the regulator refused when it tries to take it back; snapshots (one exactly at a review date), dated diffs with causes, and oracle queries.",
+  "entries": [
+    {
+      "note": "genesis: a congress (rank 3; entrenchment by 60% of 100 members and 90 days), a central bank and a securities regulator (rank 1; the regulator's board entrenches by 80% of 5 and 30 days), and one census source",
+      "record": {
+        "census_sources": [
+          "dc9eb13143583d8184b733dc60acd06fc42a3e4db8efca0b768fab380abcbbe2"
+        ],
+        "created_at": "2027-02-01T12:00:00Z",
+        "issuers": [
+          {
+            "entrenchment": {
+              "delay": "P90D",
+              "majority_bp": "6000",
+              "members": "100"
+            },
+            "id": "TEST-CN",
+            "instruments": [
+              "LEI"
+            ],
+            "keys": [
+              "ad0739494d8214326e6384185f4ff753706f21d6c309ce4325709b5272b3ff44",
+              "b197207799e2b49ca137ec43f3f5759a8e4edb76e56faaab460504e9f77ec747",
+              "302ae67d6af44b94ca3599c4c271d2bddc28f4a900dc3a116d3d321aea517ce0"
+            ],
+            "name": "Congresso (teste)",
+            "rank": "3",
+            "threshold": "2"
+          },
+          {
+            "id": "TEST-BCB",
+            "instruments": [
+              "RES",
+              "CIRC"
+            ],
+            "keys": [
+              "855e2d719fee2f0bb0b524fbb457ec9ae33694aae964fa4b5dad5300f0347fc8",
+              "9edd4b59865bc9c44d4c42d3678a4e5aa75062a0fb6e60f4575f3c4d6348edd4",
+              "67b1130eff0616573b091c6d590a01ae8e5046ef99f6d7b1187ddc8ac6268574"
+            ],
+            "name": "Banco Central (teste)",
+            "rank": "1",
+            "threshold": "2"
+          },
+          {
+            "entrenchment": {
+              "delay": "P30D",
+              "majority_bp": "8000",
+              "members": "5"
+            },
+            "id": "TEST-CVM",
+            "instruments": [
+              "RES"
+            ],
+            "keys": [
+              "146b6b6e044867028ae9d0627393b0e76f264dfb508083f0a115ac18849d76a0"
+            ],
+            "name": "Comissão de Valores (teste)",
+            "rank": "1",
+            "threshold": "1"
+          }
+        ],
+        "network": "rp:vectors",
+        "schema": "rp.genesis/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "8H0Cg0PdlwY6cXV3bCG3fXdwOpasySL1SxgB4RQXCCbP8gAp81mHgawiJz3ExnEDiNv1zFlOhiRpKG2aEjnwDA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "8g9cRX+JegDQYm2stCylMkyqTTIhmk2xrld4iW2uX+QG/RpYQfdL1pDFqs2Pe2KVZP3wg1LVkmC/x4P2N/ZyCg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "qKbzoC8jippX5vcEA66vjWTJmlADzbcynXFPWUyCrd+LUa24d/F41afTgk9MNFZ+cwotxbR3wMQ0OAOUvOw9DA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "x/zwvh5YLxzcWjELxs/CCILvrDTxoPwbO4dBJBINYcIwwicnlPFgCe7rYSVZP7+a1e7lz745fggTXY8cwkmnDQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:fe1cb49fff6aaa1a42ffb6637f82c7747dbab7f285338df8bb308160887a76e9",
+            "value": "Q7KOp2+LAcufyCLDka0fznoxd9FxXVd0tqxFumT6ZwAflyu0Df3Ejh/JLLqoTWq4fD5G/zBtQspuV7aJErX5Dw=="
+          }
+        ]
+      },
+      "time": "2027-02-01T12:00:00Z"
+    },
+    {
+      "note": "TEST-CN-LEI-1-2027 creates two subject classes and a duty not to share customer data without consent",
+      "record": {
+        "act_id": "TEST-CN-LEI-1-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "100",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "51"
+        },
+        "in_force_from": "2027-02-02T12:01:00Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "1",
+        "ops": [
+          {
+            "class": {
+              "id": "instituicao_financeira",
+              "label": "Instituição financeira",
+              "text": "Any institution the regulator authorizes to operate."
+            },
+            "op": "put_class"
+          },
+          {
+            "class": {
+              "id": "credor_autorizado",
+              "label": "Credor autorizado",
+              "parent": "instituicao_financeira",
+              "text": "An institution authorized to lend."
+            },
+            "op": "put_class"
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "compartilhar_dados_sem_consentimento",
+              "kind": "action",
+              "label": "Compartilhar dados sem consentimento",
+              "text": "Passing a customer's personal data to a third party without the customer's consent."
+            }
+          },
+          {
+            "obligation": {
+              "action": "compartilhar_dados_sem_consentimento",
+              "applies_if": "always",
+              "domain": "privacidade",
+              "evidence": "log",
+              "id": "cn.sigilo",
+              "kind": "must_not",
+              "subject": "instituicao_financeira",
+              "text": "A financial institution does not pass a customer's personal data to a third party without the customer's consent.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          }
+        ],
+        "published_at": "2027-02-01T12:01:00Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "consent-complaints",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-02-01T12:01:00Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Customer data stays with the customer unless the customer consents."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "s4ZrWNPDNI0B9EgUXlfl7xWw0iqRIY05uOgQA16P6m2eMnokb3yOf33OTLKvEApvDsX6J2z2AYHi2o2FJuWaBQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "/JR0taaeVpEqbnIgWz564w3QQVMHzZJwfsO0KIcpO8bq3TkolBtetTOGs8r/4nqZOVzNh8/NI5Q26BItoatBAg=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:01:00Z"
+    },
+    {
+      "note": "TEST-CN-LEI-2-2027 entrenches the duty: exactly 60 of 100 members and exactly 90 days, the least its rule allows",
+      "record": {
+        "act_id": "TEST-CN-LEI-2-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "100",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "60"
+        },
+        "in_force_from": "2027-05-02T12:01:30Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "2",
+        "ops": [
+          {
+            "op": "entrench",
+            "target": {
+              "id": "cn.sigilo",
+              "kind": "obligation"
+            }
+          }
+        ],
+        "published_at": "2027-02-01T12:01:30Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "gJCXD+TJdvGMFU8j6HwmcMJW/Gd35rUhT68jG3RrORDSKsz25iDIY8CIlK+sxd8xeckQYw6A9ZOsRs0+bVUGDg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "Pdq0W4lXb9DjUdXOy5M/rH5lb1B+G/JlRIwonBt4WlksrbYWlQybOmdAgkUJIHQgcIZFYStUPr5sFNvyGJwaDQ=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:01:30Z"
+    },
+    {
+      "note": "the census: 40 authorized lenders and 150 financial institutions",
+      "record": {
+        "at": "2027-02-01T12:02:00Z",
+        "counts": {
+          "credor_autorizado": "40",
+          "instituicao_financeira": "150"
+        },
+        "network": "rp:vectors",
+        "schema": "rp.census/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:69eee9d7e9a661e5559427e2fa24cc9a813b3041dd613c2b0e7dff24df4840d2",
+          "value": "nv48yQoSxTQ/WLYYimODxvDfQl8L6meoMOqArVxEDpztsBzN0htWHyTZ+NijymlTMnvR11898VKJ57E3k8a0DQ=="
+        },
+        "source": "ed25519:69eee9d7e9a661e5559427e2fa24cc9a813b3041dd613c2b0e7dff24df4840d2"
+      },
+      "time": "2027-02-01T12:02:00Z"
+    },
+    {
+      "note": "the credit resolution as a proposal: its report is its impact assessment, and it changes nothing",
+      "record": {
+        "act_id": "TEST-BCB-RES-1-2027",
+        "in_force_from": "2027-02-11T12:03:00Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "1",
+        "ops": [
+          {
+            "op": "put_term",
+            "term": {
+              "id": "concessao_credito",
+              "kind": "activity",
+              "label": "Concessão de crédito",
+              "text": "Granting credit to a customer."
+            }
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "carteira_credito",
+              "kind": "attribute",
+              "label": "Carteira de crédito",
+              "text": "The institution's outstanding credit portfolio, in reais.",
+              "unit": "BRL"
+            }
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "reportar_operacao_credito",
+              "kind": "action",
+              "label": "Reportar operação de crédito",
+              "text": "Filing a report of a credit operation with the supervisor."
+            }
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "manter_politica_risco",
+              "kind": "action",
+              "label": "Manter política de risco de crédito",
+              "text": "Keeping a credit-risk policy adequate to the institution's portfolio."
+            }
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "revisar_modelo_risco",
+              "kind": "action",
+              "label": "Revisar modelo de risco",
+              "text": "Reviewing the credit-risk model."
+            }
+          },
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "limite_reporte_credito",
+              "kind": "amount",
+              "text": "The portfolio from which an institution reports credit operations.",
+              "unit": "BRL",
+              "value": "1000000"
+            }
+          },
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "prazos",
+              "id": "prazo_reporte_credito",
+              "kind": "days",
+              "text": "Days to file a credit-operation report.",
+              "unit": "days",
+              "value": "10"
+            }
+          },
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "governanca",
+              "id": "revisao_modelo_min",
+              "kind": "days",
+              "text": "The shortest interval between model reviews.",
+              "unit": "days",
+              "value": "30"
+            }
+          },
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "governanca",
+              "id": "revisao_modelo_max",
+              "kind": "days",
+              "text": "The longest interval between model reviews.",
+              "unit": "days",
+              "value": "180"
+            }
+          },
+          {
+            "obligation": {
+              "action": "reportar_operacao_credito",
+              "applies_if": {
+                "all": [
+                  {
+                    "activity": "concessao_credito"
+                  },
+                  {
+                    "attr": "carteira_credito",
+                    "op": ">=",
+                    "param": "limite_reporte_credito"
+                  }
+                ]
+              },
+              "deadline": {
+                "within_days": "prazo_reporte_credito"
+              },
+              "domain": "reporte",
+              "evidence": "filing",
+              "id": "bcb.reporte-credito",
+              "kind": "must_report",
+              "subject": "credor_autorizado",
+              "text": "An authorized lender whose portfolio reaches the limit reports each credit operation within the deadline.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          },
+          {
+            "obligation": {
+              "action": "manter_politica_risco",
+              "applies_if": {
+                "activity": "concessao_credito"
+              },
+              "domain": "governanca",
+              "evidence": "control",
+              "id": "bcb.politica-risco",
+              "kind": "must_implement",
+              "subject": "credor_autorizado",
+              "text": "An authorized lender keeps a credit-risk policy adequate to the size and risk of its portfolio.",
+              "tier": "principle"
+            },
+            "op": "put_obligation"
+          },
+          {
+            "obligation": {
+              "action": "revisar_modelo_risco",
+              "applies_if": {
+                "activity": "concessao_credito"
+              },
+              "choice": {
+                "max": "revisao_modelo_max",
+                "min": "revisao_modelo_min"
+              },
+              "domain": "governanca",
+              "evidence": "record",
+              "id": "bcb.revisao-modelo",
+              "kind": "must_do",
+              "subject": "credor_autorizado",
+              "text": "An authorized lender reviews its credit-risk model at an interval it declares, within the bounds.",
+              "tier": "parameterized"
+            },
+            "op": "put_obligation"
+          }
+        ],
+        "published_at": "2027-02-01T12:03:00Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "reports-filed",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-03-07T12:03:00Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Large credit exposures are visible to the supervisor within days."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "Zxd/LKUQObBDxrYOBLQgxi/CQ45Ol4nRNDgSN4DkkVhdnQRUuj6GlCZtqS8bcNAFrJ+edY0fEEJIxGVLqJZWCg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "dEBIlimFuJgTnAhpxhBb4sUB0fXhMCZ2C9Hg+KEPVdKxC39+fu6fcs9d8UBdonWteEVR3ATmcScHuTdvTnpaDQ=="
+          }
+        ],
+        "status": "proposed",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:03:00Z"
+    },
+    {
+      "note": "TEST-BCB-RES-1-2027 enacted, in force in 10 days: terms, four parameters, and three obligations of the three tiers",
+      "record": {
+        "act_id": "TEST-BCB-RES-1-2027",
+        "in_force_from": "2027-02-11T12:04:00Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "1",
+        "ops": [
+          {
+            "op": "put_term",
+            "term": {
+              "id": "concessao_credito",
+              "kind": "activity",
+              "label": "Concessão de crédito",
+              "text": "Granting credit to a customer."
+            }
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "carteira_credito",
+              "kind": "attribute",
+              "label": "Carteira de crédito",
+              "text": "The institution's outstanding credit portfolio, in reais.",
+              "unit": "BRL"
+            }
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "reportar_operacao_credito",
+              "kind": "action",
+              "label": "Reportar operação de crédito",
+              "text": "Filing a report of a credit operation with the supervisor."
+            }
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "manter_politica_risco",
+              "kind": "action",
+              "label": "Manter política de risco de crédito",
+              "text": "Keeping a credit-risk policy adequate to the institution's portfolio."
+            }
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "revisar_modelo_risco",
+              "kind": "action",
+              "label": "Revisar modelo de risco",
+              "text": "Reviewing the credit-risk model."
+            }
+          },
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "limite_reporte_credito",
+              "kind": "amount",
+              "text": "The portfolio from which an institution reports credit operations.",
+              "unit": "BRL",
+              "value": "1000000"
+            }
+          },
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "prazos",
+              "id": "prazo_reporte_credito",
+              "kind": "days",
+              "text": "Days to file a credit-operation report.",
+              "unit": "days",
+              "value": "10"
+            }
+          },
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "governanca",
+              "id": "revisao_modelo_min",
+              "kind": "days",
+              "text": "The shortest interval between model reviews.",
+              "unit": "days",
+              "value": "30"
+            }
+          },
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "governanca",
+              "id": "revisao_modelo_max",
+              "kind": "days",
+              "text": "The longest interval between model reviews.",
+              "unit": "days",
+              "value": "180"
+            }
+          },
+          {
+            "obligation": {
+              "action": "reportar_operacao_credito",
+              "applies_if": {
+                "all": [
+                  {
+                    "activity": "concessao_credito"
+                  },
+                  {
+                    "attr": "carteira_credito",
+                    "op": ">=",
+                    "param": "limite_reporte_credito"
+                  }
+                ]
+              },
+              "deadline": {
+                "within_days": "prazo_reporte_credito"
+              },
+              "domain": "reporte",
+              "evidence": "filing",
+              "id": "bcb.reporte-credito",
+              "kind": "must_report",
+              "subject": "credor_autorizado",
+              "text": "An authorized lender whose portfolio reaches the limit reports each credit operation within the deadline.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          },
+          {
+            "obligation": {
+              "action": "manter_politica_risco",
+              "applies_if": {
+                "activity": "concessao_credito"
+              },
+              "domain": "governanca",
+              "evidence": "control",
+              "id": "bcb.politica-risco",
+              "kind": "must_implement",
+              "subject": "credor_autorizado",
+              "text": "An authorized lender keeps a credit-risk policy adequate to the size and risk of its portfolio.",
+              "tier": "principle"
+            },
+            "op": "put_obligation"
+          },
+          {
+            "obligation": {
+              "action": "revisar_modelo_risco",
+              "applies_if": {
+                "activity": "concessao_credito"
+              },
+              "choice": {
+                "max": "revisao_modelo_max",
+                "min": "revisao_modelo_min"
+              },
+              "domain": "governanca",
+              "evidence": "record",
+              "id": "bcb.revisao-modelo",
+              "kind": "must_do",
+              "subject": "credor_autorizado",
+              "text": "An authorized lender reviews its credit-risk model at an interval it declares, within the bounds.",
+              "tier": "parameterized"
+            },
+            "op": "put_obligation"
+          }
+        ],
+        "published_at": "2027-02-01T12:04:00Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "reports-filed",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-03-07T12:04:00Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Large credit exposures are visible to the supervisor within days."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "U20QvEXyfrBl77XCb/4t19g0H9AeY6xv2AXJ58YqCIt0M+mh6cHJ7kU0Kuu/6gekgOq02sU5V5MvGcgf//ImBQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "e9fZ8Q/3RBYhn5jMtieWaMTk2XMMJ0X4nbfHYJhIdFXqOEgbY/9lH0qJZlbTassqkhBeak5+7Q4umnlwbz6sAQ=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:04:00Z"
+    },
+    {
+      "note": "TEST-BCB-RES-2-2027 raises the limit, shortens the deadline, revokes the principle-tier duty and only rewords the model-review duty",
+      "record": {
+        "act_id": "TEST-BCB-RES-2-2027",
+        "in_force_from": "2027-03-08T12:00:00Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "2",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "limite_reporte_credito",
+              "kind": "amount",
+              "text": "The portfolio from which an institution reports credit operations.",
+              "unit": "BRL",
+              "value": "1500000"
+            }
+          },
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "prazos",
+              "id": "prazo_reporte_credito",
+              "kind": "days",
+              "text": "Days to file a credit-operation report.",
+              "unit": "days",
+              "value": "5"
+            }
+          },
+          {
+            "id": "bcb.politica-risco",
+            "op": "revoke_obligation"
+          },
+          {
+            "obligation": {
+              "action": "revisar_modelo_risco",
+              "applies_if": {
+                "activity": "concessao_credito"
+              },
+              "choice": {
+                "max": "revisao_modelo_max",
+                "min": "revisao_modelo_min"
+              },
+              "domain": "governanca",
+              "evidence": "record",
+              "id": "bcb.revisao-modelo",
+              "kind": "must_do",
+              "subject": "credor_autorizado",
+              "text": "An authorized lender reviews its credit-risk model at a declared interval within the bounds set by this resolution.",
+              "tier": "parameterized"
+            },
+            "op": "put_obligation"
+          }
+        ],
+        "published_at": "2027-03-03T12:00:00Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "reports-filed-large",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-04-06T12:00:00Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Concentrate supervision on larger portfolios, sooner."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "fcvci1PI//7/gaLVSXJvBdzezZ1Ik/NvMaxT+QgXbo0tsspqr3D+eHsmMI2M18A4gbHP/tUkf7HMnCL2o6O9CQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:27fdd2edb2557b5708de7cebc3db3d6c00188d692b757db5c0c9beafe6025dd0",
+            "value": "+mkB4p1aaadX9KKxIZtnWUmaQGX9VuNs5S7HoD2QKkZAN4V+lnbscpAoI0w4ao1SR2X6fXijiWbRABH6MUL7AQ=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-03-03T12:00:00Z"
+    },
+    {
+      "note": "a new census replaces the first: 45 authorized lenders",
+      "record": {
+        "at": "2027-03-03T12:00:30Z",
+        "counts": {
+          "credor_autorizado": "45",
+          "instituicao_financeira": "150"
+        },
+        "network": "rp:vectors",
+        "schema": "rp.census/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:69eee9d7e9a661e5559427e2fa24cc9a813b3041dd613c2b0e7dff24df4840d2",
+          "value": "XTf5dFnx5ZNUwuUbaYhcV61Kek9GEZT878klaYmKQFWW0nZwVZCYflx2YGMGmMVIKpAKfX4K1bwWrBc3wLNkDA=="
+        },
+        "source": "ed25519:69eee9d7e9a661e5559427e2fa24cc9a813b3041dd613c2b0e7dff24df4840d2"
+      },
+      "time": "2027-03-03T12:00:30Z"
+    },
+    {
+      "note": "refused: a census dated before the census it would replace",
+      "record": {
+        "at": "2027-02-01T12:01:40Z",
+        "counts": {
+          "credor_autorizado": "44"
+        },
+        "network": "rp:vectors",
+        "schema": "rp.census/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:69eee9d7e9a661e5559427e2fa24cc9a813b3041dd613c2b0e7dff24df4840d2",
+          "value": "wfFbVrhXO0B5obPjqhyws5G8fAzVzJqejYbtivyS/WbInEMa8dEQ+z0/Lz6u8sQ2BQI8U9AIeWJ4eoGTd9XnCw=="
+        },
+        "source": "ed25519:69eee9d7e9a661e5559427e2fa24cc9a813b3041dd613c2b0e7dff24df4840d2"
+      },
+      "time": "2027-03-03T12:00:31Z"
+    },
+    {
+      "note": "refused: a census dated after the moment it enters the ledger",
+      "record": {
+        "at": "2027-03-03T13:00:00Z",
+        "counts": {
+          "credor_autorizado": "46"
+        },
+        "network": "rp:vectors",
+        "schema": "rp.census/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:69eee9d7e9a661e5559427e2fa24cc9a813b3041dd613c2b0e7dff24df4840d2",
+          "value": "7IIqUQpHEVXeJPbsYmqKVRMicdfwGz5avtY5zSWHRGPtIw1iN2GB3mCvcZp8eCaTRSvLeNW6XTwnvbUdGcknCA=="
+        },
+        "source": "ed25519:69eee9d7e9a661e5559427e2fa24cc9a813b3041dd613c2b0e7dff24df4840d2"
+      },
+      "time": "2027-03-03T12:00:32Z"
+    },
+    {
+      "note": "the congress, which outranks the central bank, sets the regulator's deadline to 7 days by law, and takes ownership of it",
+      "record": {
+        "act_id": "TEST-CN-LEI-3-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "100",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "51"
+        },
+        "in_force_from": "2027-03-13T12:00:00Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "3",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "prazos",
+              "id": "prazo_reporte_credito",
+              "kind": "days",
+              "text": "Days to file a credit-operation report.",
+              "unit": "days",
+              "value": "7"
+            }
+          }
+        ],
+        "published_at": "2027-03-03T12:01:00Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "tpS1Hq73ZyVYh3c8Q7OsuKKfIh3jPuMf1qo5q7BV5JV7ElijT7oYCIQr17lI0cyPLh9LoHQSEqbAzdO9hq80Bg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "61roAsfJVY5N/6ywejJj+3DFNCnU5ngEYKUeG8IWNTZKANqnPmTspSh7/1mCZHybqckb5tewZ8eCSV3aQruxDQ=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-03-03T12:01:00Z"
+    },
+    {
+      "note": "refused (owner): the central bank cannot put back the deadline the law now fixes",
+      "record": {
+        "act_id": "TEST-BCB-RES-3-2027",
+        "in_force_from": "2027-03-24T12:00:00Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "3",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "prazos",
+              "id": "prazo_reporte_credito",
+              "kind": "days",
+              "text": "Days to file a credit-operation report.",
+              "unit": "days",
+              "value": "10"
+            }
+          }
+        ],
+        "published_at": "2027-03-23T12:00:00Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "AjM0O2DSkcz+dm6nv6R99s4RW/ygp/h+0djX0HfmnVEhwjyxqr6Wbn8JE3rdcSXjMDLOsIN5dW0menraP/AzBw=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "AbVbyWqAtdBYcWikasymGFxllAKI49mSnB58LWFu4+ISEgUSP+isxVkKJbSCXARTX0HfkgKbOZ710vvqmPkSAw=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-03-23T12:00:00Z"
+    }
+  ],
+  "expect": {
+    "diffs": [
+      {
+        "changes": [
+          {
+            "causes": [
+              "TEST-BCB-RES-1-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "carteira_credito",
+            "kind": "term",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-BCB-RES-1-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "concessao_credito",
+            "kind": "term",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-BCB-RES-1-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "manter_politica_risco",
+            "kind": "term",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-BCB-RES-1-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "reportar_operacao_credito",
+            "kind": "term",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-BCB-RES-1-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "revisar_modelo_risco",
+            "kind": "term",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-BCB-RES-1-2027",
+              "TEST-BCB-RES-2-2027"
+            ],
+            "change": "created",
+            "domain": "reporte",
+            "fields": [],
+            "id": "limite_reporte_credito",
+            "kind": "parameter",
+            "subjects": [
+              "credor_autorizado"
+            ],
+            "substantive": true,
+            "verb": "FIXA"
+          },
+          {
+            "causes": [
+              "TEST-BCB-RES-1-2027",
+              "TEST-BCB-RES-2-2027",
+              "TEST-CN-LEI-3-2027"
+            ],
+            "change": "created",
+            "domain": "prazos",
+            "fields": [],
+            "id": "prazo_reporte_credito",
+            "kind": "parameter",
+            "subjects": [
+              "credor_autorizado"
+            ],
+            "substantive": true,
+            "verb": "FIXA"
+          },
+          {
+            "causes": [
+              "TEST-BCB-RES-1-2027"
+            ],
+            "change": "created",
+            "domain": "governanca",
+            "fields": [],
+            "id": "revisao_modelo_max",
+            "kind": "parameter",
+            "subjects": [
+              "credor_autorizado"
+            ],
+            "substantive": true,
+            "verb": "FIXA"
+          },
+          {
+            "causes": [
+              "TEST-BCB-RES-1-2027"
+            ],
+            "change": "created",
+            "domain": "governanca",
+            "fields": [],
+            "id": "revisao_modelo_min",
+            "kind": "parameter",
+            "subjects": [
+              "credor_autorizado"
+            ],
+            "substantive": true,
+            "verb": "FIXA"
+          },
+          {
+            "causes": [
+              "TEST-BCB-RES-1-2027"
+            ],
+            "change": "created",
+            "domain": "reporte",
+            "fields": [],
+            "id": "bcb.reporte-credito",
+            "kind": "obligation",
+            "subjects": [
+              "credor_autorizado"
+            ],
+            "substantive": true,
+            "verb": "EXIGE"
+          },
+          {
+            "causes": [
+              "TEST-BCB-RES-1-2027",
+              "TEST-BCB-RES-2-2027"
+            ],
+            "change": "created",
+            "domain": "governanca",
+            "fields": [],
+            "id": "bcb.revisao-modelo",
+            "kind": "obligation",
+            "subjects": [
+              "credor_autorizado"
+            ],
+            "substantive": true,
+            "verb": "EXIGE"
+          },
+          {
+            "causes": [
+              "TEST-CN-LEI-2-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "obligation:cn.sigilo",
+            "kind": "entrenchment",
+            "substantive": true
+          }
+        ],
+        "from": "2027-02-03T12:00:00Z",
+        "to": "2027-05-03T12:00:00Z"
+      },
+      {
+        "changes": [
+          {
+            "causes": [
+              "TEST-BCB-RES-2-2027"
+            ],
+            "change": "changed",
+            "domain": "reporte",
+            "fields": [
+              {
+                "after": "1500000",
+                "before": "1000000",
+                "path": "value"
+              }
+            ],
+            "id": "limite_reporte_credito",
+            "kind": "parameter",
+            "subjects": [
+              "credor_autorizado"
+            ],
+            "substantive": true,
+            "verb": "ELEVA"
+          },
+          {
+            "causes": [
+              "TEST-BCB-RES-2-2027",
+              "TEST-CN-LEI-3-2027"
+            ],
+            "change": "changed",
+            "domain": "prazos",
+            "fields": [
+              {
+                "after": "TEST-CN",
+                "before": "TEST-BCB",
+                "path": "owner"
+              },
+              {
+                "after": "7",
+                "before": "10",
+                "path": "value"
+              }
+            ],
+            "id": "prazo_reporte_credito",
+            "kind": "parameter",
+            "subjects": [
+              "credor_autorizado"
+            ],
+            "substantive": true,
+            "verb": "ANTECIPA"
+          },
+          {
+            "causes": [
+              "TEST-BCB-RES-2-2027"
+            ],
+            "change": "revoked",
+            "domain": "governanca",
+            "fields": [],
+            "id": "bcb.politica-risco",
+            "kind": "obligation",
+            "subjects": [
+              "credor_autorizado"
+            ],
+            "substantive": true,
+            "verb": "REVOGA"
+          },
+          {
+            "causes": [
+              "TEST-BCB-RES-2-2027"
+            ],
+            "change": "changed",
+            "fields": [
+              {
+                "after": "An authorized lender reviews its credit-risk model at a declared interval within the bounds set by this resolution.",
+                "before": "An authorized lender reviews its credit-risk model at an interval it declares, within the bounds.",
+                "path": "text"
+              }
+            ],
+            "id": "bcb.revisao-modelo",
+            "kind": "obligation",
+            "substantive": false
+          }
+        ],
+        "from": "2027-02-12T12:00:00Z",
+        "to": "2027-03-14T12:00:00Z"
+      }
+    ],
+    "entries": [
+      {
+        "accepted": true,
+        "outputs": []
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:a05a2e8716efa9837becf5727688aa731c406b770ead0919183fc59ed8a6f5e4",
+            "act_id": "TEST-CN-LEI-1-2027",
+            "changes": [
+              {
+                "change": "created",
+                "fields": [],
+                "id": "compartilhar_dados_sem_consentimento",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "credor_autorizado",
+                "kind": "class",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "instituicao_financeira",
+                "kind": "class",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "domain": "privacidade",
+                "fields": [],
+                "id": "cn.sigilo",
+                "kind": "obligation",
+                "subjects": [
+                  "instituicao_financeira"
+                ],
+                "substantive": true,
+                "verb": "VEDA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-02-02T12:01:00Z",
+            "lapses": [],
+            "name": "TEST-CN-LEI-1-2027: VEDA PRIVACIDADE E DADOS (INSTITUICAO FINANCEIRA)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:29abc0aa184ddac83e1c551b6dd6a82b174a9558575b66c81cd182f26a089ac6",
+            "act_id": "TEST-CN-LEI-2-2027",
+            "changes": [
+              {
+                "change": "created",
+                "fields": [],
+                "id": "obligation:cn.sigilo",
+                "kind": "entrenchment",
+                "substantive": true
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-05-02T12:01:30Z",
+            "lapses": [],
+            "name": "TEST-CN-LEI-2-2027: ESTRUTURAL",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "outputs": []
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:d184436ca9641f88d744d5e6df73659de06b0b478eeb9d77b7f30ab979db5e0f",
+            "act_id": "TEST-BCB-RES-1-2027",
+            "changes": [
+              {
+                "change": "created",
+                "fields": [],
+                "id": "carteira_credito",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "concessao_credito",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "manter_politica_risco",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "reportar_operacao_credito",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "revisar_modelo_risco",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "limite_reporte_credito",
+                "kind": "parameter",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "FIXA"
+              },
+              {
+                "change": "created",
+                "domain": "prazos",
+                "fields": [],
+                "id": "prazo_reporte_credito",
+                "kind": "parameter",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "FIXA"
+              },
+              {
+                "change": "created",
+                "domain": "governanca",
+                "fields": [],
+                "id": "revisao_modelo_max",
+                "kind": "parameter",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "FIXA"
+              },
+              {
+                "change": "created",
+                "domain": "governanca",
+                "fields": [],
+                "id": "revisao_modelo_min",
+                "kind": "parameter",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "FIXA"
+              },
+              {
+                "change": "created",
+                "domain": "governanca",
+                "fields": [],
+                "id": "bcb.politica-risco",
+                "kind": "obligation",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              },
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "bcb.reporte-credito",
+                "kind": "obligation",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              },
+              {
+                "change": "created",
+                "domain": "governanca",
+                "fields": [],
+                "id": "bcb.revisao-modelo",
+                "kind": "obligation",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-02-11T12:03:00Z",
+            "lapses": [],
+            "name": "TEST-BCB-RES-1-2027: FIXA GOVERNANÇA E PESSOAS (CREDOR AUTORIZADO); EXIGE GOVERNANÇA E PESSOAS (CREDOR AUTORIZADO); EXIGE REPORTE REGULATÓRIO (CREDOR AUTORIZADO); FIXA PRAZOS (CREDOR AUTORIZADO); FIXA REPORTE REGULATÓRIO (CREDOR AUTORIZADO)",
+            "schema": "rp.report/1",
+            "status": "proposed"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:d8db378484303229152406b3af07f1a80517deae6aae2eb43a45cc64e7b5dcca",
+            "act_id": "TEST-BCB-RES-1-2027",
+            "changes": [
+              {
+                "change": "created",
+                "fields": [],
+                "id": "carteira_credito",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "concessao_credito",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "manter_politica_risco",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "reportar_operacao_credito",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "revisar_modelo_risco",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "limite_reporte_credito",
+                "kind": "parameter",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "FIXA"
+              },
+              {
+                "change": "created",
+                "domain": "prazos",
+                "fields": [],
+                "id": "prazo_reporte_credito",
+                "kind": "parameter",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "FIXA"
+              },
+              {
+                "change": "created",
+                "domain": "governanca",
+                "fields": [],
+                "id": "revisao_modelo_max",
+                "kind": "parameter",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "FIXA"
+              },
+              {
+                "change": "created",
+                "domain": "governanca",
+                "fields": [],
+                "id": "revisao_modelo_min",
+                "kind": "parameter",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "FIXA"
+              },
+              {
+                "change": "created",
+                "domain": "governanca",
+                "fields": [],
+                "id": "bcb.politica-risco",
+                "kind": "obligation",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              },
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "bcb.reporte-credito",
+                "kind": "obligation",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              },
+              {
+                "change": "created",
+                "domain": "governanca",
+                "fields": [],
+                "id": "bcb.revisao-modelo",
+                "kind": "obligation",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-02-11T12:04:00Z",
+            "lapses": [],
+            "name": "TEST-BCB-RES-1-2027: FIXA GOVERNANÇA E PESSOAS (CREDOR AUTORIZADO); EXIGE GOVERNANÇA E PESSOAS (CREDOR AUTORIZADO); EXIGE REPORTE REGULATÓRIO (CREDOR AUTORIZADO); FIXA PRAZOS (CREDOR AUTORIZADO); FIXA REPORTE REGULATÓRIO (CREDOR AUTORIZADO)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:2338a3c88ba8a5b7719db8dea1020433d698d0ae8c012945b120b4b69aa6d1c8",
+            "act_id": "TEST-BCB-RES-2-2027",
+            "changes": [
+              {
+                "change": "changed",
+                "domain": "reporte",
+                "fields": [
+                  {
+                    "after": "1500000",
+                    "before": "1000000",
+                    "path": "value"
+                  }
+                ],
+                "id": "limite_reporte_credito",
+                "kind": "parameter",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "ELEVA"
+              },
+              {
+                "change": "changed",
+                "domain": "prazos",
+                "fields": [
+                  {
+                    "after": "5",
+                    "before": "10",
+                    "path": "value"
+                  }
+                ],
+                "id": "prazo_reporte_credito",
+                "kind": "parameter",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "ANTECIPA"
+              },
+              {
+                "change": "revoked",
+                "domain": "governanca",
+                "fields": [],
+                "id": "bcb.politica-risco",
+                "kind": "obligation",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "REVOGA"
+              },
+              {
+                "change": "changed",
+                "fields": [
+                  {
+                    "after": "An authorized lender reviews its credit-risk model at a declared interval within the bounds set by this resolution.",
+                    "before": "An authorized lender reviews its credit-risk model at an interval it declares, within the bounds.",
+                    "path": "text"
+                  }
+                ],
+                "id": "bcb.revisao-modelo",
+                "kind": "obligation",
+                "substantive": false
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-03-08T12:00:00Z",
+            "lapses": [],
+            "name": "TEST-BCB-RES-2-2027: ANTECIPA PRAZOS (CREDOR AUTORIZADO); ELEVA REPORTE REGULATÓRIO (CREDOR AUTORIZADO); REVOGA GOVERNANÇA E PESSOAS (CREDOR AUTORIZADO)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "outputs": []
+      },
+      {
+        "accepted": false,
+        "outputs": [],
+        "reason": "at is before the current census's"
+      },
+      {
+        "accepted": false,
+        "outputs": [],
+        "reason": "at is after the entry's time"
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:58621d8022f4601f808121c7b66f29c4d6a874a3fdfe3d36f201d0f1baf9107f",
+            "act_id": "TEST-CN-LEI-3-2027",
+            "changes": [
+              {
+                "change": "changed",
+                "domain": "prazos",
+                "fields": [
+                  {
+                    "after": "TEST-CN",
+                    "before": "TEST-BCB",
+                    "path": "owner"
+                  },
+                  {
+                    "after": "7",
+                    "before": "5",
+                    "path": "value"
+                  }
+                ],
+                "id": "prazo_reporte_credito",
+                "kind": "parameter",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "PRORROGA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-03-13T12:00:00Z",
+            "lapses": [],
+            "name": "TEST-CN-LEI-3-2027: PRORROGA PRAZOS (CREDOR AUTORIZADO)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "owner",
+            "detail": "parameter:prazo_reporte_credito belongs to TEST-CN, which TEST-BCB does not outrank",
+            "path": "ops[0]"
+          }
+        ],
+        "outputs": [],
+        "reason": "owner at ops[0]: parameter:prazo_reporte_credito belongs to TEST-CN, which TEST-BCB does not outrank"
+      }
+    ],
+    "queries": [
+      {
+        "answer": {
+          "applicable": [
+            {
+              "obligation": {
+                "action": "manter_politica_risco",
+                "applies_if": {
+                  "activity": "concessao_credito"
+                },
+                "domain": "governanca",
+                "evidence": "control",
+                "id": "bcb.politica-risco",
+                "kind": "must_implement",
+                "subject": "credor_autorizado",
+                "text": "An authorized lender keeps a credit-risk policy adequate to the size and risk of its portfolio.",
+                "tier": "principle"
+              },
+              "parameters": {}
+            },
+            {
+              "obligation": {
+                "action": "reportar_operacao_credito",
+                "applies_if": {
+                  "all": [
+                    {
+                      "activity": "concessao_credito"
+                    },
+                    {
+                      "attr": "carteira_credito",
+                      "op": ">=",
+                      "param": "limite_reporte_credito"
+                    }
+                  ]
+                },
+                "deadline": {
+                  "within_days": "prazo_reporte_credito"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "bcb.reporte-credito",
+                "kind": "must_report",
+                "subject": "credor_autorizado",
+                "text": "An authorized lender whose portfolio reaches the limit reports each credit operation within the deadline.",
+                "tier": "executable"
+              },
+              "parameters": {
+                "limite_reporte_credito": "1000000",
+                "prazo_reporte_credito": "10"
+              }
+            },
+            {
+              "obligation": {
+                "action": "revisar_modelo_risco",
+                "applies_if": {
+                  "activity": "concessao_credito"
+                },
+                "choice": {
+                  "max": "revisao_modelo_max",
+                  "min": "revisao_modelo_min"
+                },
+                "domain": "governanca",
+                "evidence": "record",
+                "id": "bcb.revisao-modelo",
+                "kind": "must_do",
+                "subject": "credor_autorizado",
+                "text": "An authorized lender reviews its credit-risk model at an interval it declares, within the bounds.",
+                "tier": "parameterized"
+              },
+              "parameters": {
+                "revisao_modelo_max": "180",
+                "revisao_modelo_min": "30"
+              }
+            },
+            {
+              "obligation": {
+                "action": "compartilhar_dados_sem_consentimento",
+                "applies_if": "always",
+                "domain": "privacidade",
+                "evidence": "log",
+                "id": "cn.sigilo",
+                "kind": "must_not",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution does not pass a customer's personal data to a third party without the customer's consent.",
+                "tier": "executable"
+              },
+              "parameters": {}
+            }
+          ],
+          "as_of": "2027-03-03T12:01:00Z",
+          "at": "2027-02-12T12:00:00Z",
+          "final": true,
+          "set_aside": [],
+          "snapshot_digest": "sha256:197b33256416bf016096154d6a61cd9a9b4a368d42cadb567b50f095e52f6c40",
+          "undetermined": []
+        },
+        "query": {
+          "activities": [
+            "concessao_credito"
+          ],
+          "at": "2027-02-12T12:00:00Z",
+          "attrs": {
+            "carteira_credito": "1200000"
+          },
+          "class": "credor_autorizado"
+        }
+      },
+      {
+        "answer": {
+          "applicable": [
+            {
+              "obligation": {
+                "action": "revisar_modelo_risco",
+                "applies_if": {
+                  "activity": "concessao_credito"
+                },
+                "choice": {
+                  "max": "revisao_modelo_max",
+                  "min": "revisao_modelo_min"
+                },
+                "domain": "governanca",
+                "evidence": "record",
+                "id": "bcb.revisao-modelo",
+                "kind": "must_do",
+                "subject": "credor_autorizado",
+                "text": "An authorized lender reviews its credit-risk model at a declared interval within the bounds set by this resolution.",
+                "tier": "parameterized"
+              },
+              "parameters": {
+                "revisao_modelo_max": "180",
+                "revisao_modelo_min": "30"
+              }
+            },
+            {
+              "obligation": {
+                "action": "compartilhar_dados_sem_consentimento",
+                "applies_if": "always",
+                "domain": "privacidade",
+                "evidence": "log",
+                "id": "cn.sigilo",
+                "kind": "must_not",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution does not pass a customer's personal data to a third party without the customer's consent.",
+                "tier": "executable"
+              },
+              "parameters": {}
+            }
+          ],
+          "as_of": "2027-03-03T12:01:00Z",
+          "at": "2027-03-14T12:00:00Z",
+          "final": false,
+          "set_aside": [],
+          "snapshot_digest": "sha256:67ef792972ec27d6c917176372a748623021dee74400256f2bfa69465159cbac",
+          "undetermined": []
+        },
+        "query": {
+          "activities": [
+            "concessao_credito"
+          ],
+          "at": "2027-03-14T12:00:00Z",
+          "attrs": {
+            "carteira_credito": "1200000"
+          },
+          "class": "credor_autorizado"
+        }
+      },
+      {
+        "answer": {
+          "applicable": [
+            {
+              "obligation": {
+                "action": "revisar_modelo_risco",
+                "applies_if": {
+                  "activity": "concessao_credito"
+                },
+                "choice": {
+                  "max": "revisao_modelo_max",
+                  "min": "revisao_modelo_min"
+                },
+                "domain": "governanca",
+                "evidence": "record",
+                "id": "bcb.revisao-modelo",
+                "kind": "must_do",
+                "subject": "credor_autorizado",
+                "text": "An authorized lender reviews its credit-risk model at a declared interval within the bounds set by this resolution.",
+                "tier": "parameterized"
+              },
+              "parameters": {
+                "revisao_modelo_max": "180",
+                "revisao_modelo_min": "30"
+              }
+            },
+            {
+              "obligation": {
+                "action": "compartilhar_dados_sem_consentimento",
+                "applies_if": "always",
+                "domain": "privacidade",
+                "evidence": "log",
+                "id": "cn.sigilo",
+                "kind": "must_not",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution does not pass a customer's personal data to a third party without the customer's consent.",
+                "tier": "executable"
+              },
+              "parameters": {}
+            }
+          ],
+          "as_of": "2027-03-03T12:01:00Z",
+          "at": "2027-03-14T12:00:00Z",
+          "final": false,
+          "set_aside": [],
+          "snapshot_digest": "sha256:67ef792972ec27d6c917176372a748623021dee74400256f2bfa69465159cbac",
+          "undetermined": [
+            {
+              "missing": [
+                "carteira_credito"
+              ],
+              "obligation_id": "bcb.reporte-credito"
+            }
+          ]
+        },
+        "query": {
+          "activities": [
+            "concessao_credito"
+          ],
+          "at": "2027-03-14T12:00:00Z",
+          "attrs": {},
+          "class": "credor_autorizado"
+        }
+      },
+      {
+        "answer": {
+          "applicable": [
+            {
+              "obligation": {
+                "action": "compartilhar_dados_sem_consentimento",
+                "applies_if": "always",
+                "domain": "privacidade",
+                "evidence": "log",
+                "id": "cn.sigilo",
+                "kind": "must_not",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution does not pass a customer's personal data to a third party without the customer's consent.",
+                "tier": "executable"
+              },
+              "parameters": {}
+            }
+          ],
+          "as_of": "2027-03-03T12:01:00Z",
+          "at": "2027-03-14T12:00:00Z",
+          "final": false,
+          "set_aside": [],
+          "snapshot_digest": "sha256:67ef792972ec27d6c917176372a748623021dee74400256f2bfa69465159cbac",
+          "undetermined": []
+        },
+        "query": {
+          "activities": [],
+          "at": "2027-03-14T12:00:00Z",
+          "attrs": {},
+          "class": "instituicao_financeira"
+        }
+      },
+      {
+        "answer": {
+          "applicable": [
+            {
+              "obligation": {
+                "action": "manter_politica_risco",
+                "applies_if": {
+                  "activity": "concessao_credito"
+                },
+                "domain": "governanca",
+                "evidence": "control",
+                "id": "bcb.politica-risco",
+                "kind": "must_implement",
+                "subject": "credor_autorizado",
+                "text": "An authorized lender keeps a credit-risk policy adequate to the size and risk of its portfolio.",
+                "tier": "principle"
+              },
+              "parameters": {}
+            },
+            {
+              "obligation": {
+                "action": "reportar_operacao_credito",
+                "applies_if": {
+                  "all": [
+                    {
+                      "activity": "concessao_credito"
+                    },
+                    {
+                      "attr": "carteira_credito",
+                      "op": ">=",
+                      "param": "limite_reporte_credito"
+                    }
+                  ]
+                },
+                "deadline": {
+                  "within_days": "prazo_reporte_credito"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "bcb.reporte-credito",
+                "kind": "must_report",
+                "subject": "credor_autorizado",
+                "text": "An authorized lender whose portfolio reaches the limit reports each credit operation within the deadline.",
+                "tier": "executable"
+              },
+              "parameters": {
+                "limite_reporte_credito": "1000000",
+                "prazo_reporte_credito": "10"
+              }
+            },
+            {
+              "obligation": {
+                "action": "revisar_modelo_risco",
+                "applies_if": {
+                  "activity": "concessao_credito"
+                },
+                "choice": {
+                  "max": "revisao_modelo_max",
+                  "min": "revisao_modelo_min"
+                },
+                "domain": "governanca",
+                "evidence": "record",
+                "id": "bcb.revisao-modelo",
+                "kind": "must_do",
+                "subject": "credor_autorizado",
+                "text": "An authorized lender reviews its credit-risk model at an interval it declares, within the bounds.",
+                "tier": "parameterized"
+              },
+              "parameters": {
+                "revisao_modelo_max": "180",
+                "revisao_modelo_min": "30"
+              }
+            },
+            {
+              "obligation": {
+                "action": "compartilhar_dados_sem_consentimento",
+                "applies_if": "always",
+                "domain": "privacidade",
+                "evidence": "log",
+                "id": "cn.sigilo",
+                "kind": "must_not",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution does not pass a customer's personal data to a third party without the customer's consent.",
+                "tier": "executable"
+              },
+              "parameters": {}
+            }
+          ],
+          "as_of": "2027-03-03T12:01:00Z",
+          "at": "2027-03-03T12:01:00Z",
+          "final": true,
+          "set_aside": [],
+          "snapshot_digest": "sha256:1739061ec7eec7393e42ad0dad8ddfe0f6992c2ad3e14a7909ec1f94dc7e99e3",
+          "undetermined": []
+        },
+        "query": {
+          "activities": [
+            "concessao_credito"
+          ],
+          "at": "2027-03-03T12:01:00Z",
+          "attrs": {
+            "carteira_credito": "1200000"
+          },
+          "class": "credor_autorizado"
+        }
+      }
+    ],
+    "snapshots": [
+      {
+        "at": "2027-02-03T12:00:00Z",
+        "snapshot": {
+          "at": "2027-02-03T12:00:00Z",
+          "classes": {
+            "credor_autorizado": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "credor_autorizado",
+                "label": "Credor autorizado",
+                "parent": "instituicao_financeira",
+                "text": "An institution authorized to lend."
+              },
+              "owner": "TEST-CN"
+            },
+            "instituicao_financeira": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "instituicao_financeira",
+                "label": "Instituição financeira",
+                "text": "Any institution the regulator authorizes to operate."
+              },
+              "owner": "TEST-CN"
+            }
+          },
+          "digest": "sha256:022d1ae7006b0eff6f4c3c213e3b0b2367521f920082c3e9a18651907143256d",
+          "entrenched": [],
+          "excepted": {},
+          "lapsed": [],
+          "obligations": {
+            "cn.sigilo": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "action": "compartilhar_dados_sem_consentimento",
+                "applies_if": "always",
+                "domain": "privacidade",
+                "evidence": "log",
+                "id": "cn.sigilo",
+                "kind": "must_not",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution does not pass a customer's personal data to a third party without the customer's consent.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            }
+          },
+          "parameters": {},
+          "purposes_due": [],
+          "terms": {
+            "compartilhar_dados_sem_consentimento": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "compartilhar_dados_sem_consentimento",
+                "kind": "action",
+                "label": "Compartilhar dados sem consentimento",
+                "text": "Passing a customer's personal data to a third party without the customer's consent."
+              },
+              "owner": "TEST-CN"
+            }
+          }
+        }
+      },
+      {
+        "at": "2027-02-12T12:00:00Z",
+        "snapshot": {
+          "at": "2027-02-12T12:00:00Z",
+          "classes": {
+            "credor_autorizado": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "credor_autorizado",
+                "label": "Credor autorizado",
+                "parent": "instituicao_financeira",
+                "text": "An institution authorized to lend."
+              },
+              "owner": "TEST-CN"
+            },
+            "instituicao_financeira": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "instituicao_financeira",
+                "label": "Instituição financeira",
+                "text": "Any institution the regulator authorizes to operate."
+              },
+              "owner": "TEST-CN"
+            }
+          },
+          "digest": "sha256:197b33256416bf016096154d6a61cd9a9b4a368d42cadb567b50f095e52f6c40",
+          "entrenched": [],
+          "excepted": {},
+          "lapsed": [],
+          "obligations": {
+            "bcb.politica-risco": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "action": "manter_politica_risco",
+                "applies_if": {
+                  "activity": "concessao_credito"
+                },
+                "domain": "governanca",
+                "evidence": "control",
+                "id": "bcb.politica-risco",
+                "kind": "must_implement",
+                "subject": "credor_autorizado",
+                "text": "An authorized lender keeps a credit-risk policy adequate to the size and risk of its portfolio.",
+                "tier": "principle"
+              },
+              "owner": "TEST-BCB"
+            },
+            "bcb.reporte-credito": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "action": "reportar_operacao_credito",
+                "applies_if": {
+                  "all": [
+                    {
+                      "activity": "concessao_credito"
+                    },
+                    {
+                      "attr": "carteira_credito",
+                      "op": ">=",
+                      "param": "limite_reporte_credito"
+                    }
+                  ]
+                },
+                "deadline": {
+                  "within_days": "prazo_reporte_credito"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "bcb.reporte-credito",
+                "kind": "must_report",
+                "subject": "credor_autorizado",
+                "text": "An authorized lender whose portfolio reaches the limit reports each credit operation within the deadline.",
+                "tier": "executable"
+              },
+              "owner": "TEST-BCB"
+            },
+            "bcb.revisao-modelo": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "action": "revisar_modelo_risco",
+                "applies_if": {
+                  "activity": "concessao_credito"
+                },
+                "choice": {
+                  "max": "revisao_modelo_max",
+                  "min": "revisao_modelo_min"
+                },
+                "domain": "governanca",
+                "evidence": "record",
+                "id": "bcb.revisao-modelo",
+                "kind": "must_do",
+                "subject": "credor_autorizado",
+                "text": "An authorized lender reviews its credit-risk model at an interval it declares, within the bounds.",
+                "tier": "parameterized"
+              },
+              "owner": "TEST-BCB"
+            },
+            "cn.sigilo": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "action": "compartilhar_dados_sem_consentimento",
+                "applies_if": "always",
+                "domain": "privacidade",
+                "evidence": "log",
+                "id": "cn.sigilo",
+                "kind": "must_not",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution does not pass a customer's personal data to a third party without the customer's consent.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            }
+          },
+          "parameters": {
+            "limite_reporte_credito": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "limite_reporte_credito",
+                "kind": "amount",
+                "text": "The portfolio from which an institution reports credit operations.",
+                "unit": "BRL",
+                "value": "1000000"
+              },
+              "owner": "TEST-BCB"
+            },
+            "prazo_reporte_credito": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "prazos",
+                "id": "prazo_reporte_credito",
+                "kind": "days",
+                "text": "Days to file a credit-operation report.",
+                "unit": "days",
+                "value": "10"
+              },
+              "owner": "TEST-BCB"
+            },
+            "revisao_modelo_max": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "governanca",
+                "id": "revisao_modelo_max",
+                "kind": "days",
+                "text": "The longest interval between model reviews.",
+                "unit": "days",
+                "value": "180"
+              },
+              "owner": "TEST-BCB"
+            },
+            "revisao_modelo_min": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "governanca",
+                "id": "revisao_modelo_min",
+                "kind": "days",
+                "text": "The shortest interval between model reviews.",
+                "unit": "days",
+                "value": "30"
+              },
+              "owner": "TEST-BCB"
+            }
+          },
+          "purposes_due": [],
+          "terms": {
+            "carteira_credito": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "id": "carteira_credito",
+                "kind": "attribute",
+                "label": "Carteira de crédito",
+                "text": "The institution's outstanding credit portfolio, in reais.",
+                "unit": "BRL"
+              },
+              "owner": "TEST-BCB"
+            },
+            "compartilhar_dados_sem_consentimento": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "compartilhar_dados_sem_consentimento",
+                "kind": "action",
+                "label": "Compartilhar dados sem consentimento",
+                "text": "Passing a customer's personal data to a third party without the customer's consent."
+              },
+              "owner": "TEST-CN"
+            },
+            "concessao_credito": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "id": "concessao_credito",
+                "kind": "activity",
+                "label": "Concessão de crédito",
+                "text": "Granting credit to a customer."
+              },
+              "owner": "TEST-BCB"
+            },
+            "manter_politica_risco": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "id": "manter_politica_risco",
+                "kind": "action",
+                "label": "Manter política de risco de crédito",
+                "text": "Keeping a credit-risk policy adequate to the institution's portfolio."
+              },
+              "owner": "TEST-BCB"
+            },
+            "reportar_operacao_credito": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "id": "reportar_operacao_credito",
+                "kind": "action",
+                "label": "Reportar operação de crédito",
+                "text": "Filing a report of a credit operation with the supervisor."
+              },
+              "owner": "TEST-BCB"
+            },
+            "revisar_modelo_risco": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "id": "revisar_modelo_risco",
+                "kind": "action",
+                "label": "Revisar modelo de risco",
+                "text": "Reviewing the credit-risk model."
+              },
+              "owner": "TEST-BCB"
+            }
+          }
+        }
+      },
+      {
+        "at": "2027-03-14T12:00:00Z",
+        "snapshot": {
+          "at": "2027-03-14T12:00:00Z",
+          "classes": {
+            "credor_autorizado": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "credor_autorizado",
+                "label": "Credor autorizado",
+                "parent": "instituicao_financeira",
+                "text": "An institution authorized to lend."
+              },
+              "owner": "TEST-CN"
+            },
+            "instituicao_financeira": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "instituicao_financeira",
+                "label": "Instituição financeira",
+                "text": "Any institution the regulator authorizes to operate."
+              },
+              "owner": "TEST-CN"
+            }
+          },
+          "digest": "sha256:67ef792972ec27d6c917176372a748623021dee74400256f2bfa69465159cbac",
+          "entrenched": [],
+          "excepted": {},
+          "lapsed": [],
+          "obligations": {
+            "bcb.reporte-credito": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "action": "reportar_operacao_credito",
+                "applies_if": {
+                  "all": [
+                    {
+                      "activity": "concessao_credito"
+                    },
+                    {
+                      "attr": "carteira_credito",
+                      "op": ">=",
+                      "param": "limite_reporte_credito"
+                    }
+                  ]
+                },
+                "deadline": {
+                  "within_days": "prazo_reporte_credito"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "bcb.reporte-credito",
+                "kind": "must_report",
+                "subject": "credor_autorizado",
+                "text": "An authorized lender whose portfolio reaches the limit reports each credit operation within the deadline.",
+                "tier": "executable"
+              },
+              "owner": "TEST-BCB"
+            },
+            "bcb.revisao-modelo": {
+              "act": "TEST-BCB-RES-2-2027",
+              "object": {
+                "action": "revisar_modelo_risco",
+                "applies_if": {
+                  "activity": "concessao_credito"
+                },
+                "choice": {
+                  "max": "revisao_modelo_max",
+                  "min": "revisao_modelo_min"
+                },
+                "domain": "governanca",
+                "evidence": "record",
+                "id": "bcb.revisao-modelo",
+                "kind": "must_do",
+                "subject": "credor_autorizado",
+                "text": "An authorized lender reviews its credit-risk model at a declared interval within the bounds set by this resolution.",
+                "tier": "parameterized"
+              },
+              "owner": "TEST-BCB"
+            },
+            "cn.sigilo": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "action": "compartilhar_dados_sem_consentimento",
+                "applies_if": "always",
+                "domain": "privacidade",
+                "evidence": "log",
+                "id": "cn.sigilo",
+                "kind": "must_not",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution does not pass a customer's personal data to a third party without the customer's consent.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            }
+          },
+          "parameters": {
+            "limite_reporte_credito": {
+              "act": "TEST-BCB-RES-2-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "limite_reporte_credito",
+                "kind": "amount",
+                "text": "The portfolio from which an institution reports credit operations.",
+                "unit": "BRL",
+                "value": "1500000"
+              },
+              "owner": "TEST-BCB"
+            },
+            "prazo_reporte_credito": {
+              "act": "TEST-CN-LEI-3-2027",
+              "object": {
+                "domain": "prazos",
+                "id": "prazo_reporte_credito",
+                "kind": "days",
+                "text": "Days to file a credit-operation report.",
+                "unit": "days",
+                "value": "7"
+              },
+              "owner": "TEST-CN"
+            },
+            "revisao_modelo_max": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "governanca",
+                "id": "revisao_modelo_max",
+                "kind": "days",
+                "text": "The longest interval between model reviews.",
+                "unit": "days",
+                "value": "180"
+              },
+              "owner": "TEST-BCB"
+            },
+            "revisao_modelo_min": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "governanca",
+                "id": "revisao_modelo_min",
+                "kind": "days",
+                "text": "The shortest interval between model reviews.",
+                "unit": "days",
+                "value": "30"
+              },
+              "owner": "TEST-BCB"
+            }
+          },
+          "purposes_due": [],
+          "terms": {
+            "carteira_credito": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "id": "carteira_credito",
+                "kind": "attribute",
+                "label": "Carteira de crédito",
+                "text": "The institution's outstanding credit portfolio, in reais.",
+                "unit": "BRL"
+              },
+              "owner": "TEST-BCB"
+            },
+            "compartilhar_dados_sem_consentimento": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "compartilhar_dados_sem_consentimento",
+                "kind": "action",
+                "label": "Compartilhar dados sem consentimento",
+                "text": "Passing a customer's personal data to a third party without the customer's consent."
+              },
+              "owner": "TEST-CN"
+            },
+            "concessao_credito": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "id": "concessao_credito",
+                "kind": "activity",
+                "label": "Concessão de crédito",
+                "text": "Granting credit to a customer."
+              },
+              "owner": "TEST-BCB"
+            },
+            "manter_politica_risco": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "id": "manter_politica_risco",
+                "kind": "action",
+                "label": "Manter política de risco de crédito",
+                "text": "Keeping a credit-risk policy adequate to the institution's portfolio."
+              },
+              "owner": "TEST-BCB"
+            },
+            "reportar_operacao_credito": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "id": "reportar_operacao_credito",
+                "kind": "action",
+                "label": "Reportar operação de crédito",
+                "text": "Filing a report of a credit operation with the supervisor."
+              },
+              "owner": "TEST-BCB"
+            },
+            "revisar_modelo_risco": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "id": "revisar_modelo_risco",
+                "kind": "action",
+                "label": "Revisar modelo de risco",
+                "text": "Reviewing the credit-risk model."
+              },
+              "owner": "TEST-BCB"
+            }
+          }
+        }
+      },
+      {
+        "at": "2028-02-01T12:01:00Z",
+        "snapshot": {
+          "at": "2028-02-01T12:01:00Z",
+          "classes": {
+            "credor_autorizado": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "credor_autorizado",
+                "label": "Credor autorizado",
+                "parent": "instituicao_financeira",
+                "text": "An institution authorized to lend."
+              },
+              "owner": "TEST-CN"
+            },
+            "instituicao_financeira": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "instituicao_financeira",
+                "label": "Instituição financeira",
+                "text": "Any institution the regulator authorizes to operate."
+              },
+              "owner": "TEST-CN"
+            }
+          },
+          "digest": "sha256:0c2a38f5c95cb38bc5ddefc3f67a9def783f4c8cd7c8029a7684ca7e03a3a316",
+          "entrenched": [
+            "obligation:cn.sigilo"
+          ],
+          "excepted": {},
+          "lapsed": [],
+          "obligations": {
+            "bcb.reporte-credito": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "action": "reportar_operacao_credito",
+                "applies_if": {
+                  "all": [
+                    {
+                      "activity": "concessao_credito"
+                    },
+                    {
+                      "attr": "carteira_credito",
+                      "op": ">=",
+                      "param": "limite_reporte_credito"
+                    }
+                  ]
+                },
+                "deadline": {
+                  "within_days": "prazo_reporte_credito"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "bcb.reporte-credito",
+                "kind": "must_report",
+                "subject": "credor_autorizado",
+                "text": "An authorized lender whose portfolio reaches the limit reports each credit operation within the deadline.",
+                "tier": "executable"
+              },
+              "owner": "TEST-BCB"
+            },
+            "bcb.revisao-modelo": {
+              "act": "TEST-BCB-RES-2-2027",
+              "object": {
+                "action": "revisar_modelo_risco",
+                "applies_if": {
+                  "activity": "concessao_credito"
+                },
+                "choice": {
+                  "max": "revisao_modelo_max",
+                  "min": "revisao_modelo_min"
+                },
+                "domain": "governanca",
+                "evidence": "record",
+                "id": "bcb.revisao-modelo",
+                "kind": "must_do",
+                "subject": "credor_autorizado",
+                "text": "An authorized lender reviews its credit-risk model at a declared interval within the bounds set by this resolution.",
+                "tier": "parameterized"
+              },
+              "owner": "TEST-BCB"
+            },
+            "cn.sigilo": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "action": "compartilhar_dados_sem_consentimento",
+                "applies_if": "always",
+                "domain": "privacidade",
+                "evidence": "log",
+                "id": "cn.sigilo",
+                "kind": "must_not",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution does not pass a customer's personal data to a third party without the customer's consent.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            }
+          },
+          "parameters": {
+            "limite_reporte_credito": {
+              "act": "TEST-BCB-RES-2-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "limite_reporte_credito",
+                "kind": "amount",
+                "text": "The portfolio from which an institution reports credit operations.",
+                "unit": "BRL",
+                "value": "1500000"
+              },
+              "owner": "TEST-BCB"
+            },
+            "prazo_reporte_credito": {
+              "act": "TEST-CN-LEI-3-2027",
+              "object": {
+                "domain": "prazos",
+                "id": "prazo_reporte_credito",
+                "kind": "days",
+                "text": "Days to file a credit-operation report.",
+                "unit": "days",
+                "value": "7"
+              },
+              "owner": "TEST-CN"
+            },
+            "revisao_modelo_max": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "governanca",
+                "id": "revisao_modelo_max",
+                "kind": "days",
+                "text": "The longest interval between model reviews.",
+                "unit": "days",
+                "value": "180"
+              },
+              "owner": "TEST-BCB"
+            },
+            "revisao_modelo_min": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "governanca",
+                "id": "revisao_modelo_min",
+                "kind": "days",
+                "text": "The shortest interval between model reviews.",
+                "unit": "days",
+                "value": "30"
+              },
+              "owner": "TEST-BCB"
+            }
+          },
+          "purposes_due": [
+            {
+              "act_id": "TEST-CN-LEI-1-2027",
+              "indicator": "consent-complaints",
+              "review_at": "2028-02-01T12:01:00Z"
+            }
+          ],
+          "terms": {
+            "carteira_credito": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "id": "carteira_credito",
+                "kind": "attribute",
+                "label": "Carteira de crédito",
+                "text": "The institution's outstanding credit portfolio, in reais.",
+                "unit": "BRL"
+              },
+              "owner": "TEST-BCB"
+            },
+            "compartilhar_dados_sem_consentimento": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "compartilhar_dados_sem_consentimento",
+                "kind": "action",
+                "label": "Compartilhar dados sem consentimento",
+                "text": "Passing a customer's personal data to a third party without the customer's consent."
+              },
+              "owner": "TEST-CN"
+            },
+            "concessao_credito": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "id": "concessao_credito",
+                "kind": "activity",
+                "label": "Concessão de crédito",
+                "text": "Granting credit to a customer."
+              },
+              "owner": "TEST-BCB"
+            },
+            "manter_politica_risco": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "id": "manter_politica_risco",
+                "kind": "action",
+                "label": "Manter política de risco de crédito",
+                "text": "Keeping a credit-risk policy adequate to the institution's portfolio."
+              },
+              "owner": "TEST-BCB"
+            },
+            "reportar_operacao_credito": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "id": "reportar_operacao_credito",
+                "kind": "action",
+                "label": "Reportar operação de crédito",
+                "text": "Filing a report of a credit operation with the supervisor."
+              },
+              "owner": "TEST-BCB"
+            },
+            "revisar_modelo_risco": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "id": "revisar_modelo_risco",
+                "kind": "action",
+                "label": "Revisar modelo de risco",
+                "text": "Reviewing the credit-risk model."
+              },
+              "owner": "TEST-BCB"
+            }
+          }
+        }
+      },
+      {
+        "at": "2028-03-08T12:00:00Z",
+        "snapshot": {
+          "at": "2028-03-08T12:00:00Z",
+          "classes": {
+            "credor_autorizado": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "credor_autorizado",
+                "label": "Credor autorizado",
+                "parent": "instituicao_financeira",
+                "text": "An institution authorized to lend."
+              },
+              "owner": "TEST-CN"
+            },
+            "instituicao_financeira": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "instituicao_financeira",
+                "label": "Instituição financeira",
+                "text": "Any institution the regulator authorizes to operate."
+              },
+              "owner": "TEST-CN"
+            }
+          },
+          "digest": "sha256:4098aba48d450da286de8b073c980d78748d7468cad646fabc38029b42777ffc",
+          "entrenched": [
+            "obligation:cn.sigilo"
+          ],
+          "excepted": {},
+          "lapsed": [],
+          "obligations": {
+            "bcb.reporte-credito": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "action": "reportar_operacao_credito",
+                "applies_if": {
+                  "all": [
+                    {
+                      "activity": "concessao_credito"
+                    },
+                    {
+                      "attr": "carteira_credito",
+                      "op": ">=",
+                      "param": "limite_reporte_credito"
+                    }
+                  ]
+                },
+                "deadline": {
+                  "within_days": "prazo_reporte_credito"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "bcb.reporte-credito",
+                "kind": "must_report",
+                "subject": "credor_autorizado",
+                "text": "An authorized lender whose portfolio reaches the limit reports each credit operation within the deadline.",
+                "tier": "executable"
+              },
+              "owner": "TEST-BCB"
+            },
+            "bcb.revisao-modelo": {
+              "act": "TEST-BCB-RES-2-2027",
+              "object": {
+                "action": "revisar_modelo_risco",
+                "applies_if": {
+                  "activity": "concessao_credito"
+                },
+                "choice": {
+                  "max": "revisao_modelo_max",
+                  "min": "revisao_modelo_min"
+                },
+                "domain": "governanca",
+                "evidence": "record",
+                "id": "bcb.revisao-modelo",
+                "kind": "must_do",
+                "subject": "credor_autorizado",
+                "text": "An authorized lender reviews its credit-risk model at a declared interval within the bounds set by this resolution.",
+                "tier": "parameterized"
+              },
+              "owner": "TEST-BCB"
+            },
+            "cn.sigilo": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "action": "compartilhar_dados_sem_consentimento",
+                "applies_if": "always",
+                "domain": "privacidade",
+                "evidence": "log",
+                "id": "cn.sigilo",
+                "kind": "must_not",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution does not pass a customer's personal data to a third party without the customer's consent.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            }
+          },
+          "parameters": {
+            "limite_reporte_credito": {
+              "act": "TEST-BCB-RES-2-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "limite_reporte_credito",
+                "kind": "amount",
+                "text": "The portfolio from which an institution reports credit operations.",
+                "unit": "BRL",
+                "value": "1500000"
+              },
+              "owner": "TEST-BCB"
+            },
+            "prazo_reporte_credito": {
+              "act": "TEST-CN-LEI-3-2027",
+              "object": {
+                "domain": "prazos",
+                "id": "prazo_reporte_credito",
+                "kind": "days",
+                "text": "Days to file a credit-operation report.",
+                "unit": "days",
+                "value": "7"
+              },
+              "owner": "TEST-CN"
+            },
+            "revisao_modelo_max": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "governanca",
+                "id": "revisao_modelo_max",
+                "kind": "days",
+                "text": "The longest interval between model reviews.",
+                "unit": "days",
+                "value": "180"
+              },
+              "owner": "TEST-BCB"
+            },
+            "revisao_modelo_min": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "governanca",
+                "id": "revisao_modelo_min",
+                "kind": "days",
+                "text": "The shortest interval between model reviews.",
+                "unit": "days",
+                "value": "30"
+              },
+              "owner": "TEST-BCB"
+            }
+          },
+          "purposes_due": [
+            {
+              "act_id": "TEST-CN-LEI-1-2027",
+              "indicator": "consent-complaints",
+              "review_at": "2028-02-01T12:01:00Z"
+            },
+            {
+              "act_id": "TEST-BCB-RES-1-2027",
+              "indicator": "reports-filed",
+              "review_at": "2028-03-07T12:04:00Z"
+            }
+          ],
+          "terms": {
+            "carteira_credito": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "id": "carteira_credito",
+                "kind": "attribute",
+                "label": "Carteira de crédito",
+                "text": "The institution's outstanding credit portfolio, in reais.",
+                "unit": "BRL"
+              },
+              "owner": "TEST-BCB"
+            },
+            "compartilhar_dados_sem_consentimento": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "compartilhar_dados_sem_consentimento",
+                "kind": "action",
+                "label": "Compartilhar dados sem consentimento",
+                "text": "Passing a customer's personal data to a third party without the customer's consent."
+              },
+              "owner": "TEST-CN"
+            },
+            "concessao_credito": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "id": "concessao_credito",
+                "kind": "activity",
+                "label": "Concessão de crédito",
+                "text": "Granting credit to a customer."
+              },
+              "owner": "TEST-BCB"
+            },
+            "manter_politica_risco": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "id": "manter_politica_risco",
+                "kind": "action",
+                "label": "Manter política de risco de crédito",
+                "text": "Keeping a credit-risk policy adequate to the institution's portfolio."
+              },
+              "owner": "TEST-BCB"
+            },
+            "reportar_operacao_credito": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "id": "reportar_operacao_credito",
+                "kind": "action",
+                "label": "Reportar operação de crédito",
+                "text": "Filing a report of a credit operation with the supervisor."
+              },
+              "owner": "TEST-BCB"
+            },
+            "revisar_modelo_risco": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "id": "revisar_modelo_risco",
+                "kind": "action",
+                "label": "Revisar modelo de risco",
+                "text": "Reviewing the credit-risk model."
+              },
+              "owner": "TEST-BCB"
+            }
+          }
+        }
+      }
+    ]
+  },
+  "network": "rp:vectors"
+}

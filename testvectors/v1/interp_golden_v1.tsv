@@ -1,0 +1,18 @@
+# RuleDiff rp.interp-layer/1 & rp.interp-diff/1 Golden Vectors (Rust <-> C99 <-> Python)
+# Synthetic fixture: network=rp:interp-fixture, layer_id=fixture-gate-v1, base_floor=(160,96,180)
+# Setup diff1 (for *_AFTER_1 cases): seq=1, thresholds=(192,120,200), expires_at=2027-02-01T13:00:00Z
+# Format:
+# id	layer_id	seq	prev_ref	tier_a	tier_b	min_conf	expires_at	query_now	exp_apply	exp_seq	exp_eff_a	exp_eff_b	exp_eff_conf
+# prev_ref: "HEAD" = current valid head, "BASE" = stale base digest after seq>=1
+01_diff1_tighten_active	fixture-gate-v1	1	HEAD	192	120	200	2027-02-01T13:00:00Z	2027-02-01T12:30:00Z	OK	1	192	120	200
+02_diff1_exact_expiry_still_active	fixture-gate-v1	1	HEAD	192	120	200	2027-02-01T13:00:00Z	2027-02-01T13:00:00Z	OK	1	192	120	200
+03_diff1_expired_falls_back_to_floor	fixture-gate-v1	1	HEAD	192	120	200	2027-02-01T13:00:00Z	2027-02-01T13:00:01Z	OK	1	160	96	180
+04_reject_weaken_tier_a	fixture-gate-v1	1	HEAD	159	96	180	2027-02-01T15:00:00Z	2027-02-01T12:30:00Z	ERR_WEAKENS_FLOOR	0	160	96	180
+05_reject_weaken_tier_b	fixture-gate-v1	1	HEAD	160	95	180	2027-02-01T15:00:00Z	2027-02-01T12:30:00Z	ERR_WEAKENS_FLOOR	0	160	96	180
+06_reject_weaken_confidence	fixture-gate-v1	1	HEAD	160	96	179	2027-02-01T15:00:00Z	2027-02-01T12:30:00Z	ERR_WEAKENS_FLOOR	0	160	96	180
+07_reject_inverted_thresholds	fixture-gate-v1	1	HEAD	160	161	180	2027-02-01T15:00:00Z	2027-02-01T12:30:00Z	ERR_INVALID_THRESHOLDS	0	160	96	180
+08_reject_layer_id_mismatch	other-layer-v1	1	HEAD	180	100	190	2027-02-01T15:00:00Z	2027-02-01T12:30:00Z	ERR_LAYER_MISMATCH	0	160	96	180
+09_reject_seq_skip	fixture-gate-v1	2	HEAD	180	100	190	2027-02-01T15:00:00Z	2027-02-01T12:30:00Z	ERR_SEQ_MISMATCH	0	160	96	180
+10_chain_diff2_valid	fixture-gate-v1	2	HEAD	176	104	190	2027-02-01T14:00:00Z	2027-02-01T13:30:00Z	OK_AFTER_1	2	176	104	190
+11_chain_reject_replay_seq1	fixture-gate-v1	1	HEAD	180	100	190	2027-02-01T14:00:00Z	2027-02-01T12:30:00Z	ERR_SEQ_AFTER_1	1	192	120	200
+12_chain_reject_broken_prev	fixture-gate-v1	2	BASE	176	104	190	2027-02-01T14:00:00Z	2027-02-01T13:30:00Z	ERR_CHAIN_AFTER_1	1	160	96	180

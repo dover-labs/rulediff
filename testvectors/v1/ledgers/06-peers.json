@@ -1,0 +1,3084 @@
+{
+  "about": "Drafts 7 to 13: two chambers of the same rank over a central bank. A peer may not take over the central bank's limit or firm while the congress's protected duty reads them, even unchanged; a takeover of what no protected duty reads is accepted, and does not bind the rest of the act; a peer adding and then moving its own class is not bound; the congress itself is bound by its own rule; a delay runs from the act's entry, not from a backdated publication; a recorded class that leaves the duty, is redefined outside and comes back is not set aside (queries before and after); and a peer's pending takeover, entered first, holds off a protection of what it takes dated before it (C11), while one dated after it is accepted (draft 13).",
+  "entries": [
+    {
+      "note": "genesis: a congress and a senate, both of rank 3, over a central bank of rank 1",
+      "record": {
+        "census_sources": [
+          "dc9eb13143583d8184b733dc60acd06fc42a3e4db8efca0b768fab380abcbbe2"
+        ],
+        "created_at": "2027-02-01T12:00:00Z",
+        "issuers": [
+          {
+            "entrenchment": {
+              "delay": "P90D",
+              "majority_bp": "6000",
+              "members": "100"
+            },
+            "id": "TEST-CN",
+            "instruments": [
+              "LEI"
+            ],
+            "keys": [
+              "ad0739494d8214326e6384185f4ff753706f21d6c309ce4325709b5272b3ff44",
+              "b197207799e2b49ca137ec43f3f5759a8e4edb76e56faaab460504e9f77ec747",
+              "302ae67d6af44b94ca3599c4c271d2bddc28f4a900dc3a116d3d321aea517ce0"
+            ],
+            "name": "Congresso (teste)",
+            "rank": "3",
+            "threshold": "2"
+          },
+          {
+            "entrenchment": {
+              "delay": "P90D",
+              "majority_bp": "6000",
+              "members": "81"
+            },
+            "id": "TEST-SEN",
+            "instruments": [
+              "LEI"
+            ],
+            "keys": [
+              "6a000a2876a3a1182cb5f117372418d672a2c37dcfdf9f7515e0ad8b29698ffe"
+            ],
+            "name": "Senado (teste)",
+            "rank": "3",
+            "threshold": "1"
+          },
+          {
+            "id": "TEST-BCB",
+            "instruments": [
+              "RES",
+              "CIRC"
+            ],
+            "keys": [
+              "855e2d719fee2f0bb0b524fbb457ec9ae33694aae964fa4b5dad5300f0347fc8",
+              "9edd4b59865bc9c44d4c42d3678a4e5aa75062a0fb6e60f4575f3c4d6348edd4",
+              "67b1130eff0616573b091c6d590a01ae8e5046ef99f6d7b1187ddc8ac6268574"
+            ],
+            "name": "Banco Central (teste)",
+            "rank": "1",
+            "threshold": "2"
+          }
+        ],
+        "network": "rp:vectors",
+        "schema": "rp.genesis/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "oNdWbqx8FKOVh6mk2uRKPRudGOnoWmacZG13e9kHxRAdYwRUn1os1SlwYuz9gonvZRYXfiQLGrmgVZheutUxAQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "jtHQBtBrUCEle+bDRAW/phufS8sE6yVBRh9RAoP6+oN/iblQEC03mS3qGCf0jWL9Io33s+Rl5ZznJpF1RtSuDw=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:68e008b2639affd485793e3bffe80f59dbb164e9bbfeb754444c017b69a5ab98",
+            "value": "zwnZzyaZ1ek+T4fpTodZcYofhoSP4jlJxsH+c9ot9iRu/h4Q9dkYHOT13AR7oVv4cgYi+wt2YQdRfhakCdLCAA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "Q795qWWV9lRpZgsR2JkLFhmoJ2oSMbIEdnkINvIKm7O7C2bWTKJMO6zSls4gNNFIVb4LReF6DGAjzbJ2+16bBw=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "zLbeFWpuJd/zBOULlCnPKJhx2wgTZ54dy1hl2xVOd7kohv35SHNtmYF3tzCI89I8xkpdApKAWTPbmwqyfYEiAg=="
+          }
+        ]
+      },
+      "time": "2027-02-01T12:00:00Z"
+    },
+    {
+      "note": "the congress defines the institutions, an action and an attribute",
+      "record": {
+        "act_id": "TEST-CN-LEI-1-2027",
+        "in_force_from": "2027-02-02T12:00:00Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "1",
+        "ops": [
+          {
+            "class": {
+              "id": "instituicao_financeira",
+              "label": "Instituição financeira",
+              "text": "Any institution the regulator authorizes."
+            },
+            "op": "put_class"
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "cn.acao",
+              "kind": "action",
+              "label": "Reportar",
+              "text": "Reporting to the congress."
+            }
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "cn.carteira",
+              "kind": "attribute",
+              "label": "Carteira",
+              "text": "The portfolio, in reais.",
+              "unit": "BRL"
+            }
+          }
+        ],
+        "published_at": "2027-02-01T12:01:00Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "sG6BdFfpbkSDvLOX3EE5eDJ0RVaoVeWzAgDO74j6WyvJlirG/rC1/L7hdVl9s+2ZNgpBzMqRcHNavYI10DsGBw=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "vCCmaTtVDN7nDduf4zmHj/bVfSejfo3MxExCEJE3hgFK1LBeQwnN0E5Oy2gfob5X6GEnihyXwsXr0tScoyxrBg=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:01:00Z"
+    },
+    {
+      "note": "the central bank sets a limit and three classes: a firm under the institutions, a kind outside them, and one nobody reads",
+      "record": {
+        "act_id": "TEST-BCB-RES-1-2027",
+        "in_force_from": "2027-02-02T12:00:01Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "1",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.lim",
+              "kind": "amount",
+              "text": "The portfolio from which the congress's duty applies.",
+              "unit": "BRL",
+              "value": "100"
+            }
+          },
+          {
+            "class": {
+              "id": "bcb.f",
+              "label": "F",
+              "parent": "instituicao_financeira",
+              "text": "A test firm."
+            },
+            "op": "put_class"
+          },
+          {
+            "class": {
+              "id": "bcb.k",
+              "label": "K",
+              "text": "A test kind, outside the financial system."
+            },
+            "op": "put_class"
+          },
+          {
+            "class": {
+              "id": "bcb.z",
+              "label": "Z",
+              "text": "A test class nobody reads."
+            },
+            "op": "put_class"
+          }
+        ],
+        "published_at": "2027-02-01T12:01:01Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "oNAJa3Q45rxKw+5hqjtqdwP6jZHtusooUepNRRNGDjSTncbIPptKJaVBUN1hM1wNV+2y2FX+xZXWMnlaQIzBCw=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "b266je/IcNUdKtZWBx4zCONa57ZQXSYE3CyVSADtstGOQ65oh68MxQzkewCIfQjZ4lbC9pty6ZDpgyQuLh5KDg=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:01:01Z"
+    },
+    {
+      "note": "with its vote, the congress creates and entrenches a duty reading the central bank's limit, over the institutions",
+      "record": {
+        "act_id": "TEST-CN-LEI-2-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "100",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "60"
+        },
+        "in_force_from": "2027-05-02T12:01:02Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "2",
+        "ops": [
+          {
+            "obligation": {
+              "action": "cn.acao",
+              "applies_if": {
+                "attr": "cn.carteira",
+                "op": ">=",
+                "param": "p.lim"
+              },
+              "domain": "reporte",
+              "evidence": "filing",
+              "id": "cn.d",
+              "kind": "must_do",
+              "subject": "instituicao_financeira",
+              "text": "An institution whose portfolio reaches the central bank's limit reports to the congress.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          },
+          {
+            "op": "entrench",
+            "target": {
+              "id": "cn.d",
+              "kind": "obligation"
+            }
+          }
+        ],
+        "published_at": "2027-02-01T12:01:02Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-06-05T12:01:02Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "u3wEZfdhFz5V1hNmjM5alkxQ324COBVQ0v1l1trqkmgyMcFuOYAE+XxNeFCOs+fT6CuPfKKXXaN/pnbEd7CVCA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "/7uXBgsHpr3JIDkWWZLCjf46N3nwxi6krhb8QNPhglDMd09rTYtrnqBtkN9Ruu530xgj1kXGFzy80NPpeENPAA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:01:02Z"
+    },
+    {
+      "note": "by an ordinary law, an exception to the duty for kind K, which the duty does not bind: it sets nothing aside, so it needs no vote",
+      "record": {
+        "act_id": "TEST-CN-LEI-3-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "100",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "51"
+        },
+        "in_force_from": "2027-05-03T12:01:02Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "3",
+        "ops": [
+          {
+            "obligation": {
+              "action": "cn.acao",
+              "applies_if": "always",
+              "domain": "reporte",
+              "evidence": "filing",
+              "id": "cn.e",
+              "kind": "must_do",
+              "overrides": [
+                "cn.d"
+              ],
+              "subject": "bcb.k",
+              "text": "An exception for kind K.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          }
+        ],
+        "published_at": "2027-02-01T12:01:03Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-06-05T12:01:02Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "Bo3sV9MLH9X1/Z16bvYTg9YYY/TcxDgt+uc8SK7kdL5ASwqUhW5Z/r7OLyHt466CZhPQngxXIPEmOTZQE1lDAA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "jsh494gLo1wY0CngoGKY5qfP8uVNwb5srFPeGxU1LIJ6FH3ECJyk+P99SGOPI7Rols0uaDRxxqBotrli6mAFDw=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:01:03Z"
+    },
+    {
+      "note": "refused (entrenched): the central bank, below the congress, raising the limit the protected duty reads, so that it binds fewer institutions (draft 17: lowering it only tightens the duty, which a protection against loosening lets through; 09-direction)",
+      "record": {
+        "act_id": "TEST-BCB-RES-2-2027",
+        "in_force_from": "2027-05-13T12:01:02Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "2",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.lim",
+              "kind": "amount",
+              "text": "The portfolio from which the congress's duty applies.",
+              "unit": "BRL",
+              "value": "1000"
+            }
+          }
+        ],
+        "published_at": "2027-05-12T12:01:02Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "3ArHMu1AirMC4ucZj3BLYuV4GBp5Wm2hgeRgm9omGM3GOPaOZPKR307xoKSTfOD9YXLTUhPBtugPcMD7XOCqBQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "3JbkUMd0MBE36H5QmU1l3Vu7AKRTXy8LZUthlJspefE6/DwY0VrBzHlE8Qe1yCD0Ad1GHmjzh5fkNsQ0d6AcBA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:02Z"
+    },
+    {
+      "note": "refused (entrenched), at the operation: the senate, the congress's peer, takes the limit over and lowers it; a peer may not take over what a protected duty reads",
+      "record": {
+        "act_id": "TEST-SEN-LEI-1-2027",
+        "in_force_from": "2027-05-13T12:01:02Z",
+        "instrument": "LEI",
+        "issuer": "TEST-SEN",
+        "network": "rp:vectors",
+        "number": "1",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.lim",
+              "kind": "amount",
+              "text": "The portfolio from which the congress's duty applies.",
+              "unit": "BRL",
+              "value": "1"
+            }
+          }
+        ],
+        "published_at": "2027-05-12T12:01:03Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:68e008b2639affd485793e3bffe80f59dbb164e9bbfeb754444c017b69a5ab98",
+            "value": "Z3N4hRSYiWFQIKYrOHCK0WPKtOzUvIBfy/dzXFq3xZbL3nLcNvr0/XLXu0QcA2/HXLieXqp6ebMODogSVEdwDw=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:03Z"
+    },
+    {
+      "note": "refused (entrenched), at the operation: the senate takes the firm the protected duty binds over and moves it out of the institutions",
+      "record": {
+        "act_id": "TEST-SEN-LEI-2-2027",
+        "in_force_from": "2027-05-13T12:01:02Z",
+        "instrument": "LEI",
+        "issuer": "TEST-SEN",
+        "network": "rp:vectors",
+        "number": "2",
+        "ops": [
+          {
+            "class": {
+              "id": "bcb.f",
+              "label": "F",
+              "text": "A test firm."
+            },
+            "op": "put_class"
+          }
+        ],
+        "published_at": "2027-05-12T12:01:04Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:68e008b2639affd485793e3bffe80f59dbb164e9bbfeb754444c017b69a5ab98",
+            "value": "D6bkFm5e2wBOUqw2pH4mkdRohPm6lCE81E67uBpALXWZLbV/o0otRbHhjpUZHH9aim4tk1db2LQTNDEJ1CUeDg=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:04Z"
+    },
+    {
+      "note": "the senate takes kind K over and moves it under the institutions: K is not in the protected duty's reach (its exception was recorded for no class), so a peer may take it; the duty now binds K, and the exception, still recorded for no class, does not set it aside for K",
+      "record": {
+        "act_id": "TEST-SEN-LEI-3-2027",
+        "in_force_from": "2027-05-13T12:01:02Z",
+        "instrument": "LEI",
+        "issuer": "TEST-SEN",
+        "network": "rp:vectors",
+        "number": "3",
+        "ops": [
+          {
+            "class": {
+              "id": "bcb.k",
+              "label": "K",
+              "parent": "instituicao_financeira",
+              "text": "A test kind."
+            },
+            "op": "put_class"
+          }
+        ],
+        "published_at": "2027-05-12T12:01:05Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:68e008b2639affd485793e3bffe80f59dbb164e9bbfeb754444c017b69a5ab98",
+            "value": "CLyNgmV5J+ey6ryG2P/QHrra2zO94VbjoEzNGNdyRmOaNquy4SP2cZpnknfIc6vudna+6AjKfkVk/cEBMv0WAA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:05Z"
+    },
+    {
+      "note": "the senate takes over a class no protected duty reads: a takeover, but no weakening",
+      "record": {
+        "act_id": "TEST-SEN-LEI-4-2027",
+        "in_force_from": "2027-05-13T12:01:02Z",
+        "instrument": "LEI",
+        "issuer": "TEST-SEN",
+        "network": "rp:vectors",
+        "number": "4",
+        "ops": [
+          {
+            "class": {
+              "id": "bcb.z",
+              "label": "Z",
+              "text": "A test class the senate now defines."
+            },
+            "op": "put_class"
+          }
+        ],
+        "published_at": "2027-05-12T12:01:06Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:68e008b2639affd485793e3bffe80f59dbb164e9bbfeb754444c017b69a5ab98",
+            "value": "aGFklrjowHRlGQBoa7arCJfLKM4bft0UTiWHSW65Xr2IuaaZ6lp7SUIKMgZgJdUhagkQZvr4/dyQJxthlsk7Ag=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:06Z"
+    },
+    {
+      "note": "the senate adds its own class under the institutions: the congress's duty binds it, which only widens it",
+      "record": {
+        "act_id": "TEST-SEN-LEI-5-2027",
+        "in_force_from": "2027-05-13T12:01:02Z",
+        "instrument": "LEI",
+        "issuer": "TEST-SEN",
+        "network": "rp:vectors",
+        "number": "5",
+        "ops": [
+          {
+            "class": {
+              "id": "sen.x",
+              "label": "X",
+              "parent": "instituicao_financeira",
+              "text": "A class of the senate's."
+            },
+            "op": "put_class"
+          }
+        ],
+        "published_at": "2027-05-12T12:01:07Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:68e008b2639affd485793e3bffe80f59dbb164e9bbfeb754444c017b69a5ab98",
+            "value": "Ur4Fh2xfy+5N29ea0ctwnw6HBY2O6Pw9GcjhCF5FpdkUuI+a0VKpX+UgdihmvnBOkuoF7cxDi3AeYR1Lf2ICDw=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:07Z"
+    },
+    {
+      "note": "and moves it out again: a peer moving what it already owned is not bound by the congress's protection, and the duty names the move",
+      "record": {
+        "act_id": "TEST-SEN-LEI-6-2027",
+        "in_force_from": "2027-05-14T12:01:02Z",
+        "instrument": "LEI",
+        "issuer": "TEST-SEN",
+        "network": "rp:vectors",
+        "number": "6",
+        "ops": [
+          {
+            "class": {
+              "id": "sen.x",
+              "label": "X",
+              "text": "A class of the senate's."
+            },
+            "op": "put_class"
+          }
+        ],
+        "published_at": "2027-05-12T12:01:08Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:68e008b2639affd485793e3bffe80f59dbb164e9bbfeb754444c017b69a5ab98",
+            "value": "uCZn1ngC4MAm6faSuSLjkYKDYuA2ZtmMHK6kMwSXOEF2FaYLQzWF1tWu9KOdPSo3ubSA2I0LMQOHDctgeyYADg=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:08Z"
+    },
+    {
+      "note": "refused (entrenched): the congress itself takes the limit over by an ordinary law, without its rule, and raises it",
+      "record": {
+        "act_id": "TEST-CN-LEI-4-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "100",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "51"
+        },
+        "in_force_from": "2027-05-13T12:01:02Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "4",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.lim",
+              "kind": "amount",
+              "text": "The portfolio from which the congress's duty applies.",
+              "unit": "BRL",
+              "value": "1000"
+            }
+          }
+        ],
+        "published_at": "2027-05-12T12:01:09Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "K9on1h7MIRIXLUP0dehTlyebCWMyOk3nD5U8MWiEgy09V5ii4WHQEdi3YNU+ePsQGZfxlW7zL6Ywi4f+qlRGDA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "MVIJysVhxNa4nwrdpnUPy/6Ybcpl0WpZrbugwB4iEMY0/4LlD3UcKQ8716sUoNDXfGugiN4nM2E8SzmCVa5PCg=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:09Z"
+    },
+    {
+      "note": "refused (entrenched): a release with its vote, dated as published long ago so that 90 days separate publication and effect; the delay runs from the act's entry, one day before its effect",
+      "record": {
+        "act_id": "TEST-CN-LEI-5-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "100",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "60"
+        },
+        "in_force_from": "2027-05-13T12:01:10Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "5",
+        "ops": [
+          {
+            "op": "disentrench",
+            "target": {
+              "id": "cn.d",
+              "kind": "obligation"
+            }
+          }
+        ],
+        "published_at": "2027-02-01T12:01:02Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "AxYmNn0CvtHFHJpNrHw1Qw2pxiwWnaaw2DNxIZKNfiMeB6QKvUbaFoAf16/TkWVIL4CwWZZPps2gKTr977XQDw=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "SieQAyQRgjs3ZoCmbk12hv+HHdXBEDmoruSDVVN6rZqAZ4fb+yj/LYfvZZS338br5dvKhUosZt1YwzGo1p2QAQ=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:10Z"
+    },
+    {
+      "note": "the central bank adds another class nobody reads",
+      "record": {
+        "act_id": "TEST-BCB-RES-3-2027",
+        "in_force_from": "2027-05-15T12:01:02Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "3",
+        "ops": [
+          {
+            "class": {
+              "id": "bcb.w",
+              "label": "W",
+              "text": "Another class nobody reads."
+            },
+            "op": "put_class"
+          }
+        ],
+        "published_at": "2027-05-12T12:01:11Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "iz1lTvDeeMK4SWLDddX6Awy6JLvINAuj2q3KfNnfkRLSt8pWpw1PWqVjr11Z24eAuzizF5PbJ7oYoljEns5CAQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "FZUoj+CfdIa0BnI3zSxeko/Z9M5FQYkffxmaECJHShp1B1x+J3gMF1WCpMaj1Sc84qwrJQeNFYBEWw0/jUuMCA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:11Z"
+    },
+    {
+      "note": "refused (entrenched), at the operation: the senate re-puts the limit unchanged; it weakens nothing today, but as its owner the senate could then move it freely, so a peer may not take it over at all",
+      "record": {
+        "act_id": "TEST-SEN-LEI-7-2027",
+        "in_force_from": "2027-05-15T12:01:02Z",
+        "instrument": "LEI",
+        "issuer": "TEST-SEN",
+        "network": "rp:vectors",
+        "number": "7",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.lim",
+              "kind": "amount",
+              "text": "The portfolio from which the congress's duty applies.",
+              "unit": "BRL",
+              "value": "100"
+            }
+          }
+        ],
+        "published_at": "2027-05-12T12:01:12Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:68e008b2639affd485793e3bffe80f59dbb164e9bbfeb754444c017b69a5ab98",
+            "value": "3FNw8r4zvJLNiVljzTBGQCAodBzdwz5JCt0CZVO83QduGCmPsy3sdd/EIvQ0d7+ZOVXzS9aQEn/nB3l+lyR6CQ=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:12Z"
+    },
+    {
+      "note": "the senate adds another class of its own under the institutions",
+      "record": {
+        "act_id": "TEST-SEN-LEI-8-2027",
+        "in_force_from": "2027-05-15T12:01:02Z",
+        "instrument": "LEI",
+        "issuer": "TEST-SEN",
+        "network": "rp:vectors",
+        "number": "8",
+        "ops": [
+          {
+            "class": {
+              "id": "sen.y",
+              "label": "Y",
+              "parent": "instituicao_financeira",
+              "text": "Another class of the senate's."
+            },
+            "op": "put_class"
+          }
+        ],
+        "published_at": "2027-05-12T12:01:13Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:68e008b2639affd485793e3bffe80f59dbb164e9bbfeb754444c017b69a5ab98",
+            "value": "aItq9w7JevZffQmbEFbHGvsRQKgGeRjenegFtjvo5tAMZ+n2WxPI/PebUiQMsh/x/IsIc4656hE9kaIcO0fpAw=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:13Z"
+    },
+    {
+      "note": "in one act the senate takes over a class nothing protected reads and moves its own class out of the institutions: the protection binds the objects taken over, not the whole act, so the move is the senate's to make",
+      "record": {
+        "act_id": "TEST-SEN-LEI-9-2027",
+        "in_force_from": "2027-05-16T12:01:02Z",
+        "instrument": "LEI",
+        "issuer": "TEST-SEN",
+        "network": "rp:vectors",
+        "number": "9",
+        "ops": [
+          {
+            "class": {
+              "id": "bcb.w",
+              "label": "W",
+              "text": "Another class nobody reads."
+            },
+            "op": "put_class"
+          },
+          {
+            "class": {
+              "id": "sen.y",
+              "label": "Y",
+              "text": "Another class of the senate's."
+            },
+            "op": "put_class"
+          }
+        ],
+        "published_at": "2027-05-12T12:01:14Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:68e008b2639affd485793e3bffe80f59dbb164e9bbfeb754444c017b69a5ab98",
+            "value": "Be5myTRQC4pAP6bXbSLA9QkRbwfQW34AcGNjvMvC7G5Vw73mQCPfXKb2p/X152xJ7GaZcf4+TeENNSaFwTRzCQ=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:14Z"
+    },
+    {
+      "note": "the senate adds a class of its own under the institutions",
+      "record": {
+        "act_id": "TEST-SEN-LEI-10-2027",
+        "in_force_from": "2027-05-13T12:01:22Z",
+        "instrument": "LEI",
+        "issuer": "TEST-SEN",
+        "network": "rp:vectors",
+        "number": "10",
+        "ops": [
+          {
+            "class": {
+              "id": "sen.q",
+              "label": "Q",
+              "parent": "instituicao_financeira",
+              "text": "A class of the senate's."
+            },
+            "op": "put_class"
+          }
+        ],
+        "published_at": "2027-05-12T12:01:22Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:68e008b2639affd485793e3bffe80f59dbb164e9bbfeb754444c017b69a5ab98",
+            "value": "srenSWwUSI5aTqb6rMeB7knLNVxR+OiBTJjgdnJJ9nH98bePAh5s0XxXEwZCmHgb7RuA5l/bn4h2tgHC6TUXCw=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:22Z"
+    },
+    {
+      "note": "the central bank adds a class of holdings under it",
+      "record": {
+        "act_id": "TEST-BCB-RES-4-2027",
+        "in_force_from": "2027-05-13T12:01:22Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "4",
+        "ops": [
+          {
+            "class": {
+              "id": "bcb.h",
+              "label": "H",
+              "parent": "sen.q",
+              "text": "A test holding."
+            },
+            "op": "put_class"
+          }
+        ],
+        "published_at": "2027-05-12T12:01:23Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "394U3MhVtgnhb/pv99PZCnbITN7M/RVVh3K0bLzChP7Ft5bRzMmXGH2ejPuquVLZsFLAr+iQYDrKu+rm1PPcAw=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "bhXT0Bq1fc7kCD8c73wsHMkbDNSgHe8Rx3cMN/AtGyuPxm7YEwSsK2hW8Yj3rUHOoC/4lX6J+SR0bLfaxu+OCw=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:23Z"
+    },
+    {
+      "note": "with its vote, the congress excepts the holdings from its protected duty: the record holds the holdings",
+      "record": {
+        "act_id": "TEST-CN-LEI-6-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "100",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "60"
+        },
+        "in_force_from": "2027-08-11T12:01:24Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "6",
+        "ops": [
+          {
+            "obligation": {
+              "action": "cn.acao",
+              "applies_if": "always",
+              "domain": "reporte",
+              "evidence": "filing",
+              "id": "cn.x",
+              "kind": "must_do",
+              "overrides": [
+                "cn.d"
+              ],
+              "subject": "bcb.h",
+              "text": "An exception for holdings.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          }
+        ],
+        "published_at": "2027-05-12T12:01:24Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-09-23T12:01:24Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "LS8PEIJ7UqJnONIHKsNsnuWOfwc6PjXRPg7tBb+lkfDOxA1VlBrPZHRc3XbRf6tmUCQi2Sc2PuKw7NuLYlVlDA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "0BU5Jl7kDPE4vJc4kVXEXAuMbrPOHTcHfgvIuGGnbq4JCjES+jWQQVkcxWmyMFGvBqHXdVhdAluORMW5nQwyAg=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:24Z"
+    },
+    {
+      "note": "the senate moves its own class out of the institutions, and the holdings under it leave the protected duty: a peer moving what it owns is not bound, and the holdings leave the exception's record",
+      "record": {
+        "act_id": "TEST-SEN-LEI-11-2027",
+        "in_force_from": "2027-08-13T12:01:22Z",
+        "instrument": "LEI",
+        "issuer": "TEST-SEN",
+        "network": "rp:vectors",
+        "number": "11",
+        "ops": [
+          {
+            "class": {
+              "id": "sen.q",
+              "label": "Q",
+              "text": "A class of the senate's."
+            },
+            "op": "put_class"
+          }
+        ],
+        "published_at": "2027-08-12T12:01:22Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:68e008b2639affd485793e3bffe80f59dbb164e9bbfeb754444c017b69a5ab98",
+            "value": "XNbG1OU9nRw5JwZTctUwDUUK6r+duCEl6S1VUaaZoSlpvdQ1+jWoPn8vPnbUnrUwWyvsK5EAuvRShEOCaxvCCA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-08-12T12:01:22Z"
+    },
+    {
+      "note": "the central bank redefines the holdings as any financial institution while they are outside the protected duty: nothing protected reads them",
+      "record": {
+        "act_id": "TEST-BCB-RES-5-2027",
+        "in_force_from": "2027-08-14T12:01:22Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "5",
+        "ops": [
+          {
+            "class": {
+              "id": "bcb.h",
+              "label": "H",
+              "parent": "sen.q",
+              "text": "Any financial institution."
+            },
+            "op": "put_class"
+          }
+        ],
+        "published_at": "2027-08-12T12:01:23Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "83W2scrys+vvTbMtmfcWxlq5lSWzZIRX25gdMJSGg8AHkAiHvyA5SCkSW6SxZNW781E8xSBVtjSyxiyo7vPGAg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "h1DREo42PTFFLOMOKN6AgfLd8xN8/VQ+nKbV5tFT5gXkDNf/Vaqk7gG5/4t5rJzltSV74qQAhvMcEYmQFl0uAA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-08-12T12:01:23Z"
+    },
+    {
+      "note": "and moves them back under the institutions: the duty binds them again, and, out of the record, the exception does not set it aside for them whatever their definition",
+      "record": {
+        "act_id": "TEST-BCB-RES-6-2027",
+        "in_force_from": "2027-08-15T12:01:22Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "6",
+        "ops": [
+          {
+            "class": {
+              "id": "bcb.h",
+              "label": "H",
+              "parent": "instituicao_financeira",
+              "text": "Any financial institution."
+            },
+            "op": "put_class"
+          }
+        ],
+        "published_at": "2027-08-12T12:01:24Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "0TsonlCNkeIIhHSAW5zd2dPdILXFBeKWRkeSUY1v2e0c1mFGvpiSouv8dMTkkQ7Ms0gXAapZI47NNvIMaV8JDA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "jwBBj+NKKlEm3EWU6LUPrgajVO2ByUzk76t+vuaq/MKT76RizA9kolD99NNyROCMCxbuPiRKKXZ6nsgO7kegBw=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-08-12T12:01:24Z"
+    },
+    {
+      "note": "the central bank sets another limit",
+      "record": {
+        "act_id": "TEST-BCB-RES-7-2027",
+        "in_force_from": "2027-08-23T12:01:22Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "7",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.z",
+              "kind": "amount",
+              "text": "Another limit of the central bank's.",
+              "unit": "BRL",
+              "value": "50"
+            }
+          }
+        ],
+        "published_at": "2027-08-22T12:01:22Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "6i3aOWY/WGsRE6CPBwcA2iXlkOTX3V32vLRIEjMoTYicVEyLclXaW7uREh7krgSWfkEBDFK2C+Rd9hl8ecJsAw=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "YIM2zqC9D95SdSxVJ7m/k9U90MwYiVZRx8J9aw/t+tND9hxOcdvyqTGBguPtgMf7fnDiwhLG7abZrdH6txiwCA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-08-22T12:01:22Z"
+    },
+    {
+      "note": "the senate takes the limit over, unchanged, in force in a thousand days: nothing protected reads it yet",
+      "record": {
+        "act_id": "TEST-SEN-LEI-12-2027",
+        "in_force_from": "2030-05-18T12:01:22Z",
+        "instrument": "LEI",
+        "issuer": "TEST-SEN",
+        "network": "rp:vectors",
+        "number": "12",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.z",
+              "kind": "amount",
+              "text": "Another limit of the central bank's.",
+              "unit": "BRL",
+              "value": "50"
+            }
+          }
+        ],
+        "published_at": "2027-08-22T12:01:23Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:68e008b2639affd485793e3bffe80f59dbb164e9bbfeb754444c017b69a5ab98",
+            "value": "Bj/UjZ4sSHSD0dSPju654MGqjtAOgK4INJxkkWoAeOjGKqVDP14zQb4cSd7JP1QHCNIXusM2bAxcXnXz5De/AA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-08-22T12:01:23Z"
+    },
+    {
+      "note": "refused (breaks_pending): with its vote, the congress would entrench a duty reading that limit, which would refuse the senate's takeover when its turn comes; between peers the act entered first stands, so the congress sees it and negotiates (draft 13: drafts 9 to 12 made the takeover lapse, and each round found a way to turn the acts around it into a shield or a victim)",
+      "record": {
+        "act_id": "TEST-CN-LEI-7-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "100",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "60"
+        },
+        "in_force_from": "2027-11-20T12:01:24Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "7",
+        "ops": [
+          {
+            "obligation": {
+              "action": "cn.acao",
+              "applies_if": {
+                "attr": "cn.carteira",
+                "op": ">=",
+                "param": "p.z"
+              },
+              "domain": "reporte",
+              "evidence": "filing",
+              "id": "cn.z",
+              "kind": "must_do",
+              "subject": "instituicao_financeira",
+              "text": "Reporting from the second limit.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          },
+          {
+            "op": "entrench",
+            "target": {
+              "id": "cn.z",
+              "kind": "obligation"
+            }
+          }
+        ],
+        "published_at": "2027-08-22T12:01:24Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2029-01-03T12:01:24Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "tGnWfPO5GBYmFoVDI7KmEqIUFKUIyZiFSbp+zYBVKKrHgk2Uvunrob4CVNislHXbddVHy2dfPWMQttjPvCGrDQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "v7n+oGv0deHfeYD/RqepmipRVQouPTcFKAMJKX1pVu9Zsld7TE076i7eDaxmMQ1YvF34XfGiSs5bT4vP0r6yDA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-08-22T12:01:24Z"
+    },
+    {
+      "note": "the same protection, in force a day after the senate's takeover: accepted; the limit is then the senate's, and a peer's protection does not freeze a peer's object",
+      "record": {
+        "act_id": "TEST-CN-LEI-7-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "100",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "60"
+        },
+        "in_force_from": "2030-05-19T12:01:23Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "7",
+        "ops": [
+          {
+            "obligation": {
+              "action": "cn.acao",
+              "applies_if": {
+                "attr": "cn.carteira",
+                "op": ">=",
+                "param": "p.z"
+              },
+              "domain": "reporte",
+              "evidence": "filing",
+              "id": "cn.z",
+              "kind": "must_do",
+              "subject": "instituicao_financeira",
+              "text": "Reporting from the second limit.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          },
+          {
+            "op": "entrench",
+            "target": {
+              "id": "cn.z",
+              "kind": "obligation"
+            }
+          }
+        ],
+        "published_at": "2027-08-22T12:01:25Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2031-10-01T12:01:23Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "HTvg6LfBXTVpL00qczvX/jk2UcNFQiCRSuZ9ePceeLQZSIFHqnTNBuupzjHm0IERA+cZJQ6Fl9/hQgsRfjxZAA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "DzHB2Ph5w+vrOYaluVc4K5CSez7aIki2q63iuwvavBuyWWMODF+RwcLjdI2T9ZzGSyz6H4Y2IJHHhpuCLrE3AQ=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-08-22T12:01:25Z"
+    }
+  ],
+  "expect": {
+    "diffs": [
+      {
+        "changes": [
+          {
+            "causes": [
+              "TEST-BCB-RES-4-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "bcb.h",
+            "kind": "class",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-SEN-LEI-3-2027"
+            ],
+            "change": "changed",
+            "fields": [
+              {
+                "after": "TEST-SEN",
+                "before": "TEST-BCB",
+                "path": "owner"
+              },
+              {
+                "after": "instituicao_financeira",
+                "before": null,
+                "path": "parent"
+              },
+              {
+                "after": "A test kind.",
+                "before": "A test kind, outside the financial system.",
+                "path": "text"
+              }
+            ],
+            "id": "bcb.k",
+            "kind": "class",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-BCB-RES-3-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "bcb.w",
+            "kind": "class",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-SEN-LEI-4-2027"
+            ],
+            "change": "changed",
+            "fields": [
+              {
+                "after": "TEST-SEN",
+                "before": "TEST-BCB",
+                "path": "owner"
+              },
+              {
+                "after": "A test class the senate now defines.",
+                "before": "A test class nobody reads.",
+                "path": "text"
+              }
+            ],
+            "id": "bcb.z",
+            "kind": "class",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-SEN-LEI-10-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "sen.q",
+            "kind": "class",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-SEN-LEI-5-2027",
+              "TEST-SEN-LEI-6-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "sen.x",
+            "kind": "class",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-SEN-LEI-8-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "sen.y",
+            "kind": "class",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-SEN-LEI-3-2027",
+              "TEST-SEN-LEI-10-2027",
+              "TEST-BCB-RES-4-2027",
+              "TEST-SEN-LEI-8-2027"
+            ],
+            "change": "changed",
+            "domain": "reporte",
+            "fields": [
+              {
+                "after": [
+                  "bcb.f",
+                  "bcb.h",
+                  "bcb.k",
+                  "instituicao_financeira",
+                  "sen.q",
+                  "sen.y"
+                ],
+                "before": [
+                  "bcb.f",
+                  "instituicao_financeira"
+                ],
+                "path": "classes"
+              }
+            ],
+            "id": "cn.d",
+            "kind": "reach",
+            "subjects": [
+              "bcb.h",
+              "bcb.k",
+              "sen.q",
+              "sen.y"
+            ],
+            "substantive": true,
+            "verb": "CONDICIONA"
+          },
+          {
+            "causes": [
+              "TEST-SEN-LEI-3-2027"
+            ],
+            "change": "changed",
+            "domain": "reporte",
+            "fields": [
+              {
+                "after": "A test kind.",
+                "before": "A test kind, outside the financial system.",
+                "path": "class:bcb.k"
+              }
+            ],
+            "id": "cn.e",
+            "kind": "reach",
+            "subjects": [
+              "bcb.k"
+            ],
+            "substantive": true,
+            "verb": "CONDICIONA"
+          }
+        ],
+        "from": "2027-05-12T12:01:02Z",
+        "to": "2027-05-15T12:01:02Z"
+      }
+    ],
+    "entries": [
+      {
+        "accepted": true,
+        "outputs": []
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:d14edaa0e06b10e660fae07bb2d02b8305d78711f4aa4d29947d3773ef82dfef",
+            "act_id": "TEST-CN-LEI-1-2027",
+            "changes": [
+              {
+                "change": "created",
+                "fields": [],
+                "id": "cn.acao",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "cn.carteira",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "instituicao_financeira",
+                "kind": "class",
+                "substantive": true
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-02-02T12:00:00Z",
+            "lapses": [],
+            "name": "TEST-CN-LEI-1-2027: ESTRUTURAL",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:c1b143f6dc26051faa516ba075b76ad7eb2420df37a7f2ed1251225c8d18372f",
+            "act_id": "TEST-BCB-RES-1-2027",
+            "changes": [
+              {
+                "change": "created",
+                "fields": [],
+                "id": "bcb.f",
+                "kind": "class",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "bcb.k",
+                "kind": "class",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "bcb.z",
+                "kind": "class",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "p.lim",
+                "kind": "parameter",
+                "subjects": [],
+                "substantive": true,
+                "verb": "FIXA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-02-02T12:00:01Z",
+            "lapses": [],
+            "name": "TEST-BCB-RES-1-2027: FIXA REPORTE REGULATÓRIO",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:62dd2fe7c951fe347c130aea58b53988a68235bc22995c2f21c1df78c26e83a1",
+            "act_id": "TEST-CN-LEI-2-2027",
+            "changes": [
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "cn.d",
+                "kind": "obligation",
+                "subjects": [
+                  "instituicao_financeira"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "obligation:cn.d",
+                "kind": "entrenchment",
+                "substantive": true
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-05-02T12:01:02Z",
+            "lapses": [],
+            "name": "TEST-CN-LEI-2-2027: EXIGE REPORTE REGULATÓRIO (INSTITUICAO FINANCEIRA)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:ca245634afc86fb23df28726be8c653f6abb01e30a6775ad8e4a58fcff7552d9",
+            "act_id": "TEST-CN-LEI-3-2027",
+            "changes": [
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "cn.e",
+                "kind": "obligation",
+                "subjects": [
+                  "bcb.k"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-05-03T12:01:02Z",
+            "lapses": [],
+            "name": "TEST-CN-LEI-3-2027: EXIGE REPORTE REGULATÓRIO (BCB.K)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "entrenched",
+            "detail": "the act weakens obligation cn.d, entrenched by TEST-CN, without its rule",
+            "path": "obligation:cn.d"
+          }
+        ],
+        "outputs": [],
+        "reason": "entrenched at obligation:cn.d: the act weakens obligation cn.d, entrenched by TEST-CN, without its rule"
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "entrenched",
+            "detail": "parameter:p.lim is in the reach of obligation cn.d, entrenched by TEST-CN, a peer; only a higher level takes it over",
+            "path": "ops[0]",
+            "ref": "obligation:cn.d"
+          }
+        ],
+        "outputs": [],
+        "reason": "entrenched at ops[0]: parameter:p.lim is in the reach of obligation cn.d, entrenched by TEST-CN, a peer; only a higher level takes it over"
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "entrenched",
+            "detail": "class:bcb.f is in the reach of obligation cn.d, entrenched by TEST-CN, a peer; only a higher level takes it over",
+            "path": "ops[0]",
+            "ref": "obligation:cn.d"
+          }
+        ],
+        "outputs": [],
+        "reason": "entrenched at ops[0]: class:bcb.f is in the reach of obligation cn.d, entrenched by TEST-CN, a peer; only a higher level takes it over"
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:1b6c62cd27ab5bcce61b1218511512c2130e55047c786b0d58fc6be7763ef07e",
+            "act_id": "TEST-SEN-LEI-3-2027",
+            "changes": [
+              {
+                "change": "changed",
+                "fields": [
+                  {
+                    "after": "TEST-SEN",
+                    "before": "TEST-BCB",
+                    "path": "owner"
+                  },
+                  {
+                    "after": "instituicao_financeira",
+                    "before": null,
+                    "path": "parent"
+                  },
+                  {
+                    "after": "A test kind.",
+                    "before": "A test kind, outside the financial system.",
+                    "path": "text"
+                  }
+                ],
+                "id": "bcb.k",
+                "kind": "class",
+                "substantive": true
+              },
+              {
+                "change": "changed",
+                "domain": "reporte",
+                "fields": [
+                  {
+                    "after": [
+                      "bcb.f",
+                      "bcb.k",
+                      "instituicao_financeira"
+                    ],
+                    "before": [
+                      "bcb.f",
+                      "instituicao_financeira"
+                    ],
+                    "path": "classes"
+                  }
+                ],
+                "id": "cn.d",
+                "kind": "reach",
+                "subjects": [
+                  "bcb.k"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              },
+              {
+                "change": "changed",
+                "domain": "reporte",
+                "fields": [
+                  {
+                    "after": "A test kind.",
+                    "before": "A test kind, outside the financial system.",
+                    "path": "class:bcb.k"
+                  }
+                ],
+                "id": "cn.e",
+                "kind": "reach",
+                "subjects": [
+                  "bcb.k"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-05-13T12:01:02Z",
+            "lapses": [],
+            "name": "TEST-SEN-LEI-3-2027: CONDICIONA REPORTE REGULATÓRIO (BCB.K)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:28e1d871175ec7bf79067fe5d6fdba8ab3fcb07e5a2f6921e499863e70784386",
+            "act_id": "TEST-SEN-LEI-4-2027",
+            "changes": [
+              {
+                "change": "changed",
+                "fields": [
+                  {
+                    "after": "TEST-SEN",
+                    "before": "TEST-BCB",
+                    "path": "owner"
+                  },
+                  {
+                    "after": "A test class the senate now defines.",
+                    "before": "A test class nobody reads.",
+                    "path": "text"
+                  }
+                ],
+                "id": "bcb.z",
+                "kind": "class",
+                "substantive": true
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-05-13T12:01:02Z",
+            "lapses": [],
+            "name": "TEST-SEN-LEI-4-2027: ESTRUTURAL",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:79d38cb449d3c257eefacb8a2b4ae2c2b1c58e6e2d4a83c5bbae2ce1e930c05e",
+            "act_id": "TEST-SEN-LEI-5-2027",
+            "changes": [
+              {
+                "change": "created",
+                "fields": [],
+                "id": "sen.x",
+                "kind": "class",
+                "substantive": true
+              },
+              {
+                "change": "changed",
+                "domain": "reporte",
+                "fields": [
+                  {
+                    "after": [
+                      "bcb.f",
+                      "bcb.k",
+                      "instituicao_financeira",
+                      "sen.x"
+                    ],
+                    "before": [
+                      "bcb.f",
+                      "bcb.k",
+                      "instituicao_financeira"
+                    ],
+                    "path": "classes"
+                  }
+                ],
+                "id": "cn.d",
+                "kind": "reach",
+                "subjects": [
+                  "sen.x"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-05-13T12:01:02Z",
+            "lapses": [],
+            "name": "TEST-SEN-LEI-5-2027: CONDICIONA REPORTE REGULATÓRIO (SEN.X)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:bb0bc345ecb39226da40f9ede850a582648bf82422bd7b53734b023e80cf86ea",
+            "act_id": "TEST-SEN-LEI-6-2027",
+            "changes": [
+              {
+                "change": "changed",
+                "fields": [
+                  {
+                    "after": null,
+                    "before": "instituicao_financeira",
+                    "path": "parent"
+                  }
+                ],
+                "id": "sen.x",
+                "kind": "class",
+                "substantive": true
+              },
+              {
+                "change": "changed",
+                "domain": "reporte",
+                "fields": [
+                  {
+                    "after": [
+                      "bcb.f",
+                      "bcb.k",
+                      "instituicao_financeira"
+                    ],
+                    "before": [
+                      "bcb.f",
+                      "bcb.k",
+                      "instituicao_financeira",
+                      "sen.x"
+                    ],
+                    "path": "classes"
+                  }
+                ],
+                "id": "cn.d",
+                "kind": "reach",
+                "subjects": [
+                  "sen.x"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-05-14T12:01:02Z",
+            "lapses": [],
+            "name": "TEST-SEN-LEI-6-2027: CONDICIONA REPORTE REGULATÓRIO (SEN.X)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "entrenched",
+            "detail": "the act weakens obligation cn.d, entrenched by TEST-CN, without its rule",
+            "path": "obligation:cn.d"
+          }
+        ],
+        "outputs": [],
+        "reason": "entrenched at obligation:cn.d: the act weakens obligation cn.d, entrenched by TEST-CN, without its rule"
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "entrenched",
+            "detail": "obligation:cn.d is entrenched by TEST-CN; its rule is not met",
+            "path": "ops[0]"
+          }
+        ],
+        "outputs": [],
+        "reason": "entrenched at ops[0]: obligation:cn.d is entrenched by TEST-CN; its rule is not met"
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:de43880e87e48bfa0e5fbf7304965fe516e0122678e33710e7dff7ff7a4e51d1",
+            "act_id": "TEST-BCB-RES-3-2027",
+            "changes": [
+              {
+                "change": "created",
+                "fields": [],
+                "id": "bcb.w",
+                "kind": "class",
+                "substantive": true
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-05-15T12:01:02Z",
+            "lapses": [],
+            "name": "TEST-BCB-RES-3-2027: ESTRUTURAL",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "entrenched",
+            "detail": "parameter:p.lim is in the reach of obligation cn.d, entrenched by TEST-CN, a peer; only a higher level takes it over",
+            "path": "ops[0]",
+            "ref": "obligation:cn.d"
+          }
+        ],
+        "outputs": [],
+        "reason": "entrenched at ops[0]: parameter:p.lim is in the reach of obligation cn.d, entrenched by TEST-CN, a peer; only a higher level takes it over"
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:5bfed6393c4bb137a7a78aca066c14f6a3d51a8b1d9df3f516c3987165e5c12a",
+            "act_id": "TEST-SEN-LEI-8-2027",
+            "changes": [
+              {
+                "change": "created",
+                "fields": [],
+                "id": "sen.y",
+                "kind": "class",
+                "substantive": true
+              },
+              {
+                "change": "changed",
+                "domain": "reporte",
+                "fields": [
+                  {
+                    "after": [
+                      "bcb.f",
+                      "bcb.k",
+                      "instituicao_financeira",
+                      "sen.y"
+                    ],
+                    "before": [
+                      "bcb.f",
+                      "bcb.k",
+                      "instituicao_financeira"
+                    ],
+                    "path": "classes"
+                  }
+                ],
+                "id": "cn.d",
+                "kind": "reach",
+                "subjects": [
+                  "sen.y"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-05-15T12:01:02Z",
+            "lapses": [],
+            "name": "TEST-SEN-LEI-8-2027: CONDICIONA REPORTE REGULATÓRIO (SEN.Y)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:20765ea4b7c0add72cb3ba1ca8ff7e9b7ef136a5078618ea74e30fd80447b3e3",
+            "act_id": "TEST-SEN-LEI-9-2027",
+            "changes": [
+              {
+                "change": "changed",
+                "fields": [
+                  {
+                    "after": "TEST-SEN",
+                    "before": "TEST-BCB",
+                    "path": "owner"
+                  }
+                ],
+                "id": "bcb.w",
+                "kind": "class",
+                "substantive": true
+              },
+              {
+                "change": "changed",
+                "fields": [
+                  {
+                    "after": null,
+                    "before": "instituicao_financeira",
+                    "path": "parent"
+                  }
+                ],
+                "id": "sen.y",
+                "kind": "class",
+                "substantive": true
+              },
+              {
+                "change": "changed",
+                "domain": "reporte",
+                "fields": [
+                  {
+                    "after": [
+                      "bcb.f",
+                      "bcb.k",
+                      "instituicao_financeira"
+                    ],
+                    "before": [
+                      "bcb.f",
+                      "bcb.k",
+                      "instituicao_financeira",
+                      "sen.y"
+                    ],
+                    "path": "classes"
+                  }
+                ],
+                "id": "cn.d",
+                "kind": "reach",
+                "subjects": [
+                  "sen.y"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-05-16T12:01:02Z",
+            "lapses": [],
+            "name": "TEST-SEN-LEI-9-2027: CONDICIONA REPORTE REGULATÓRIO (SEN.Y)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:15e723df6ce1a9cfa5916d505691c51884c1da800285fc62170197167fd0c71d",
+            "act_id": "TEST-SEN-LEI-10-2027",
+            "changes": [
+              {
+                "change": "created",
+                "fields": [],
+                "id": "sen.q",
+                "kind": "class",
+                "substantive": true
+              },
+              {
+                "change": "changed",
+                "domain": "reporte",
+                "fields": [
+                  {
+                    "after": [
+                      "bcb.f",
+                      "bcb.k",
+                      "instituicao_financeira",
+                      "sen.q",
+                      "sen.x"
+                    ],
+                    "before": [
+                      "bcb.f",
+                      "bcb.k",
+                      "instituicao_financeira",
+                      "sen.x"
+                    ],
+                    "path": "classes"
+                  }
+                ],
+                "id": "cn.d",
+                "kind": "reach",
+                "subjects": [
+                  "sen.q"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-05-13T12:01:22Z",
+            "lapses": [],
+            "name": "TEST-SEN-LEI-10-2027: CONDICIONA REPORTE REGULATÓRIO (SEN.Q)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:df90a46abcf1ff0ae949d957a3f913e66c11f5a10e3e8492bbe45fb0c564edf7",
+            "act_id": "TEST-BCB-RES-4-2027",
+            "changes": [
+              {
+                "change": "created",
+                "fields": [],
+                "id": "bcb.h",
+                "kind": "class",
+                "substantive": true
+              },
+              {
+                "change": "changed",
+                "domain": "reporte",
+                "fields": [
+                  {
+                    "after": [
+                      "bcb.f",
+                      "bcb.h",
+                      "bcb.k",
+                      "instituicao_financeira",
+                      "sen.q",
+                      "sen.x"
+                    ],
+                    "before": [
+                      "bcb.f",
+                      "bcb.k",
+                      "instituicao_financeira",
+                      "sen.q",
+                      "sen.x"
+                    ],
+                    "path": "classes"
+                  }
+                ],
+                "id": "cn.d",
+                "kind": "reach",
+                "subjects": [
+                  "bcb.h"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-05-13T12:01:22Z",
+            "lapses": [],
+            "name": "TEST-BCB-RES-4-2027: CONDICIONA REPORTE REGULATÓRIO (BCB.H)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:62cee92cd67b3cb6dbcc6119f8d9433b410664a109d9cd1456b693d03c35bc3d",
+            "act_id": "TEST-CN-LEI-6-2027",
+            "changes": [
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "cn.x",
+                "kind": "obligation",
+                "subjects": [
+                  "bcb.h"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              },
+              {
+                "change": "changed",
+                "domain": "reporte",
+                "fields": [
+                  {
+                    "after": {
+                      "classes": {
+                        "bcb.h": "A test holding."
+                      },
+                      "object": {
+                        "action": "cn.acao",
+                        "applies_if": "always",
+                        "domain": "reporte",
+                        "evidence": "filing",
+                        "id": "cn.x",
+                        "kind": "must_do",
+                        "subject": "bcb.h",
+                        "tier": "executable"
+                      },
+                      "terms": {
+                        "cn.acao": {
+                          "id": "cn.acao",
+                          "kind": "action",
+                          "text": "Reporting to the congress."
+                        }
+                      }
+                    },
+                    "before": null,
+                    "path": "exception:cn.x"
+                  }
+                ],
+                "id": "cn.d",
+                "kind": "reach",
+                "subjects": [
+                  "bcb.h"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-08-11T12:01:24Z",
+            "lapses": [],
+            "name": "TEST-CN-LEI-6-2027: EXIGE REPORTE REGULATÓRIO (BCB.H); CONDICIONA REPORTE REGULATÓRIO (BCB.H)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:87718024fad7f91ac606279e03faf53286739e1a9525d3c8cf76b2ece054e061",
+            "act_id": "TEST-SEN-LEI-11-2027",
+            "changes": [
+              {
+                "change": "changed",
+                "fields": [
+                  {
+                    "after": null,
+                    "before": "instituicao_financeira",
+                    "path": "parent"
+                  }
+                ],
+                "id": "sen.q",
+                "kind": "class",
+                "substantive": true
+              },
+              {
+                "change": "changed",
+                "domain": "reporte",
+                "fields": [
+                  {
+                    "after": [
+                      "bcb.f",
+                      "bcb.k",
+                      "instituicao_financeira"
+                    ],
+                    "before": [
+                      "bcb.f",
+                      "bcb.h",
+                      "bcb.k",
+                      "instituicao_financeira",
+                      "sen.q"
+                    ],
+                    "path": "classes"
+                  },
+                  {
+                    "after": null,
+                    "before": {
+                      "classes": {
+                        "bcb.h": "A test holding."
+                      },
+                      "object": {
+                        "action": "cn.acao",
+                        "applies_if": "always",
+                        "domain": "reporte",
+                        "evidence": "filing",
+                        "id": "cn.x",
+                        "kind": "must_do",
+                        "subject": "bcb.h",
+                        "tier": "executable"
+                      },
+                      "terms": {
+                        "cn.acao": {
+                          "id": "cn.acao",
+                          "kind": "action",
+                          "text": "Reporting to the congress."
+                        }
+                      }
+                    },
+                    "path": "exception:cn.x"
+                  }
+                ],
+                "id": "cn.d",
+                "kind": "reach",
+                "subjects": [
+                  "bcb.h",
+                  "sen.q"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-08-13T12:01:22Z",
+            "lapses": [],
+            "name": "TEST-SEN-LEI-11-2027: CONDICIONA REPORTE REGULATÓRIO (BCB.H); CONDICIONA REPORTE REGULATÓRIO (SEN.Q)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:db20c2def69b88486768f7c3ba1b2a90e2abcf86a5a6aabca9c154bd34609c07",
+            "act_id": "TEST-BCB-RES-5-2027",
+            "changes": [
+              {
+                "change": "changed",
+                "fields": [
+                  {
+                    "after": "Any financial institution.",
+                    "before": "A test holding.",
+                    "path": "text"
+                  }
+                ],
+                "id": "bcb.h",
+                "kind": "class",
+                "substantive": true
+              },
+              {
+                "change": "changed",
+                "domain": "reporte",
+                "fields": [
+                  {
+                    "after": "Any financial institution.",
+                    "before": "A test holding.",
+                    "path": "class:bcb.h"
+                  }
+                ],
+                "id": "cn.x",
+                "kind": "reach",
+                "subjects": [
+                  "bcb.h"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-08-14T12:01:22Z",
+            "lapses": [],
+            "name": "TEST-BCB-RES-5-2027: CONDICIONA REPORTE REGULATÓRIO (BCB.H)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:0ea6c77e003e03b09882769b05faef1110a57de8f4af13535216f47fbe199783",
+            "act_id": "TEST-BCB-RES-6-2027",
+            "changes": [
+              {
+                "change": "changed",
+                "fields": [
+                  {
+                    "after": "instituicao_financeira",
+                    "before": "sen.q",
+                    "path": "parent"
+                  }
+                ],
+                "id": "bcb.h",
+                "kind": "class",
+                "substantive": true
+              },
+              {
+                "change": "changed",
+                "domain": "reporte",
+                "fields": [
+                  {
+                    "after": [
+                      "bcb.f",
+                      "bcb.h",
+                      "bcb.k",
+                      "instituicao_financeira"
+                    ],
+                    "before": [
+                      "bcb.f",
+                      "bcb.k",
+                      "instituicao_financeira"
+                    ],
+                    "path": "classes"
+                  }
+                ],
+                "id": "cn.d",
+                "kind": "reach",
+                "subjects": [
+                  "bcb.h"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-08-15T12:01:22Z",
+            "lapses": [],
+            "name": "TEST-BCB-RES-6-2027: CONDICIONA REPORTE REGULATÓRIO (BCB.H)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:5d6e774636974f0566bfae437cf84a96f5a56121628f339868e8775cfde96934",
+            "act_id": "TEST-BCB-RES-7-2027",
+            "changes": [
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "p.z",
+                "kind": "parameter",
+                "subjects": [],
+                "substantive": true,
+                "verb": "FIXA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-08-23T12:01:22Z",
+            "lapses": [],
+            "name": "TEST-BCB-RES-7-2027: FIXA REPORTE REGULATÓRIO",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:56392452f369311f766341d4ad4887df45be423a5848c294397eaff87db2d67f",
+            "act_id": "TEST-SEN-LEI-12-2027",
+            "changes": [
+              {
+                "change": "changed",
+                "domain": "reporte",
+                "fields": [
+                  {
+                    "after": "TEST-SEN",
+                    "before": "TEST-BCB",
+                    "path": "owner"
+                  }
+                ],
+                "id": "p.z",
+                "kind": "parameter",
+                "subjects": [],
+                "substantive": true,
+                "verb": "FIXA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2030-05-18T12:01:22Z",
+            "lapses": [],
+            "name": "TEST-SEN-LEI-12-2027: FIXA REPORTE REGULATÓRIO",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "breaks_pending",
+            "detail": "TEST-SEN-LEI-12-2027 would fail entrenched at ops[0]: parameter:p.z is in the reach of obligation cn.z, entrenched by TEST-CN, a peer; only a higher level takes it over",
+            "path": "act",
+            "ref": "act:TEST-SEN-LEI-12-2027"
+          }
+        ],
+        "outputs": [],
+        "reason": "breaks_pending at act: TEST-SEN-LEI-12-2027 would fail entrenched at ops[0]: parameter:p.z is in the reach of obligation cn.z, entrenched by TEST-CN, a peer; only a higher level takes it over"
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:46f151f557950daac894644c9252a9d1e5fc3feb67b516e0667c4af7ea9b23cf",
+            "act_id": "TEST-CN-LEI-7-2027",
+            "changes": [
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "cn.z",
+                "kind": "obligation",
+                "subjects": [
+                  "instituicao_financeira"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "obligation:cn.z",
+                "kind": "entrenchment",
+                "substantive": true
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2030-05-19T12:01:23Z",
+            "lapses": [],
+            "name": "TEST-CN-LEI-7-2027: EXIGE REPORTE REGULATÓRIO (INSTITUICAO FINANCEIRA)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      }
+    ],
+    "queries": [
+      {
+        "answer": {
+          "applicable": [
+            {
+              "obligation": {
+                "action": "cn.acao",
+                "applies_if": "always",
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.x",
+                "kind": "must_do",
+                "overrides": [
+                  "cn.d"
+                ],
+                "subject": "bcb.h",
+                "text": "An exception for holdings.",
+                "tier": "executable"
+              },
+              "parameters": {}
+            }
+          ],
+          "as_of": "2027-08-22T12:01:25Z",
+          "at": "2027-08-12T13:01:22Z",
+          "final": true,
+          "set_aside": [
+            {
+              "by": [
+                "cn.x"
+              ],
+              "obligation_id": "cn.d"
+            }
+          ],
+          "snapshot_digest": "sha256:6c2a56434d02bdba9d0fb965d25d9f86bfe2b7b382be10707a31d18e6b9766f9",
+          "undetermined": []
+        },
+        "query": {
+          "activities": [],
+          "at": "2027-08-12T13:01:22Z",
+          "attrs": {
+            "cn.carteira": "1000"
+          },
+          "class": "bcb.h"
+        }
+      },
+      {
+        "answer": {
+          "applicable": [
+            {
+              "obligation": {
+                "action": "cn.acao",
+                "applies_if": {
+                  "attr": "cn.carteira",
+                  "op": ">=",
+                  "param": "p.lim"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.d",
+                "kind": "must_do",
+                "subject": "instituicao_financeira",
+                "text": "An institution whose portfolio reaches the central bank's limit reports to the congress.",
+                "tier": "executable"
+              },
+              "parameters": {
+                "p.lim": "100"
+              }
+            },
+            {
+              "obligation": {
+                "action": "cn.acao",
+                "applies_if": "always",
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.x",
+                "kind": "must_do",
+                "overrides": [
+                  "cn.d"
+                ],
+                "subject": "bcb.h",
+                "text": "An exception for holdings.",
+                "tier": "executable"
+              },
+              "parameters": {}
+            }
+          ],
+          "as_of": "2027-08-22T12:01:25Z",
+          "at": "2027-08-16T12:01:22Z",
+          "final": true,
+          "set_aside": [],
+          "snapshot_digest": "sha256:85df7e2152df4e8c3e07d35ff86d62681b2e5269181928eccce9be64b1adf67f",
+          "undetermined": []
+        },
+        "query": {
+          "activities": [],
+          "at": "2027-08-16T12:01:22Z",
+          "attrs": {
+            "cn.carteira": "1000"
+          },
+          "class": "bcb.h"
+        }
+      }
+    ],
+    "snapshots": [
+      {
+        "at": "2027-05-15T12:01:02Z",
+        "snapshot": {
+          "at": "2027-05-15T12:01:02Z",
+          "classes": {
+            "bcb.f": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "id": "bcb.f",
+                "label": "F",
+                "parent": "instituicao_financeira",
+                "text": "A test firm."
+              },
+              "owner": "TEST-BCB"
+            },
+            "bcb.h": {
+              "act": "TEST-BCB-RES-4-2027",
+              "object": {
+                "id": "bcb.h",
+                "label": "H",
+                "parent": "sen.q",
+                "text": "A test holding."
+              },
+              "owner": "TEST-BCB"
+            },
+            "bcb.k": {
+              "act": "TEST-SEN-LEI-3-2027",
+              "object": {
+                "id": "bcb.k",
+                "label": "K",
+                "parent": "instituicao_financeira",
+                "text": "A test kind."
+              },
+              "owner": "TEST-SEN"
+            },
+            "bcb.w": {
+              "act": "TEST-BCB-RES-3-2027",
+              "object": {
+                "id": "bcb.w",
+                "label": "W",
+                "text": "Another class nobody reads."
+              },
+              "owner": "TEST-BCB"
+            },
+            "bcb.z": {
+              "act": "TEST-SEN-LEI-4-2027",
+              "object": {
+                "id": "bcb.z",
+                "label": "Z",
+                "text": "A test class the senate now defines."
+              },
+              "owner": "TEST-SEN"
+            },
+            "instituicao_financeira": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "instituicao_financeira",
+                "label": "Instituição financeira",
+                "text": "Any institution the regulator authorizes."
+              },
+              "owner": "TEST-CN"
+            },
+            "sen.q": {
+              "act": "TEST-SEN-LEI-10-2027",
+              "object": {
+                "id": "sen.q",
+                "label": "Q",
+                "parent": "instituicao_financeira",
+                "text": "A class of the senate's."
+              },
+              "owner": "TEST-SEN"
+            },
+            "sen.x": {
+              "act": "TEST-SEN-LEI-6-2027",
+              "object": {
+                "id": "sen.x",
+                "label": "X",
+                "text": "A class of the senate's."
+              },
+              "owner": "TEST-SEN"
+            },
+            "sen.y": {
+              "act": "TEST-SEN-LEI-8-2027",
+              "object": {
+                "id": "sen.y",
+                "label": "Y",
+                "parent": "instituicao_financeira",
+                "text": "Another class of the senate's."
+              },
+              "owner": "TEST-SEN"
+            }
+          },
+          "digest": "sha256:2d1347f6beb74932086d6feb963b5cf4cf3e21cead63bbe7924d94858daad741",
+          "entrenched": [
+            "obligation:cn.d"
+          ],
+          "excepted": {},
+          "lapsed": [],
+          "obligations": {
+            "cn.d": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": {
+                  "attr": "cn.carteira",
+                  "op": ">=",
+                  "param": "p.lim"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.d",
+                "kind": "must_do",
+                "subject": "instituicao_financeira",
+                "text": "An institution whose portfolio reaches the central bank's limit reports to the congress.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.e": {
+              "act": "TEST-CN-LEI-3-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": "always",
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.e",
+                "kind": "must_do",
+                "overrides": [
+                  "cn.d"
+                ],
+                "subject": "bcb.k",
+                "text": "An exception for kind K.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            }
+          },
+          "parameters": {
+            "p.lim": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.lim",
+                "kind": "amount",
+                "text": "The portfolio from which the congress's duty applies.",
+                "unit": "BRL",
+                "value": "100"
+              },
+              "owner": "TEST-BCB"
+            }
+          },
+          "purposes_due": [],
+          "terms": {
+            "cn.acao": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "cn.acao",
+                "kind": "action",
+                "label": "Reportar",
+                "text": "Reporting to the congress."
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.carteira": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "cn.carteira",
+                "kind": "attribute",
+                "label": "Carteira",
+                "text": "The portfolio, in reais.",
+                "unit": "BRL"
+              },
+              "owner": "TEST-CN"
+            }
+          }
+        }
+      },
+      {
+        "at": "2027-08-12T13:01:22Z",
+        "snapshot": {
+          "at": "2027-08-12T13:01:22Z",
+          "classes": {
+            "bcb.f": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "id": "bcb.f",
+                "label": "F",
+                "parent": "instituicao_financeira",
+                "text": "A test firm."
+              },
+              "owner": "TEST-BCB"
+            },
+            "bcb.h": {
+              "act": "TEST-BCB-RES-4-2027",
+              "object": {
+                "id": "bcb.h",
+                "label": "H",
+                "parent": "sen.q",
+                "text": "A test holding."
+              },
+              "owner": "TEST-BCB"
+            },
+            "bcb.k": {
+              "act": "TEST-SEN-LEI-3-2027",
+              "object": {
+                "id": "bcb.k",
+                "label": "K",
+                "parent": "instituicao_financeira",
+                "text": "A test kind."
+              },
+              "owner": "TEST-SEN"
+            },
+            "bcb.w": {
+              "act": "TEST-SEN-LEI-9-2027",
+              "object": {
+                "id": "bcb.w",
+                "label": "W",
+                "text": "Another class nobody reads."
+              },
+              "owner": "TEST-SEN"
+            },
+            "bcb.z": {
+              "act": "TEST-SEN-LEI-4-2027",
+              "object": {
+                "id": "bcb.z",
+                "label": "Z",
+                "text": "A test class the senate now defines."
+              },
+              "owner": "TEST-SEN"
+            },
+            "instituicao_financeira": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "instituicao_financeira",
+                "label": "Instituição financeira",
+                "text": "Any institution the regulator authorizes."
+              },
+              "owner": "TEST-CN"
+            },
+            "sen.q": {
+              "act": "TEST-SEN-LEI-10-2027",
+              "object": {
+                "id": "sen.q",
+                "label": "Q",
+                "parent": "instituicao_financeira",
+                "text": "A class of the senate's."
+              },
+              "owner": "TEST-SEN"
+            },
+            "sen.x": {
+              "act": "TEST-SEN-LEI-6-2027",
+              "object": {
+                "id": "sen.x",
+                "label": "X",
+                "text": "A class of the senate's."
+              },
+              "owner": "TEST-SEN"
+            },
+            "sen.y": {
+              "act": "TEST-SEN-LEI-9-2027",
+              "object": {
+                "id": "sen.y",
+                "label": "Y",
+                "text": "Another class of the senate's."
+              },
+              "owner": "TEST-SEN"
+            }
+          },
+          "digest": "sha256:6c2a56434d02bdba9d0fb965d25d9f86bfe2b7b382be10707a31d18e6b9766f9",
+          "entrenched": [
+            "obligation:cn.d"
+          ],
+          "excepted": {
+            "cn.d": {
+              "cn.x": [
+                "bcb.h"
+              ]
+            }
+          },
+          "lapsed": [],
+          "obligations": {
+            "cn.d": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": {
+                  "attr": "cn.carteira",
+                  "op": ">=",
+                  "param": "p.lim"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.d",
+                "kind": "must_do",
+                "subject": "instituicao_financeira",
+                "text": "An institution whose portfolio reaches the central bank's limit reports to the congress.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.e": {
+              "act": "TEST-CN-LEI-3-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": "always",
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.e",
+                "kind": "must_do",
+                "overrides": [
+                  "cn.d"
+                ],
+                "subject": "bcb.k",
+                "text": "An exception for kind K.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.x": {
+              "act": "TEST-CN-LEI-6-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": "always",
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.x",
+                "kind": "must_do",
+                "overrides": [
+                  "cn.d"
+                ],
+                "subject": "bcb.h",
+                "text": "An exception for holdings.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            }
+          },
+          "parameters": {
+            "p.lim": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.lim",
+                "kind": "amount",
+                "text": "The portfolio from which the congress's duty applies.",
+                "unit": "BRL",
+                "value": "100"
+              },
+              "owner": "TEST-BCB"
+            }
+          },
+          "purposes_due": [],
+          "terms": {
+            "cn.acao": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "cn.acao",
+                "kind": "action",
+                "label": "Reportar",
+                "text": "Reporting to the congress."
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.carteira": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "cn.carteira",
+                "kind": "attribute",
+                "label": "Carteira",
+                "text": "The portfolio, in reais.",
+                "unit": "BRL"
+              },
+              "owner": "TEST-CN"
+            }
+          }
+        }
+      }
+    ]
+  },
+  "network": "rp:vectors"
+}

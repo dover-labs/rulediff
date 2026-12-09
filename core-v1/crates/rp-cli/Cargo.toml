@@ -1,0 +1,15 @@
+[package]
+name = "rp-cli"
+description = "RuleDiff v1 command-line verifier and query tool"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "rp"
+path = "src/main.rs"
+
+[dependencies]
+rp = { path = "../rp" }
+envelope.workspace = true

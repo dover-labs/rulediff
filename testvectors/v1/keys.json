@@ -1,0 +1,46 @@
+{
+  "bcb1": {
+    "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+    "public_hex": "855e2d719fee2f0bb0b524fbb457ec9ae33694aae964fa4b5dad5300f0347fc8"
+  },
+  "bcb2": {
+    "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+    "public_hex": "9edd4b59865bc9c44d4c42d3678a4e5aa75062a0fb6e60f4575f3c4d6348edd4"
+  },
+  "bcb3": {
+    "key_id": "ed25519:27fdd2edb2557b5708de7cebc3db3d6c00188d692b757db5c0c9beafe6025dd0",
+    "public_hex": "67b1130eff0616573b091c6d590a01ae8e5046ef99f6d7b1187ddc8ac6268574"
+  },
+  "bcb4": {
+    "key_id": "ed25519:c431acacf56e7cffbde70bc115af2fd97b2ef5ba090c8bf6874774c70ce29143",
+    "public_hex": "e954cf4652e6a02c66717318d27c67fc0ccd8b809cca9944f8453ed18884b784"
+  },
+  "census1": {
+    "key_id": "ed25519:69eee9d7e9a661e5559427e2fa24cc9a813b3041dd613c2b0e7dff24df4840d2",
+    "public_hex": "dc9eb13143583d8184b733dc60acd06fc42a3e4db8efca0b768fab380abcbbe2"
+  },
+  "cn1": {
+    "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+    "public_hex": "ad0739494d8214326e6384185f4ff753706f21d6c309ce4325709b5272b3ff44"
+  },
+  "cn2": {
+    "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+    "public_hex": "b197207799e2b49ca137ec43f3f5759a8e4edb76e56faaab460504e9f77ec747"
+  },
+  "cn3": {
+    "key_id": "ed25519:8b30d936f56f7016124c894b9b075f0011d3d87a5a250ae59252cefe137d2d6a",
+    "public_hex": "302ae67d6af44b94ca3599c4c271d2bddc28f4a900dc3a116d3d321aea517ce0"
+  },
+  "cvm1": {
+    "key_id": "ed25519:fe1cb49fff6aaa1a42ffb6637f82c7747dbab7f285338df8bb308160887a76e9",
+    "public_hex": "146b6b6e044867028ae9d0627393b0e76f264dfb508083f0a115ac18849d76a0"
+  },
+  "intruder": {
+    "key_id": "ed25519:ec52f25958f07dfdd576341c636638d943459d1fa41281b06554207c8ac77289",
+    "public_hex": "93aec9341ec9cb87e9925eb4df6bbf21100920360f45ace961d2728cdc23a92a"
+  },
+  "sen1": {
+    "key_id": "ed25519:68e008b2639affd485793e3bffe80f59dbb164e9bbfeb754444c017b69a5ab98",
+    "public_hex": "6a000a2876a3a1182cb5f117372418d672a2c37dcfdf9f7515e0ad8b29698ffe"
+  }
+}

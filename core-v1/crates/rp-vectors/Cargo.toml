@@ -1,0 +1,14 @@
+[package]
+name = "rp-vectors"
+description = "RuleDiff v1 deterministic test-vector generator and checker"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+rp = { path = "../rp" }
+envelope.workspace = true
+curve25519-dalek = "4.1"
+sha2 = "0.10"
+base64 = "0.22"

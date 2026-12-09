@@ -1,0 +1,3943 @@
+{
+  "about": "Draft 6: a peer is not bound by another's protection (a duty entrenched by the securities regulator, reading the central bank's term and binding its classes, leaves them the central bank's to move), while the central bank, below the congress, stays bound by the congress's; a lapse a higher act causes is not its own change; protection that has ended protects nothing from a later narrowing; an exception outside the duty sets nothing aside; overlapping rings of overrides are one finding per component; findings at one path are ordered by ref; a choice's tier finding names its minimum; C11 compares findings by code, path and ref; a lapsed act is listed in snapshots and causes nothing in a diff.",
+  "entries": [
+    {
+      "note": "genesis",
+      "record": {
+        "census_sources": [
+          "dc9eb13143583d8184b733dc60acd06fc42a3e4db8efca0b768fab380abcbbe2"
+        ],
+        "created_at": "2027-02-01T12:00:00Z",
+        "issuers": [
+          {
+            "entrenchment": {
+              "delay": "P90D",
+              "majority_bp": "6000",
+              "members": "100"
+            },
+            "id": "TEST-CN",
+            "instruments": [
+              "LEI"
+            ],
+            "keys": [
+              "ad0739494d8214326e6384185f4ff753706f21d6c309ce4325709b5272b3ff44",
+              "b197207799e2b49ca137ec43f3f5759a8e4edb76e56faaab460504e9f77ec747",
+              "302ae67d6af44b94ca3599c4c271d2bddc28f4a900dc3a116d3d321aea517ce0"
+            ],
+            "name": "Congresso (teste)",
+            "rank": "3",
+            "threshold": "2"
+          },
+          {
+            "id": "TEST-BCB",
+            "instruments": [
+              "RES",
+              "CIRC"
+            ],
+            "keys": [
+              "855e2d719fee2f0bb0b524fbb457ec9ae33694aae964fa4b5dad5300f0347fc8",
+              "9edd4b59865bc9c44d4c42d3678a4e5aa75062a0fb6e60f4575f3c4d6348edd4",
+              "67b1130eff0616573b091c6d590a01ae8e5046ef99f6d7b1187ddc8ac6268574"
+            ],
+            "name": "Banco Central (teste)",
+            "rank": "1",
+            "threshold": "2"
+          },
+          {
+            "entrenchment": {
+              "delay": "P30D",
+              "majority_bp": "8000",
+              "members": "5"
+            },
+            "id": "TEST-CVM",
+            "instruments": [
+              "RES"
+            ],
+            "keys": [
+              "146b6b6e044867028ae9d0627393b0e76f264dfb508083f0a115ac18849d76a0"
+            ],
+            "name": "Comissão de Valores (teste)",
+            "rank": "1",
+            "threshold": "1"
+          }
+        ],
+        "network": "rp:vectors",
+        "schema": "rp.genesis/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "8H0Cg0PdlwY6cXV3bCG3fXdwOpasySL1SxgB4RQXCCbP8gAp81mHgawiJz3ExnEDiNv1zFlOhiRpKG2aEjnwDA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "8g9cRX+JegDQYm2stCylMkyqTTIhmk2xrld4iW2uX+QG/RpYQfdL1pDFqs2Pe2KVZP3wg1LVkmC/x4P2N/ZyCg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "qKbzoC8jippX5vcEA66vjWTJmlADzbcynXFPWUyCrd+LUa24d/F41afTgk9MNFZ+cwotxbR3wMQ0OAOUvOw9DA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "x/zwvh5YLxzcWjELxs/CCILvrDTxoPwbO4dBJBINYcIwwicnlPFgCe7rYSVZP7+a1e7lz745fggTXY8cwkmnDQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:fe1cb49fff6aaa1a42ffb6637f82c7747dbab7f285338df8bb308160887a76e9",
+            "value": "Q7KOp2+LAcufyCLDka0fznoxd9FxXVd0tqxFumT6ZwAflyu0Df3Ejh/JLLqoTWq4fD5G/zBtQspuV7aJErX5Dw=="
+          }
+        ]
+      },
+      "time": "2027-02-01T12:00:00Z"
+    },
+    {
+      "note": "the founding law: cn.sigilo binds every financial institution",
+      "record": {
+        "act_id": "TEST-CN-LEI-1-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "100",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "51"
+        },
+        "in_force_from": "2027-02-02T12:01:00Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "1",
+        "ops": [
+          {
+            "class": {
+              "id": "instituicao_financeira",
+              "label": "Instituição financeira",
+              "text": "Any institution the regulator authorizes to operate."
+            },
+            "op": "put_class"
+          },
+          {
+            "class": {
+              "id": "credor_autorizado",
+              "label": "Credor autorizado",
+              "parent": "instituicao_financeira",
+              "text": "An institution authorized to lend."
+            },
+            "op": "put_class"
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "compartilhar_dados_sem_consentimento",
+              "kind": "action",
+              "label": "Compartilhar dados sem consentimento",
+              "text": "Passing a customer's personal data to a third party without the customer's consent."
+            }
+          },
+          {
+            "obligation": {
+              "action": "compartilhar_dados_sem_consentimento",
+              "applies_if": "always",
+              "domain": "privacidade",
+              "evidence": "log",
+              "id": "cn.sigilo",
+              "kind": "must_not",
+              "subject": "instituicao_financeira",
+              "text": "A financial institution does not pass a customer's personal data to a third party without the customer's consent.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          }
+        ],
+        "published_at": "2027-02-01T12:01:00Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "consent-complaints",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-02-01T12:01:00Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Customer data stays with the customer unless the customer consents."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "s4ZrWNPDNI0B9EgUXlfl7xWw0iqRIY05uOgQA16P6m2eMnokb3yOf33OTLKvEApvDsX6J2z2AYHi2o2FJuWaBQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "/JR0taaeVpEqbnIgWz564w3QQVMHzZJwfsO0KIcpO8bq3TkolBtetTOGs8r/4nqZOVzNh8/NI5Q26BItoatBAg=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:01:00Z"
+    },
+    {
+      "note": "its entrenchment, in force from day 90",
+      "record": {
+        "act_id": "TEST-CN-LEI-2-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "100",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "60"
+        },
+        "in_force_from": "2027-05-02T12:01:30Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "2",
+        "ops": [
+          {
+            "op": "entrench",
+            "target": {
+              "id": "cn.sigilo",
+              "kind": "obligation"
+            }
+          }
+        ],
+        "published_at": "2027-02-01T12:01:30Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "gJCXD+TJdvGMFU8j6HwmcMJW/Gd35rUhT68jG3RrORDSKsz25iDIY8CIlK+sxd8xeckQYw6A9ZOsRs0+bVUGDg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "Pdq0W4lXb9DjUdXOy5M/rH5lb1B+G/JlRIwonBt4WlksrbYWlQybOmdAgkUJIHQgcIZFYStUPr5sFNvyGJwaDQ=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:01:30Z"
+    },
+    {
+      "note": "the central bank's credit resolution, with its term revisar_modelo_risco",
+      "record": {
+        "act_id": "TEST-BCB-RES-1-2027",
+        "in_force_from": "2027-02-11T12:02:00Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "1",
+        "ops": [
+          {
+            "op": "put_term",
+            "term": {
+              "id": "concessao_credito",
+              "kind": "activity",
+              "label": "Concessão de crédito",
+              "text": "Granting credit to a customer."
+            }
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "carteira_credito",
+              "kind": "attribute",
+              "label": "Carteira de crédito",
+              "text": "The institution's outstanding credit portfolio, in reais.",
+              "unit": "BRL"
+            }
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "reportar_operacao_credito",
+              "kind": "action",
+              "label": "Reportar operação de crédito",
+              "text": "Filing a report of a credit operation with the supervisor."
+            }
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "manter_politica_risco",
+              "kind": "action",
+              "label": "Manter política de risco de crédito",
+              "text": "Keeping a credit-risk policy adequate to the institution's portfolio."
+            }
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "revisar_modelo_risco",
+              "kind": "action",
+              "label": "Revisar modelo de risco",
+              "text": "Reviewing the credit-risk model."
+            }
+          },
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "limite_reporte_credito",
+              "kind": "amount",
+              "text": "The portfolio from which an institution reports credit operations.",
+              "unit": "BRL",
+              "value": "1000000"
+            }
+          },
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "prazos",
+              "id": "prazo_reporte_credito",
+              "kind": "days",
+              "text": "Days to file a credit-operation report.",
+              "unit": "days",
+              "value": "10"
+            }
+          },
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "governanca",
+              "id": "revisao_modelo_min",
+              "kind": "days",
+              "text": "The shortest interval between model reviews.",
+              "unit": "days",
+              "value": "30"
+            }
+          },
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "governanca",
+              "id": "revisao_modelo_max",
+              "kind": "days",
+              "text": "The longest interval between model reviews.",
+              "unit": "days",
+              "value": "180"
+            }
+          },
+          {
+            "obligation": {
+              "action": "reportar_operacao_credito",
+              "applies_if": {
+                "all": [
+                  {
+                    "activity": "concessao_credito"
+                  },
+                  {
+                    "attr": "carteira_credito",
+                    "op": ">=",
+                    "param": "limite_reporte_credito"
+                  }
+                ]
+              },
+              "deadline": {
+                "within_days": "prazo_reporte_credito"
+              },
+              "domain": "reporte",
+              "evidence": "filing",
+              "id": "bcb.reporte-credito",
+              "kind": "must_report",
+              "subject": "credor_autorizado",
+              "text": "An authorized lender whose portfolio reaches the limit reports each credit operation within the deadline.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          },
+          {
+            "obligation": {
+              "action": "manter_politica_risco",
+              "applies_if": {
+                "activity": "concessao_credito"
+              },
+              "domain": "governanca",
+              "evidence": "control",
+              "id": "bcb.politica-risco",
+              "kind": "must_implement",
+              "subject": "credor_autorizado",
+              "text": "An authorized lender keeps a credit-risk policy adequate to the size and risk of its portfolio.",
+              "tier": "principle"
+            },
+            "op": "put_obligation"
+          },
+          {
+            "obligation": {
+              "action": "revisar_modelo_risco",
+              "applies_if": {
+                "activity": "concessao_credito"
+              },
+              "choice": {
+                "max": "revisao_modelo_max",
+                "min": "revisao_modelo_min"
+              },
+              "domain": "governanca",
+              "evidence": "record",
+              "id": "bcb.revisao-modelo",
+              "kind": "must_do",
+              "subject": "credor_autorizado",
+              "text": "An authorized lender reviews its credit-risk model at an interval it declares, within the bounds.",
+              "tier": "parameterized"
+            },
+            "op": "put_obligation"
+          }
+        ],
+        "published_at": "2027-02-01T12:02:00Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "reports-filed",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-03-07T12:02:00Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Large credit exposures are visible to the supervisor within days."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "qMB9+SCp5eK6xE3CVCSzfx76Iim1qdeAllfXWb/99YEoIWM+/8U7jxFUExwnxnc4TkQDBznQV+smVHaOge8MDw=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "zzeDE+V+3bv6Vjn+zzV/GmoSx8UsOTldw+8KhlssQr131Ok4301eecVxf0KUUf8369XvLESgj0d++UHOhOfmDQ=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:02:00Z"
+    },
+    {
+      "note": "the securities regulator, with its board's vote, creates and entrenches a duty on the congress's lenders that reads the central bank's term: allowed, and the term stays the central bank's to move",
+      "record": {
+        "act_id": "TEST-CVM-RES-30-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "5",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "4"
+        },
+        "in_force_from": "2027-06-11T12:00:01Z",
+        "instrument": "RES",
+        "issuer": "TEST-CVM",
+        "network": "rp:vectors",
+        "number": "30",
+        "ops": [
+          {
+            "obligation": {
+              "action": "revisar_modelo_risco",
+              "applies_if": "always",
+              "domain": "governanca",
+              "evidence": "record",
+              "id": "cvm.revisao",
+              "kind": "must_do",
+              "subject": "credor_autorizado",
+              "text": "A lender reviews its risk model.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          },
+          {
+            "op": "entrench",
+            "target": {
+              "id": "cvm.revisao",
+              "kind": "obligation"
+            }
+          }
+        ],
+        "published_at": "2027-05-12T12:00:01Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-06-15T12:00:01Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:fe1cb49fff6aaa1a42ffb6637f82c7747dbab7f285338df8bb308160887a76e9",
+            "value": "M3LNVvhm4V6ZlMyPz6wrOeF+/D1IEzkeM5Lt7a4MK1g6dkDh3AiebmhKhea5k3tUqGo1Q6d5eOgCJrck3GJqCQ=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:00:01Z"
+    },
+    {
+      "note": "after the duty takes effect, the central bank redefines its term: a peer of the duty's owner is not bound by its protection, and the move is named on the duty as a change of reach",
+      "record": {
+        "act_id": "TEST-BCB-RES-30-2027",
+        "in_force_from": "2027-06-12T12:00:01Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "30",
+        "ops": [
+          {
+            "op": "put_term",
+            "term": {
+              "id": "revisar_modelo_risco",
+              "kind": "action",
+              "label": "Revisar modelo de risco",
+              "text": "Reviewing the credit-risk model and its validation data."
+            }
+          }
+        ],
+        "published_at": "2027-05-12T12:00:02Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "6UsbRFVx02O9dZ5kmQ2BKlnlxM2FV0USSL5VlqYBqJqVMJjUQBDQZ04ppCsK/9p+iczr+XWVaecjUlT6RKoSDQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "I/rS4wzqqev4PaRXPoteK/uymnZNw3OxdF50v+qFv89ymwCvuulrpHnOU04gWOIrSdQJLboByPzwbFBvPLZ+DA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:00:02Z"
+    },
+    {
+      "note": "the central bank adds a class under the lenders: both protected duties now bind it",
+      "record": {
+        "act_id": "TEST-BCB-RES-31-2027",
+        "in_force_from": "2027-06-13T12:00:01Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "31",
+        "ops": [
+          {
+            "class": {
+              "id": "bcb.digital",
+              "label": "Credor digital",
+              "parent": "credor_autorizado",
+              "text": "An authorized lender operating only online."
+            },
+            "op": "put_class"
+          }
+        ],
+        "published_at": "2027-05-12T12:00:03Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "5OZ9S58ar2V1cAWjsysSjo8Z9NlDuPU8vV3RDjYq0AmhV5uxYu6xbnRW10+8o5n1undg0dwEjUW0+DTzZCHIBw=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "ww72TG0K0ksX389RZY9ihpdBxNyXjQuBqwkJTAVsevLMXnFUmKLLnd43lQue50vq6Coq6UPefzOgeq5IAdu4Cw=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:00:03Z"
+    },
+    {
+      "note": "and moves it out from under the lenders: the securities regulator's duty no longer binds it, which a peer may do; the congress's duty still does",
+      "record": {
+        "act_id": "TEST-BCB-RES-32-2027",
+        "in_force_from": "2027-06-14T12:00:01Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "32",
+        "ops": [
+          {
+            "class": {
+              "id": "bcb.digital",
+              "label": "Credor digital",
+              "parent": "instituicao_financeira",
+              "text": "An authorized lender operating only online."
+            },
+            "op": "put_class"
+          }
+        ],
+        "published_at": "2027-05-12T12:00:04Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "Ha3TVLNR7HgKYkT7S4KLzGAKG3mheHekEqA3iqe8n+K5HT0253e1MgZ6EEB1kOxhNtJ/NLKi1+muckQKkghpBg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "y8c51aJsjXNHE34WPJzCncBfHk7nFaaUpn3Ah9a/6mcrO8YEXN8ikj6toRld4rnTPEUq6tasCtzp4qZp6jAKDg=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:00:04Z"
+    },
+    {
+      "note": "refused (entrenched): moving it out of the financial institutions would narrow the congress's protected duty, and the central bank ranks below the congress",
+      "record": {
+        "act_id": "TEST-BCB-RES-33-2027",
+        "in_force_from": "2027-06-15T12:00:01Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "33",
+        "ops": [
+          {
+            "class": {
+              "id": "bcb.digital",
+              "label": "Credor digital",
+              "text": "An authorized lender operating only online."
+            },
+            "op": "put_class"
+          }
+        ],
+        "published_at": "2027-05-12T12:00:05Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "QU2N+hQ+dG4oAKtkgOWeHBluz+uuMvToM2A53J1/hiyHAWtb0z/NqQ2Pru4WFFtQhN0tgNOPiCBX7/3IZgAFAA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "3xBu0uA+BaOpVNBCDVelFhoAEymURqSho4A9LtyM+GnFxLOUtMx5wqPYQduyRVwhWkJZBvljEa9KvUvXVXcxCA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:00:05Z"
+    },
+    {
+      "note": "the central bank creates a parameter",
+      "record": {
+        "act_id": "TEST-BCB-RES-34-2027",
+        "in_force_from": "2027-05-13T12:00:10Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "34",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "prazos",
+              "id": "p.rot",
+              "kind": "count",
+              "text": "A test parameter.",
+              "unit": "units",
+              "value": "1"
+            }
+          }
+        ],
+        "published_at": "2027-05-12T12:00:10Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "chJfE92CtixhuI7DZ1QVI1COaQYuBOCtC6BMMh+QvDB2K9/6YJbZZvkHwSTP0UyvlRwWXTMI2W2t267e4LQVAA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "9k4aF4b8hRRx9Exv/PcYkNbAqC49/Xt4mP9+UxpNqU/afcPFAaCXyxM4ANJD+gyAjcaNQxykATnJ/Um+vG9LDQ=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:00:10Z"
+    },
+    {
+      "note": "and enacts, for day 60, a new class under the financial institutions and a new value for the parameter",
+      "record": {
+        "act_id": "TEST-BCB-RES-35-2027",
+        "in_force_from": "2027-07-11T12:00:11Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "35",
+        "ops": [
+          {
+            "class": {
+              "id": "bcb.nova",
+              "label": "Nova",
+              "parent": "instituicao_financeira",
+              "text": "A new kind of institution."
+            },
+            "op": "put_class"
+          },
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "prazos",
+              "id": "p.rot",
+              "kind": "count",
+              "text": "A test parameter.",
+              "unit": "units",
+              "value": "7"
+            }
+          }
+        ],
+        "published_at": "2027-05-12T12:00:11Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "D4jxajTqeVGyuDmW28PAP2DbhKTzNQx4xl+uCKM7H4ayEzkHlf/2uHGZ59HiDV9D78vfVTdwI1R+kmZPusF5Dw=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "/+FRf50ianPwPVeoar5O4vr0EP87L+hhuL/V3J6WKJj7aASyai8T0nwbNMKW87RlcqYhSKPe4jX2aN8kCh1KCg=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:00:11Z"
+    },
+    {
+      "note": "an ordinary law takes the parameter over from day 10: the central bank's pending act would put a parameter it no longer owns, so it lapses whole, its class included (listed in the report). The class it would have added under the protected duty is not the law's own change, so the law needs no vote",
+      "record": {
+        "act_id": "TEST-CN-LEI-30-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "100",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "51"
+        },
+        "in_force_from": "2027-05-22T12:00:12Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "30",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "prazos",
+              "id": "p.rot",
+              "kind": "count",
+              "text": "A test parameter.",
+              "unit": "units",
+              "value": "2"
+            }
+          }
+        ],
+        "published_at": "2027-05-12T12:00:12Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "P3LtY0Njczl5kH3hRnMBfINwdaEdGORfMj8dwDl5/qsWUJGEJx4rSxk116rojWtL7wH9J8dz2VT7rU8VIQk8Cg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "7yB9IzxfLppT9Fx7TIz+zfyr5D2fJdUdq/2Pv2dDVDEQNcPE5JK8EOyoHrniqghfCJ3g9OQjl0RmkSRxE+oHBQ=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:00:12Z"
+    },
+    {
+      "note": "the central bank adds a group and a firm under the financial institutions",
+      "record": {
+        "act_id": "TEST-BCB-RES-36-2027",
+        "in_force_from": "2027-05-13T12:00:20Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "36",
+        "ops": [
+          {
+            "class": {
+              "id": "bcb.g2",
+              "label": "G2",
+              "parent": "instituicao_financeira",
+              "text": "A test group."
+            },
+            "op": "put_class"
+          },
+          {
+            "class": {
+              "id": "bcb.f2",
+              "label": "F2",
+              "parent": "instituicao_financeira",
+              "text": "A test firm."
+            },
+            "op": "put_class"
+          }
+        ],
+        "published_at": "2027-05-12T12:00:20Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "OaQqidqriQO2sVqucVCbx/Lbtmo4CvapDUMgckxpV1lMU5bcONZKfVmGdP+9BKW5GDDvirT9pF0/zVLd/2mMDA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "Am++MJ6Yds02XyjTMWUqX+6ZFtXprOLjduP84NCO3vzcsRIoWPQFdX/7uF24nmZ5NZUlo1/dp9w4A90xJm27AA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:00:20Z"
+    },
+    {
+      "note": "with the vote, the congress releases its duty from day 100",
+      "record": {
+        "act_id": "TEST-CN-LEI-31-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "100",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "60"
+        },
+        "in_force_from": "2027-08-20T12:00:21Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "31",
+        "ops": [
+          {
+            "op": "disentrench",
+            "target": {
+              "id": "cn.sigilo",
+              "kind": "obligation"
+            }
+          }
+        ],
+        "published_at": "2027-05-12T12:00:21Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "gP7/WlAgE4P3BLHd4rRnX+DeEXqRdzG9noYFKtJ7birBgmr7WNK4fzJ3HYH37EhatQR592mXiHmJ82YJ588PBg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "6NQAsuYJTbY1s1FNy2M2cy54JWsJboFKOdU9cpucuMx8RGw+Hf5Jy5LS3qsaUXolUxFUNhcbrHXs2ge+RVU6Dw=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:00:21Z"
+    },
+    {
+      "note": "and, by an ordinary law, takes the group out of the financial system from day 120",
+      "record": {
+        "act_id": "TEST-CN-LEI-32-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "100",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "51"
+        },
+        "in_force_from": "2027-09-09T12:00:22Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "32",
+        "ops": [
+          {
+            "class": {
+              "id": "bcb.g2",
+              "label": "G2",
+              "text": "A test group outside the financial system."
+            },
+            "op": "put_class"
+          }
+        ],
+        "published_at": "2027-05-12T12:00:22Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "jgQnbb4AAimR+zGN3Uci/ZQ9pP2JDxs3bdFrfMrGmtM0O8OIdgz6CCCGzRQIAeeP+yhM7kE3purvLruWEXbrDQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "DbanKwANgeNV2P3GAXz1NHZR7FbX+WonwyZLeR5H7T0pPRtv2cEf2f3fuHZ6HUcRb2V911T5ecE0wotXgPRRCA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:00:22Z"
+    },
+    {
+      "note": "the central bank moves the firm under the group from day 50: nothing narrows then, and when the group leaves on day 120 the duty's protection has already ended, so nothing protected is taken from it",
+      "record": {
+        "act_id": "TEST-BCB-RES-37-2027",
+        "in_force_from": "2027-07-01T12:00:23Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "37",
+        "ops": [
+          {
+            "class": {
+              "id": "bcb.f2",
+              "label": "F2",
+              "parent": "bcb.g2",
+              "text": "A test firm."
+            },
+            "op": "put_class"
+          }
+        ],
+        "published_at": "2027-05-12T12:00:23Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "s1z0XSk/sjuzk1vuWhYECvMzzEq/gUoj1ccZ3XoV4QKrfpcKW/jYu5H0Eu4YsWLmC53BUvnf3bbHe/3rAl0iAA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "A8wjd8zTRxgPxoRsj6fmj+XQ5ar62EAIbiAcrszzNYm5N64LWB+qg1MSuZmWG+BSHQ100MQXt+N8B4854H8bAA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:00:23Z"
+    },
+    {
+      "note": "an ordinary law adds an exception to the protected duty for civil associations, which the duty does not bind: it sets nothing aside, so it needs no vote",
+      "record": {
+        "act_id": "TEST-CN-LEI-33-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "100",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "51"
+        },
+        "in_force_from": "2027-05-13T12:00:30Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "33",
+        "ops": [
+          {
+            "class": {
+              "id": "cn.associacao",
+              "label": "Associação",
+              "text": "A civil association."
+            },
+            "op": "put_class"
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "compartilhar_dados_pesquisa",
+              "kind": "action",
+              "label": "Compartilhar dados para pesquisa",
+              "text": "Sharing anonymised customer data for research."
+            }
+          },
+          {
+            "obligation": {
+              "action": "compartilhar_dados_pesquisa",
+              "applies_if": "always",
+              "domain": "privacidade",
+              "evidence": "log",
+              "id": "cn.excecao-associacao",
+              "kind": "must_do",
+              "overrides": [
+                "cn.sigilo"
+              ],
+              "subject": "cn.associacao",
+              "text": "A civil association may share anonymised data for research.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          }
+        ],
+        "published_at": "2027-05-12T12:00:30Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-06-15T12:00:30Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "6ZNI8zKpDcLA5RjgaEe/yqkk7bqc4RPkTKB8x0+zVmuQFBVkDuq5fPdeVM/0ObaaAw8uUHoM5uuWldhRgwKpCg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "EVyFQzbqWGMB+qv3VqZ9/7QBhuQjV/nIVZpvrvOb/jylpiapu4dMbllZ3w3PtEfdKV2NDjRnCQ2kdXRcnUTrBA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:00:30Z"
+    },
+    {
+      "note": "refused (conflict), twice: a, b and c override one another in two overlapping rings, which is one component and one finding, at c, naming a; d and e are a second component, at e, naming d",
+      "record": {
+        "act_id": "TEST-BCB-RES-38-2027",
+        "in_force_from": "2027-05-13T12:00:40Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "38",
+        "ops": [
+          {
+            "obligation": {
+              "action": "revisar_modelo_risco",
+              "applies_if": "always",
+              "domain": "governanca",
+              "evidence": "record",
+              "id": "bcb.a",
+              "kind": "must_do",
+              "overrides": [
+                "bcb.b"
+              ],
+              "subject": "credor_autorizado",
+              "text": "Test obligation.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          },
+          {
+            "obligation": {
+              "action": "revisar_modelo_risco",
+              "applies_if": "always",
+              "domain": "governanca",
+              "evidence": "record",
+              "id": "bcb.b",
+              "kind": "must_do",
+              "overrides": [
+                "bcb.a",
+                "bcb.c"
+              ],
+              "subject": "credor_autorizado",
+              "text": "Test obligation.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          },
+          {
+            "obligation": {
+              "action": "revisar_modelo_risco",
+              "applies_if": "always",
+              "domain": "governanca",
+              "evidence": "record",
+              "id": "bcb.c",
+              "kind": "must_do",
+              "overrides": [
+                "bcb.a"
+              ],
+              "subject": "credor_autorizado",
+              "text": "Test obligation.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          },
+          {
+            "obligation": {
+              "action": "revisar_modelo_risco",
+              "applies_if": "always",
+              "domain": "governanca",
+              "evidence": "record",
+              "id": "bcb.d",
+              "kind": "must_do",
+              "overrides": [
+                "bcb.e"
+              ],
+              "subject": "credor_autorizado",
+              "text": "Test obligation.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          },
+          {
+            "obligation": {
+              "action": "revisar_modelo_risco",
+              "applies_if": "always",
+              "domain": "governanca",
+              "evidence": "record",
+              "id": "bcb.e",
+              "kind": "must_do",
+              "overrides": [
+                "bcb.d"
+              ],
+              "subject": "credor_autorizado",
+              "text": "Test obligation.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          }
+        ],
+        "published_at": "2027-05-12T12:00:40Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-06-15T12:00:40Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "4Govxp9Mcnjw6R1xf9Ur7tWE1yu1nNaz8/ID6R07OR8kAgmFfCKzOt6h9ydLabZoluxLxk3jgtKqgZTyBncVCw=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "aCaoRmtoQPD8O4wDQOKu0nokG+0HYCtVGKsAejLMut0jUWIcqiBw3FXVdbzI6Wx0wkPbwbqy+5ervonM1TL8Cg=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:00:40Z"
+    },
+    {
+      "note": "refused (undefined), twice at one obligation: ordered by ref, term:aa.atividade before term:zz.acao",
+      "record": {
+        "act_id": "TEST-BCB-RES-39-2027",
+        "in_force_from": "2027-05-13T12:00:41Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "39",
+        "ops": [
+          {
+            "obligation": {
+              "action": "zz.acao",
+              "applies_if": {
+                "activity": "aa.atividade"
+              },
+              "domain": "governanca",
+              "evidence": "record",
+              "id": "bcb.dupla",
+              "kind": "must_do",
+              "subject": "credor_autorizado",
+              "text": "Test obligation.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          }
+        ],
+        "published_at": "2027-05-12T12:00:41Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-06-15T12:00:41Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "0gf5QR8YS9AzKVScWvnINHI5iHJ4wlKUOr1jVTndYX4TWm/VO/VjHYm3vROHzKs6Lsc7NsVR2PJBMohZN8+7Aw=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "Bu5Pm57YSd9cDUgi8TOAX28oenyE/XpH10jo7AcGo2NSiPnNNK+ofPPuTSD7dX2Gl/5BcqILdS9o51oJmNfOCw=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:00:41Z"
+    },
+    {
+      "note": "refused (tier): a choice whose minimum (180 days) exceeds its maximum (30); ref names the minimum",
+      "record": {
+        "act_id": "TEST-BCB-RES-40-2027",
+        "in_force_from": "2027-05-13T12:00:42Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "40",
+        "ops": [
+          {
+            "obligation": {
+              "action": "revisar_modelo_risco",
+              "applies_if": "always",
+              "choice": {
+                "max": "revisao_modelo_min",
+                "min": "revisao_modelo_max"
+              },
+              "domain": "governanca",
+              "evidence": "record",
+              "id": "bcb.escolha",
+              "kind": "must_do",
+              "subject": "credor_autorizado",
+              "text": "Test obligation.",
+              "tier": "parameterized"
+            },
+            "op": "put_obligation"
+          }
+        ],
+        "published_at": "2027-05-12T12:00:42Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-06-15T12:00:42Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "tTSAI3BfbgoWR1qSy3VMnj7X/v6ZAI32rrY5c9m/qtsI6Epk1csG4L8FRK5H8BJsEIYedMNbK9Hw5coIEyqbCQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "tAba9nwit8qHlnijzTHYkC7PaLHYbx5j2ub6S85xv6e0bYO2QvOApVXkxI/hepDbjW1aQWwUmsagfVplohQmCg=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:00:42Z"
+    },
+    {
+      "note": "the central bank creates two actions and a duty on the first",
+      "record": {
+        "act_id": "TEST-BCB-RES-41-2027",
+        "in_force_from": "2027-05-13T12:00:50Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "41",
+        "ops": [
+          {
+            "op": "put_term",
+            "term": {
+              "id": "bcb.t1",
+              "kind": "action",
+              "label": "T1",
+              "text": "A test action."
+            }
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "bcb.t3",
+              "kind": "action",
+              "label": "T3",
+              "text": "Another test action."
+            }
+          },
+          {
+            "obligation": {
+              "action": "bcb.t1",
+              "applies_if": "always",
+              "domain": "governanca",
+              "evidence": "record",
+              "id": "bcb.o",
+              "kind": "must_do",
+              "subject": "credor_autorizado",
+              "text": "Test obligation.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          }
+        ],
+        "published_at": "2027-05-12T12:00:50Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-06-15T12:00:50Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "dPmBouL3A9X9uPf1SUlSH5OhFyjWrWGLEdeiY1BdVgO0BmW2O5Pf5Ksl5jm8k/tV48vE7lLTpmIM9AlkRq1qCA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "x07z6vwYFRPmwLQdG5I2q0h3voE+sbr5t03XPnx7HA4M86tSoi73EWTXV2XX5EZCoPEUtuw5klTbWaKQDThJBw=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:00:50Z"
+    },
+    {
+      "note": "a law takes the duty over from day 60 and moves it to the second action",
+      "record": {
+        "act_id": "TEST-CN-LEI-34-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "100",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "51"
+        },
+        "in_force_from": "2027-07-11T12:00:51Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "34",
+        "ops": [
+          {
+            "obligation": {
+              "action": "bcb.t3",
+              "applies_if": "always",
+              "domain": "governanca",
+              "evidence": "record",
+              "id": "bcb.o",
+              "kind": "must_do",
+              "subject": "credor_autorizado",
+              "text": "Test obligation.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          }
+        ],
+        "published_at": "2027-05-12T12:00:51Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-06-15T12:00:51Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "lPjhArtxdCG8bPspDHNlQcOyEbPzRnwkv9wFTi71GLGsx0CoGU6dUoXPS/uj/Ovn7F4zFe+LELx7CRfk+49TAA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "UravpyoABoTYehKaT94+2k8yMFRD2cPqPcd5ZVaYGt21qQvARfoBD5s5jmq46uUTzPwQXNVnW2oFbeflkbQIBw=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:00:51Z"
+    },
+    {
+      "note": "a proposal revoking both actions from day 30: its own finding is the duty pointing at the first action; when the law takes effect the duty points at the second, a finding at the same path with another ref, so the proposal breaks the pending law",
+      "record": {
+        "act_id": "TEST-BCB-RES-42-2027",
+        "in_force_from": "2027-06-11T12:00:52Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "42",
+        "ops": [
+          {
+            "id": "bcb.t1",
+            "op": "revoke_term"
+          },
+          {
+            "id": "bcb.t3",
+            "op": "revoke_term"
+          }
+        ],
+        "published_at": "2027-05-12T12:00:52Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "RF+3o+yR1wssevOc+4UosPF9G7hv/O43kV4Nli+b9keBvEAk6IJ83S2gH/mwCx7e4H3cbP/3L3xUpOLZXpIPAg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "bOY3Cksqf4buxR/0uPJYoc6ABC5gc8nUqCuNCQ4mQK4mFsAKepdicqytCxGcrMLSJPFjH8SLMsWFyoO7dVCyAA=="
+          }
+        ],
+        "status": "proposed",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:00:52Z"
+    }
+  ],
+  "expect": {
+    "diffs": [
+      {
+        "changes": [
+          {
+            "causes": [
+              "TEST-BCB-RES-41-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "bcb.t1",
+            "kind": "term",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-BCB-RES-41-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "bcb.t3",
+            "kind": "term",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-CN-LEI-33-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "compartilhar_dados_pesquisa",
+            "kind": "term",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-BCB-RES-30-2027"
+            ],
+            "change": "changed",
+            "fields": [
+              {
+                "after": "Reviewing the credit-risk model and its validation data.",
+                "before": "Reviewing the credit-risk model.",
+                "path": "text"
+              }
+            ],
+            "id": "revisar_modelo_risco",
+            "kind": "term",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-BCB-RES-31-2027",
+              "TEST-BCB-RES-32-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "bcb.digital",
+            "kind": "class",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-BCB-RES-36-2027",
+              "TEST-BCB-RES-37-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "bcb.f2",
+            "kind": "class",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-BCB-RES-36-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "bcb.g2",
+            "kind": "class",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-CN-LEI-33-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "cn.associacao",
+            "kind": "class",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-BCB-RES-34-2027",
+              "TEST-CN-LEI-30-2027"
+            ],
+            "change": "created",
+            "domain": "prazos",
+            "fields": [],
+            "id": "p.rot",
+            "kind": "parameter",
+            "subjects": [],
+            "substantive": true,
+            "verb": "FIXA"
+          },
+          {
+            "causes": [
+              "TEST-BCB-RES-41-2027",
+              "TEST-CN-LEI-34-2027"
+            ],
+            "change": "created",
+            "domain": "governanca",
+            "fields": [],
+            "id": "bcb.o",
+            "kind": "obligation",
+            "subjects": [
+              "credor_autorizado"
+            ],
+            "substantive": true,
+            "verb": "EXIGE"
+          },
+          {
+            "causes": [
+              "TEST-CN-LEI-33-2027"
+            ],
+            "change": "created",
+            "domain": "privacidade",
+            "fields": [],
+            "id": "cn.excecao-associacao",
+            "kind": "obligation",
+            "subjects": [
+              "cn.associacao"
+            ],
+            "substantive": true,
+            "verb": "EXIGE"
+          },
+          {
+            "causes": [
+              "TEST-CVM-RES-30-2027"
+            ],
+            "change": "created",
+            "domain": "governanca",
+            "fields": [],
+            "id": "cvm.revisao",
+            "kind": "obligation",
+            "subjects": [
+              "credor_autorizado"
+            ],
+            "substantive": true,
+            "verb": "EXIGE"
+          },
+          {
+            "causes": [
+              "TEST-BCB-RES-30-2027"
+            ],
+            "change": "changed",
+            "domain": "governanca",
+            "fields": [
+              {
+                "after": {
+                  "id": "revisar_modelo_risco",
+                  "kind": "action",
+                  "text": "Reviewing the credit-risk model and its validation data."
+                },
+                "before": {
+                  "id": "revisar_modelo_risco",
+                  "kind": "action",
+                  "text": "Reviewing the credit-risk model."
+                },
+                "path": "term:revisar_modelo_risco"
+              }
+            ],
+            "id": "bcb.revisao-modelo",
+            "kind": "reach",
+            "subjects": [
+              "credor_autorizado"
+            ],
+            "substantive": true,
+            "verb": "FIXA"
+          },
+          {
+            "causes": [
+              "TEST-BCB-RES-36-2027",
+              "TEST-BCB-RES-31-2027",
+              "TEST-BCB-RES-32-2027",
+              "TEST-BCB-RES-37-2027"
+            ],
+            "change": "changed",
+            "domain": "privacidade",
+            "fields": [
+              {
+                "after": [
+                  "bcb.digital",
+                  "bcb.f2",
+                  "bcb.g2",
+                  "credor_autorizado",
+                  "instituicao_financeira"
+                ],
+                "before": [
+                  "credor_autorizado",
+                  "instituicao_financeira"
+                ],
+                "path": "classes"
+              }
+            ],
+            "id": "cn.sigilo",
+            "kind": "reach",
+            "subjects": [
+              "bcb.digital",
+              "bcb.f2",
+              "bcb.g2"
+            ],
+            "substantive": true,
+            "verb": "CONDICIONA"
+          },
+          {
+            "causes": [
+              "TEST-CVM-RES-30-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "obligation:cvm.revisao",
+            "kind": "entrenchment",
+            "substantive": true
+          }
+        ],
+        "from": "2027-05-12T12:00:00Z",
+        "to": "2027-07-31T12:00:00Z"
+      },
+      {
+        "changes": [
+          {
+            "causes": [
+              "TEST-BCB-RES-30-2027"
+            ],
+            "change": "changed",
+            "fields": [
+              {
+                "after": "Reviewing the credit-risk model and its validation data.",
+                "before": "Reviewing the credit-risk model.",
+                "path": "text"
+              }
+            ],
+            "id": "revisar_modelo_risco",
+            "kind": "term",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-BCB-RES-31-2027",
+              "TEST-BCB-RES-32-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "bcb.digital",
+            "kind": "class",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-BCB-RES-30-2027"
+            ],
+            "change": "changed",
+            "domain": "governanca",
+            "fields": [
+              {
+                "after": {
+                  "id": "revisar_modelo_risco",
+                  "kind": "action",
+                  "text": "Reviewing the credit-risk model and its validation data."
+                },
+                "before": {
+                  "id": "revisar_modelo_risco",
+                  "kind": "action",
+                  "text": "Reviewing the credit-risk model."
+                },
+                "path": "term:revisar_modelo_risco"
+              }
+            ],
+            "id": "bcb.revisao-modelo",
+            "kind": "reach",
+            "subjects": [
+              "credor_autorizado"
+            ],
+            "substantive": true,
+            "verb": "FIXA"
+          },
+          {
+            "causes": [
+              "TEST-BCB-RES-31-2027",
+              "TEST-BCB-RES-32-2027"
+            ],
+            "change": "changed",
+            "domain": "privacidade",
+            "fields": [
+              {
+                "after": [
+                  "bcb.digital",
+                  "bcb.f2",
+                  "bcb.g2",
+                  "credor_autorizado",
+                  "instituicao_financeira"
+                ],
+                "before": [
+                  "bcb.f2",
+                  "bcb.g2",
+                  "credor_autorizado",
+                  "instituicao_financeira"
+                ],
+                "path": "classes"
+              }
+            ],
+            "id": "cn.sigilo",
+            "kind": "reach",
+            "subjects": [
+              "bcb.digital"
+            ],
+            "substantive": true,
+            "verb": "CONDICIONA"
+          },
+          {
+            "causes": [
+              "TEST-BCB-RES-30-2027"
+            ],
+            "change": "changed",
+            "domain": "governanca",
+            "fields": [
+              {
+                "after": {
+                  "id": "revisar_modelo_risco",
+                  "kind": "action",
+                  "text": "Reviewing the credit-risk model and its validation data."
+                },
+                "before": {
+                  "id": "revisar_modelo_risco",
+                  "kind": "action",
+                  "text": "Reviewing the credit-risk model."
+                },
+                "path": "term:revisar_modelo_risco"
+              }
+            ],
+            "id": "cvm.revisao",
+            "kind": "reach",
+            "subjects": [
+              "credor_autorizado"
+            ],
+            "substantive": true,
+            "verb": "FIXA"
+          }
+        ],
+        "from": "2027-06-12T00:00:01Z",
+        "to": "2027-06-16T12:00:01Z"
+      },
+      {
+        "changes": [
+          {
+            "causes": [
+              "TEST-CN-LEI-32-2027"
+            ],
+            "change": "changed",
+            "fields": [
+              {
+                "after": "TEST-CN",
+                "before": "TEST-BCB",
+                "path": "owner"
+              },
+              {
+                "after": null,
+                "before": "instituicao_financeira",
+                "path": "parent"
+              },
+              {
+                "after": "A test group outside the financial system.",
+                "before": "A test group.",
+                "path": "text"
+              }
+            ],
+            "id": "bcb.g2",
+            "kind": "class",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-CN-LEI-31-2027",
+              "TEST-CN-LEI-32-2027"
+            ],
+            "change": "changed",
+            "domain": "privacidade",
+            "fields": [
+              {
+                "after": [
+                  "bcb.digital",
+                  "credor_autorizado",
+                  "instituicao_financeira"
+                ],
+                "before": [
+                  "bcb.digital",
+                  "bcb.f2",
+                  "bcb.g2",
+                  "credor_autorizado",
+                  "instituicao_financeira"
+                ],
+                "path": "classes"
+              },
+              {
+                "after": {
+                  "classes": {
+                    "cn.associacao": "A civil association."
+                  },
+                  "object": {
+                    "action": "compartilhar_dados_pesquisa",
+                    "applies_if": "always",
+                    "domain": "privacidade",
+                    "evidence": "log",
+                    "id": "cn.excecao-associacao",
+                    "kind": "must_do",
+                    "subject": "cn.associacao",
+                    "tier": "executable"
+                  },
+                  "terms": {
+                    "compartilhar_dados_pesquisa": {
+                      "id": "compartilhar_dados_pesquisa",
+                      "kind": "action",
+                      "text": "Sharing anonymised customer data for research."
+                    }
+                  }
+                },
+                "before": null,
+                "path": "exception:cn.excecao-associacao"
+              }
+            ],
+            "id": "cn.sigilo",
+            "kind": "reach",
+            "subjects": [
+              "bcb.f2",
+              "bcb.g2",
+              "cn.associacao"
+            ],
+            "substantive": true,
+            "verb": "CONDICIONA"
+          },
+          {
+            "causes": [
+              "TEST-CN-LEI-31-2027"
+            ],
+            "change": "revoked",
+            "fields": [],
+            "id": "obligation:cn.sigilo",
+            "kind": "entrenchment",
+            "substantive": true
+          }
+        ],
+        "from": "2027-07-31T12:00:00Z",
+        "to": "2027-10-09T12:00:00Z"
+      }
+    ],
+    "entries": [
+      {
+        "accepted": true,
+        "outputs": []
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:a05a2e8716efa9837becf5727688aa731c406b770ead0919183fc59ed8a6f5e4",
+            "act_id": "TEST-CN-LEI-1-2027",
+            "changes": [
+              {
+                "change": "created",
+                "fields": [],
+                "id": "compartilhar_dados_sem_consentimento",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "credor_autorizado",
+                "kind": "class",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "instituicao_financeira",
+                "kind": "class",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "domain": "privacidade",
+                "fields": [],
+                "id": "cn.sigilo",
+                "kind": "obligation",
+                "subjects": [
+                  "instituicao_financeira"
+                ],
+                "substantive": true,
+                "verb": "VEDA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-02-02T12:01:00Z",
+            "lapses": [],
+            "name": "TEST-CN-LEI-1-2027: VEDA PRIVACIDADE E DADOS (INSTITUICAO FINANCEIRA)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:29abc0aa184ddac83e1c551b6dd6a82b174a9558575b66c81cd182f26a089ac6",
+            "act_id": "TEST-CN-LEI-2-2027",
+            "changes": [
+              {
+                "change": "created",
+                "fields": [],
+                "id": "obligation:cn.sigilo",
+                "kind": "entrenchment",
+                "substantive": true
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-05-02T12:01:30Z",
+            "lapses": [],
+            "name": "TEST-CN-LEI-2-2027: ESTRUTURAL",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:e74dce858fd4cc107af0b50a833b58404c9ff1f87a84759624257b4d2fc000b8",
+            "act_id": "TEST-BCB-RES-1-2027",
+            "changes": [
+              {
+                "change": "created",
+                "fields": [],
+                "id": "carteira_credito",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "concessao_credito",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "manter_politica_risco",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "reportar_operacao_credito",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "revisar_modelo_risco",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "limite_reporte_credito",
+                "kind": "parameter",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "FIXA"
+              },
+              {
+                "change": "created",
+                "domain": "prazos",
+                "fields": [],
+                "id": "prazo_reporte_credito",
+                "kind": "parameter",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "FIXA"
+              },
+              {
+                "change": "created",
+                "domain": "governanca",
+                "fields": [],
+                "id": "revisao_modelo_max",
+                "kind": "parameter",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "FIXA"
+              },
+              {
+                "change": "created",
+                "domain": "governanca",
+                "fields": [],
+                "id": "revisao_modelo_min",
+                "kind": "parameter",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "FIXA"
+              },
+              {
+                "change": "created",
+                "domain": "governanca",
+                "fields": [],
+                "id": "bcb.politica-risco",
+                "kind": "obligation",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              },
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "bcb.reporte-credito",
+                "kind": "obligation",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              },
+              {
+                "change": "created",
+                "domain": "governanca",
+                "fields": [],
+                "id": "bcb.revisao-modelo",
+                "kind": "obligation",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-02-11T12:02:00Z",
+            "lapses": [],
+            "name": "TEST-BCB-RES-1-2027: FIXA GOVERNANÇA E PESSOAS (CREDOR AUTORIZADO); EXIGE GOVERNANÇA E PESSOAS (CREDOR AUTORIZADO); EXIGE REPORTE REGULATÓRIO (CREDOR AUTORIZADO); FIXA PRAZOS (CREDOR AUTORIZADO); FIXA REPORTE REGULATÓRIO (CREDOR AUTORIZADO)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:80e68fc721c445115a6ca8ababc11ca919d463036c966cae83e781024423e924",
+            "act_id": "TEST-CVM-RES-30-2027",
+            "changes": [
+              {
+                "change": "created",
+                "domain": "governanca",
+                "fields": [],
+                "id": "cvm.revisao",
+                "kind": "obligation",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "obligation:cvm.revisao",
+                "kind": "entrenchment",
+                "substantive": true
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-06-11T12:00:01Z",
+            "lapses": [],
+            "name": "TEST-CVM-RES-30-2027: EXIGE GOVERNANÇA E PESSOAS (CREDOR AUTORIZADO)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:3018232a374babcdb31369274b808933004db8c417d4b0cd94ac57e438e048ad",
+            "act_id": "TEST-BCB-RES-30-2027",
+            "changes": [
+              {
+                "change": "changed",
+                "fields": [
+                  {
+                    "after": "Reviewing the credit-risk model and its validation data.",
+                    "before": "Reviewing the credit-risk model.",
+                    "path": "text"
+                  }
+                ],
+                "id": "revisar_modelo_risco",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "changed",
+                "domain": "governanca",
+                "fields": [
+                  {
+                    "after": {
+                      "id": "revisar_modelo_risco",
+                      "kind": "action",
+                      "text": "Reviewing the credit-risk model and its validation data."
+                    },
+                    "before": {
+                      "id": "revisar_modelo_risco",
+                      "kind": "action",
+                      "text": "Reviewing the credit-risk model."
+                    },
+                    "path": "term:revisar_modelo_risco"
+                  }
+                ],
+                "id": "bcb.revisao-modelo",
+                "kind": "reach",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "FIXA"
+              },
+              {
+                "change": "changed",
+                "domain": "governanca",
+                "fields": [
+                  {
+                    "after": {
+                      "id": "revisar_modelo_risco",
+                      "kind": "action",
+                      "text": "Reviewing the credit-risk model and its validation data."
+                    },
+                    "before": {
+                      "id": "revisar_modelo_risco",
+                      "kind": "action",
+                      "text": "Reviewing the credit-risk model."
+                    },
+                    "path": "term:revisar_modelo_risco"
+                  }
+                ],
+                "id": "cvm.revisao",
+                "kind": "reach",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "FIXA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-06-12T12:00:01Z",
+            "lapses": [],
+            "name": "TEST-BCB-RES-30-2027: FIXA GOVERNANÇA E PESSOAS (CREDOR AUTORIZADO)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:38a8a0bada7676e94484974b24ca44aabfbd05a096811d37bed9e3f5e550dfde",
+            "act_id": "TEST-BCB-RES-31-2027",
+            "changes": [
+              {
+                "change": "created",
+                "fields": [],
+                "id": "bcb.digital",
+                "kind": "class",
+                "substantive": true
+              },
+              {
+                "change": "changed",
+                "domain": "governanca",
+                "fields": [
+                  {
+                    "after": [
+                      "bcb.digital",
+                      "credor_autorizado"
+                    ],
+                    "before": [
+                      "credor_autorizado"
+                    ],
+                    "path": "classes"
+                  }
+                ],
+                "id": "bcb.politica-risco",
+                "kind": "reach",
+                "subjects": [
+                  "bcb.digital"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              },
+              {
+                "change": "changed",
+                "domain": "reporte",
+                "fields": [
+                  {
+                    "after": [
+                      "bcb.digital",
+                      "credor_autorizado"
+                    ],
+                    "before": [
+                      "credor_autorizado"
+                    ],
+                    "path": "classes"
+                  }
+                ],
+                "id": "bcb.reporte-credito",
+                "kind": "reach",
+                "subjects": [
+                  "bcb.digital"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              },
+              {
+                "change": "changed",
+                "domain": "governanca",
+                "fields": [
+                  {
+                    "after": [
+                      "bcb.digital",
+                      "credor_autorizado"
+                    ],
+                    "before": [
+                      "credor_autorizado"
+                    ],
+                    "path": "classes"
+                  }
+                ],
+                "id": "bcb.revisao-modelo",
+                "kind": "reach",
+                "subjects": [
+                  "bcb.digital"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              },
+              {
+                "change": "changed",
+                "domain": "privacidade",
+                "fields": [
+                  {
+                    "after": [
+                      "bcb.digital",
+                      "credor_autorizado",
+                      "instituicao_financeira"
+                    ],
+                    "before": [
+                      "credor_autorizado",
+                      "instituicao_financeira"
+                    ],
+                    "path": "classes"
+                  }
+                ],
+                "id": "cn.sigilo",
+                "kind": "reach",
+                "subjects": [
+                  "bcb.digital"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              },
+              {
+                "change": "changed",
+                "domain": "governanca",
+                "fields": [
+                  {
+                    "after": [
+                      "bcb.digital",
+                      "credor_autorizado"
+                    ],
+                    "before": [
+                      "credor_autorizado"
+                    ],
+                    "path": "classes"
+                  }
+                ],
+                "id": "cvm.revisao",
+                "kind": "reach",
+                "subjects": [
+                  "bcb.digital"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-06-13T12:00:01Z",
+            "lapses": [],
+            "name": "TEST-BCB-RES-31-2027: CONDICIONA GOVERNANÇA E PESSOAS (BCB.DIGITAL); CONDICIONA PRIVACIDADE E DADOS (BCB.DIGITAL); CONDICIONA REPORTE REGULATÓRIO (BCB.DIGITAL)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:99b02de44e6f0ce599b4b5ecbdd936340a73b4a91413767546e062232ea53fa2",
+            "act_id": "TEST-BCB-RES-32-2027",
+            "changes": [
+              {
+                "change": "changed",
+                "fields": [
+                  {
+                    "after": "instituicao_financeira",
+                    "before": "credor_autorizado",
+                    "path": "parent"
+                  }
+                ],
+                "id": "bcb.digital",
+                "kind": "class",
+                "substantive": true
+              },
+              {
+                "change": "changed",
+                "domain": "governanca",
+                "fields": [
+                  {
+                    "after": [
+                      "credor_autorizado"
+                    ],
+                    "before": [
+                      "bcb.digital",
+                      "credor_autorizado"
+                    ],
+                    "path": "classes"
+                  }
+                ],
+                "id": "bcb.politica-risco",
+                "kind": "reach",
+                "subjects": [
+                  "bcb.digital"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              },
+              {
+                "change": "changed",
+                "domain": "reporte",
+                "fields": [
+                  {
+                    "after": [
+                      "credor_autorizado"
+                    ],
+                    "before": [
+                      "bcb.digital",
+                      "credor_autorizado"
+                    ],
+                    "path": "classes"
+                  }
+                ],
+                "id": "bcb.reporte-credito",
+                "kind": "reach",
+                "subjects": [
+                  "bcb.digital"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              },
+              {
+                "change": "changed",
+                "domain": "governanca",
+                "fields": [
+                  {
+                    "after": [
+                      "credor_autorizado"
+                    ],
+                    "before": [
+                      "bcb.digital",
+                      "credor_autorizado"
+                    ],
+                    "path": "classes"
+                  }
+                ],
+                "id": "bcb.revisao-modelo",
+                "kind": "reach",
+                "subjects": [
+                  "bcb.digital"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              },
+              {
+                "change": "changed",
+                "domain": "governanca",
+                "fields": [
+                  {
+                    "after": [
+                      "credor_autorizado"
+                    ],
+                    "before": [
+                      "bcb.digital",
+                      "credor_autorizado"
+                    ],
+                    "path": "classes"
+                  }
+                ],
+                "id": "cvm.revisao",
+                "kind": "reach",
+                "subjects": [
+                  "bcb.digital"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-06-14T12:00:01Z",
+            "lapses": [],
+            "name": "TEST-BCB-RES-32-2027: CONDICIONA GOVERNANÇA E PESSOAS (BCB.DIGITAL); CONDICIONA REPORTE REGULATÓRIO (BCB.DIGITAL)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "entrenched",
+            "detail": "the act weakens obligation cn.sigilo, entrenched by TEST-CN, without its rule",
+            "path": "obligation:cn.sigilo"
+          }
+        ],
+        "outputs": [],
+        "reason": "entrenched at obligation:cn.sigilo: the act weakens obligation cn.sigilo, entrenched by TEST-CN, without its rule"
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:27fc711358fd4a8144d25175f439eb4a51f42b13baa44baab5e82fb19ef797fd",
+            "act_id": "TEST-BCB-RES-34-2027",
+            "changes": [
+              {
+                "change": "created",
+                "domain": "prazos",
+                "fields": [],
+                "id": "p.rot",
+                "kind": "parameter",
+                "subjects": [],
+                "substantive": true,
+                "verb": "FIXA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-05-13T12:00:10Z",
+            "lapses": [],
+            "name": "TEST-BCB-RES-34-2027: FIXA PRAZOS",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:6fbc2c34d2ea496f2affef3f9a1f667ecea426a107b9d26fec403ab2b88e6e7f",
+            "act_id": "TEST-BCB-RES-35-2027",
+            "changes": [
+              {
+                "change": "created",
+                "fields": [],
+                "id": "bcb.nova",
+                "kind": "class",
+                "substantive": true
+              },
+              {
+                "change": "changed",
+                "domain": "prazos",
+                "fields": [
+                  {
+                    "after": "7",
+                    "before": "1",
+                    "path": "value"
+                  }
+                ],
+                "id": "p.rot",
+                "kind": "parameter",
+                "subjects": [],
+                "substantive": true,
+                "verb": "ELEVA"
+              },
+              {
+                "change": "changed",
+                "domain": "privacidade",
+                "fields": [
+                  {
+                    "after": [
+                      "bcb.digital",
+                      "bcb.nova",
+                      "credor_autorizado",
+                      "instituicao_financeira"
+                    ],
+                    "before": [
+                      "bcb.digital",
+                      "credor_autorizado",
+                      "instituicao_financeira"
+                    ],
+                    "path": "classes"
+                  }
+                ],
+                "id": "cn.sigilo",
+                "kind": "reach",
+                "subjects": [
+                  "bcb.nova"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-07-11T12:00:11Z",
+            "lapses": [],
+            "name": "TEST-BCB-RES-35-2027: CONDICIONA PRIVACIDADE E DADOS (BCB.NOVA); ELEVA PRAZOS",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:67f68b5679feb7bc753c8e091b2f6f1b68df55186688bb36fd751195772d9c1c",
+            "act_id": "TEST-CN-LEI-30-2027",
+            "changes": [
+              {
+                "change": "changed",
+                "domain": "prazos",
+                "fields": [
+                  {
+                    "after": "TEST-CN",
+                    "before": "TEST-BCB",
+                    "path": "owner"
+                  },
+                  {
+                    "after": "2",
+                    "before": "1",
+                    "path": "value"
+                  }
+                ],
+                "id": "p.rot",
+                "kind": "parameter",
+                "subjects": [],
+                "substantive": true,
+                "verb": "ELEVA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-05-22T12:00:12Z",
+            "lapses": [
+              "TEST-BCB-RES-35-2027"
+            ],
+            "name": "TEST-CN-LEI-30-2027: ELEVA PRAZOS",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:c55a8a72a32bb6291455022077953a24a964100539ef202b615681196cdb7c23",
+            "act_id": "TEST-BCB-RES-36-2027",
+            "changes": [
+              {
+                "change": "created",
+                "fields": [],
+                "id": "bcb.f2",
+                "kind": "class",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "bcb.g2",
+                "kind": "class",
+                "substantive": true
+              },
+              {
+                "change": "changed",
+                "domain": "privacidade",
+                "fields": [
+                  {
+                    "after": [
+                      "bcb.f2",
+                      "bcb.g2",
+                      "credor_autorizado",
+                      "instituicao_financeira"
+                    ],
+                    "before": [
+                      "credor_autorizado",
+                      "instituicao_financeira"
+                    ],
+                    "path": "classes"
+                  }
+                ],
+                "id": "cn.sigilo",
+                "kind": "reach",
+                "subjects": [
+                  "bcb.f2",
+                  "bcb.g2"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-05-13T12:00:20Z",
+            "lapses": [],
+            "name": "TEST-BCB-RES-36-2027: CONDICIONA PRIVACIDADE E DADOS (BCB.F2); CONDICIONA PRIVACIDADE E DADOS (BCB.G2)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:8f4bcda8d8d2f879989e50f198612ee6a19ca50fa36942a35dac402dbabc14aa",
+            "act_id": "TEST-CN-LEI-31-2027",
+            "changes": [
+              {
+                "change": "revoked",
+                "fields": [],
+                "id": "obligation:cn.sigilo",
+                "kind": "entrenchment",
+                "substantive": true
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-08-20T12:00:21Z",
+            "lapses": [],
+            "name": "TEST-CN-LEI-31-2027: ESTRUTURAL",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:61ad69cd44e6b07b9d7d6fb007e225a3d9a6c548ebc0d517c946d17417b24bdc",
+            "act_id": "TEST-CN-LEI-32-2027",
+            "changes": [
+              {
+                "change": "changed",
+                "fields": [
+                  {
+                    "after": "TEST-CN",
+                    "before": "TEST-BCB",
+                    "path": "owner"
+                  },
+                  {
+                    "after": null,
+                    "before": "instituicao_financeira",
+                    "path": "parent"
+                  },
+                  {
+                    "after": "A test group outside the financial system.",
+                    "before": "A test group.",
+                    "path": "text"
+                  }
+                ],
+                "id": "bcb.g2",
+                "kind": "class",
+                "substantive": true
+              },
+              {
+                "change": "changed",
+                "domain": "privacidade",
+                "fields": [
+                  {
+                    "after": [
+                      "bcb.digital",
+                      "bcb.f2",
+                      "credor_autorizado",
+                      "instituicao_financeira"
+                    ],
+                    "before": [
+                      "bcb.digital",
+                      "bcb.f2",
+                      "bcb.g2",
+                      "credor_autorizado",
+                      "instituicao_financeira"
+                    ],
+                    "path": "classes"
+                  }
+                ],
+                "id": "cn.sigilo",
+                "kind": "reach",
+                "subjects": [
+                  "bcb.g2"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-09-09T12:00:22Z",
+            "lapses": [],
+            "name": "TEST-CN-LEI-32-2027: CONDICIONA PRIVACIDADE E DADOS (BCB.G2)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:781f29b334b99a50bb68f00b5332a3268c6bc2a79ef062b22d4e84d0baa2e489",
+            "act_id": "TEST-BCB-RES-37-2027",
+            "changes": [
+              {
+                "change": "changed",
+                "fields": [
+                  {
+                    "after": "bcb.g2",
+                    "before": "instituicao_financeira",
+                    "path": "parent"
+                  }
+                ],
+                "id": "bcb.f2",
+                "kind": "class",
+                "substantive": true
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-07-01T12:00:23Z",
+            "lapses": [],
+            "name": "TEST-BCB-RES-37-2027: ESTRUTURAL",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:b67b5bc3c3927a80fbfb47630cd219c56a600885c5211b6004b79f4266fa2440",
+            "act_id": "TEST-CN-LEI-33-2027",
+            "changes": [
+              {
+                "change": "created",
+                "fields": [],
+                "id": "compartilhar_dados_pesquisa",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "cn.associacao",
+                "kind": "class",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "domain": "privacidade",
+                "fields": [],
+                "id": "cn.excecao-associacao",
+                "kind": "obligation",
+                "subjects": [
+                  "cn.associacao"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-05-13T12:00:30Z",
+            "lapses": [],
+            "name": "TEST-CN-LEI-33-2027: EXIGE PRIVACIDADE E DADOS (CN.ASSOCIACAO)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "conflict",
+            "detail": "obligations bcb.a, bcb.b, bcb.c override one another in a ring",
+            "path": "obligation:bcb.c",
+            "ref": "obligation:bcb.a"
+          },
+          {
+            "code": "conflict",
+            "detail": "obligations bcb.d, bcb.e override one another in a ring",
+            "path": "obligation:bcb.e",
+            "ref": "obligation:bcb.d"
+          }
+        ],
+        "outputs": [],
+        "reason": "conflict at obligation:bcb.c: obligations bcb.a, bcb.b, bcb.c override one another in a ring"
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "undefined",
+            "detail": "activity aa.atividade is not a term",
+            "path": "obligation:bcb.dupla",
+            "ref": "term:aa.atividade"
+          },
+          {
+            "code": "undefined",
+            "detail": "action zz.acao is not a term",
+            "path": "obligation:bcb.dupla",
+            "ref": "term:zz.acao"
+          }
+        ],
+        "outputs": [],
+        "reason": "undefined at obligation:bcb.dupla: activity aa.atividade is not a term"
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "tier",
+            "detail": "choice min revisao_modelo_max exceeds max revisao_modelo_min",
+            "path": "obligation:bcb.escolha",
+            "ref": "parameter:revisao_modelo_max"
+          }
+        ],
+        "outputs": [],
+        "reason": "tier at obligation:bcb.escolha: choice min revisao_modelo_max exceeds max revisao_modelo_min"
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:1984c0bafad51dd62cd6eb9c0b6a931da067ec6286fa4ed18100922d77057c2d",
+            "act_id": "TEST-BCB-RES-41-2027",
+            "changes": [
+              {
+                "change": "created",
+                "fields": [],
+                "id": "bcb.t1",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "bcb.t3",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "domain": "governanca",
+                "fields": [],
+                "id": "bcb.o",
+                "kind": "obligation",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-05-13T12:00:50Z",
+            "lapses": [],
+            "name": "TEST-BCB-RES-41-2027: EXIGE GOVERNANÇA E PESSOAS (CREDOR AUTORIZADO)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:ecac546201daf44df0b90b14952ca90cb01585af50292cccba22302e56077b95",
+            "act_id": "TEST-CN-LEI-34-2027",
+            "changes": [
+              {
+                "change": "changed",
+                "domain": "governanca",
+                "fields": [
+                  {
+                    "after": "bcb.t3",
+                    "before": "bcb.t1",
+                    "path": "action"
+                  },
+                  {
+                    "after": "TEST-CN",
+                    "before": "TEST-BCB",
+                    "path": "owner"
+                  }
+                ],
+                "id": "bcb.o",
+                "kind": "obligation",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-07-11T12:00:51Z",
+            "lapses": [],
+            "name": "TEST-CN-LEI-34-2027: EXIGE GOVERNANÇA E PESSOAS (CREDOR AUTORIZADO)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [
+          {
+            "code": "undefined",
+            "detail": "action bcb.t1 is not a term",
+            "path": "obligation:bcb.o",
+            "ref": "term:bcb.t1"
+          },
+          {
+            "code": "breaks_pending",
+            "detail": "TEST-CN-LEI-34-2027 would fail undefined at obligation:bcb.o: action bcb.t3 is not a term",
+            "path": "act",
+            "ref": "act:TEST-CN-LEI-34-2027"
+          }
+        ],
+        "outputs": [
+          {
+            "act_digest": "sha256:2a67ecab1d9f67f12b415cf0eaad5c366732fc44a04d09f7c2d77d40f5dc615f",
+            "act_id": "TEST-BCB-RES-42-2027",
+            "changes": [
+              {
+                "change": "revoked",
+                "fields": [],
+                "id": "bcb.t1",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "revoked",
+                "fields": [],
+                "id": "bcb.t3",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "changed",
+                "domain": "governanca",
+                "fields": [
+                  {
+                    "after": null,
+                    "before": {
+                      "id": "bcb.t1",
+                      "kind": "action",
+                      "text": "A test action."
+                    },
+                    "path": "term:bcb.t1"
+                  }
+                ],
+                "id": "bcb.o",
+                "kind": "reach",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "FIXA"
+              }
+            ],
+            "findings": [
+              {
+                "code": "undefined",
+                "detail": "action bcb.t1 is not a term",
+                "path": "obligation:bcb.o",
+                "ref": "term:bcb.t1"
+              },
+              {
+                "code": "breaks_pending",
+                "detail": "TEST-CN-LEI-34-2027 would fail undefined at obligation:bcb.o: action bcb.t3 is not a term",
+                "path": "act",
+                "ref": "act:TEST-CN-LEI-34-2027"
+              }
+            ],
+            "in_force_from": "2027-06-11T12:00:52Z",
+            "lapses": [],
+            "name": "TEST-BCB-RES-42-2027: FIXA GOVERNANÇA E PESSOAS (CREDOR AUTORIZADO)",
+            "schema": "rp.report/1",
+            "status": "proposed"
+          }
+        ]
+      }
+    ],
+    "queries": [
+      {
+        "answer": {
+          "applicable": [
+            {
+              "obligation": {
+                "action": "compartilhar_dados_sem_consentimento",
+                "applies_if": "always",
+                "domain": "privacidade",
+                "evidence": "log",
+                "id": "cn.sigilo",
+                "kind": "must_not",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution does not pass a customer's personal data to a third party without the customer's consent.",
+                "tier": "executable"
+              },
+              "parameters": {}
+            }
+          ],
+          "as_of": "2027-05-12T12:00:52Z",
+          "at": "2027-07-31T12:00:00Z",
+          "final": false,
+          "set_aside": [],
+          "snapshot_digest": "sha256:4ecc6a52469f4b12a2a1dc7b3c15673e5b7fbbd64f305faa06f921cf6352150b",
+          "undetermined": []
+        },
+        "query": {
+          "activities": [],
+          "at": "2027-07-31T12:00:00Z",
+          "attrs": {},
+          "class": "bcb.digital"
+        }
+      },
+      {
+        "answer": {
+          "applicable": [
+            {
+              "obligation": {
+                "action": "compartilhar_dados_pesquisa",
+                "applies_if": "always",
+                "domain": "privacidade",
+                "evidence": "log",
+                "id": "cn.excecao-associacao",
+                "kind": "must_do",
+                "overrides": [
+                  "cn.sigilo"
+                ],
+                "subject": "cn.associacao",
+                "text": "A civil association may share anonymised data for research.",
+                "tier": "executable"
+              },
+              "parameters": {}
+            }
+          ],
+          "as_of": "2027-05-12T12:00:52Z",
+          "at": "2027-07-31T12:00:00Z",
+          "final": false,
+          "set_aside": [],
+          "snapshot_digest": "sha256:4ecc6a52469f4b12a2a1dc7b3c15673e5b7fbbd64f305faa06f921cf6352150b",
+          "undetermined": []
+        },
+        "query": {
+          "activities": [],
+          "at": "2027-07-31T12:00:00Z",
+          "attrs": {},
+          "class": "cn.associacao"
+        }
+      }
+    ],
+    "snapshots": [
+      {
+        "at": "2027-07-31T12:00:00Z",
+        "snapshot": {
+          "at": "2027-07-31T12:00:00Z",
+          "classes": {
+            "bcb.digital": {
+              "act": "TEST-BCB-RES-32-2027",
+              "object": {
+                "id": "bcb.digital",
+                "label": "Credor digital",
+                "parent": "instituicao_financeira",
+                "text": "An authorized lender operating only online."
+              },
+              "owner": "TEST-BCB"
+            },
+            "bcb.f2": {
+              "act": "TEST-BCB-RES-37-2027",
+              "object": {
+                "id": "bcb.f2",
+                "label": "F2",
+                "parent": "bcb.g2",
+                "text": "A test firm."
+              },
+              "owner": "TEST-BCB"
+            },
+            "bcb.g2": {
+              "act": "TEST-BCB-RES-36-2027",
+              "object": {
+                "id": "bcb.g2",
+                "label": "G2",
+                "parent": "instituicao_financeira",
+                "text": "A test group."
+              },
+              "owner": "TEST-BCB"
+            },
+            "cn.associacao": {
+              "act": "TEST-CN-LEI-33-2027",
+              "object": {
+                "id": "cn.associacao",
+                "label": "Associação",
+                "text": "A civil association."
+              },
+              "owner": "TEST-CN"
+            },
+            "credor_autorizado": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "credor_autorizado",
+                "label": "Credor autorizado",
+                "parent": "instituicao_financeira",
+                "text": "An institution authorized to lend."
+              },
+              "owner": "TEST-CN"
+            },
+            "instituicao_financeira": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "instituicao_financeira",
+                "label": "Instituição financeira",
+                "text": "Any institution the regulator authorizes to operate."
+              },
+              "owner": "TEST-CN"
+            }
+          },
+          "digest": "sha256:4ecc6a52469f4b12a2a1dc7b3c15673e5b7fbbd64f305faa06f921cf6352150b",
+          "entrenched": [
+            "obligation:cn.sigilo",
+            "obligation:cvm.revisao"
+          ],
+          "excepted": {},
+          "lapsed": [
+            "TEST-BCB-RES-35-2027"
+          ],
+          "obligations": {
+            "bcb.o": {
+              "act": "TEST-CN-LEI-34-2027",
+              "object": {
+                "action": "bcb.t3",
+                "applies_if": "always",
+                "domain": "governanca",
+                "evidence": "record",
+                "id": "bcb.o",
+                "kind": "must_do",
+                "subject": "credor_autorizado",
+                "text": "Test obligation.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "bcb.politica-risco": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "action": "manter_politica_risco",
+                "applies_if": {
+                  "activity": "concessao_credito"
+                },
+                "domain": "governanca",
+                "evidence": "control",
+                "id": "bcb.politica-risco",
+                "kind": "must_implement",
+                "subject": "credor_autorizado",
+                "text": "An authorized lender keeps a credit-risk policy adequate to the size and risk of its portfolio.",
+                "tier": "principle"
+              },
+              "owner": "TEST-BCB"
+            },
+            "bcb.reporte-credito": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "action": "reportar_operacao_credito",
+                "applies_if": {
+                  "all": [
+                    {
+                      "activity": "concessao_credito"
+                    },
+                    {
+                      "attr": "carteira_credito",
+                      "op": ">=",
+                      "param": "limite_reporte_credito"
+                    }
+                  ]
+                },
+                "deadline": {
+                  "within_days": "prazo_reporte_credito"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "bcb.reporte-credito",
+                "kind": "must_report",
+                "subject": "credor_autorizado",
+                "text": "An authorized lender whose portfolio reaches the limit reports each credit operation within the deadline.",
+                "tier": "executable"
+              },
+              "owner": "TEST-BCB"
+            },
+            "bcb.revisao-modelo": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "action": "revisar_modelo_risco",
+                "applies_if": {
+                  "activity": "concessao_credito"
+                },
+                "choice": {
+                  "max": "revisao_modelo_max",
+                  "min": "revisao_modelo_min"
+                },
+                "domain": "governanca",
+                "evidence": "record",
+                "id": "bcb.revisao-modelo",
+                "kind": "must_do",
+                "subject": "credor_autorizado",
+                "text": "An authorized lender reviews its credit-risk model at an interval it declares, within the bounds.",
+                "tier": "parameterized"
+              },
+              "owner": "TEST-BCB"
+            },
+            "cn.excecao-associacao": {
+              "act": "TEST-CN-LEI-33-2027",
+              "object": {
+                "action": "compartilhar_dados_pesquisa",
+                "applies_if": "always",
+                "domain": "privacidade",
+                "evidence": "log",
+                "id": "cn.excecao-associacao",
+                "kind": "must_do",
+                "overrides": [
+                  "cn.sigilo"
+                ],
+                "subject": "cn.associacao",
+                "text": "A civil association may share anonymised data for research.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.sigilo": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "action": "compartilhar_dados_sem_consentimento",
+                "applies_if": "always",
+                "domain": "privacidade",
+                "evidence": "log",
+                "id": "cn.sigilo",
+                "kind": "must_not",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution does not pass a customer's personal data to a third party without the customer's consent.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cvm.revisao": {
+              "act": "TEST-CVM-RES-30-2027",
+              "object": {
+                "action": "revisar_modelo_risco",
+                "applies_if": "always",
+                "domain": "governanca",
+                "evidence": "record",
+                "id": "cvm.revisao",
+                "kind": "must_do",
+                "subject": "credor_autorizado",
+                "text": "A lender reviews its risk model.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CVM"
+            }
+          },
+          "parameters": {
+            "limite_reporte_credito": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "limite_reporte_credito",
+                "kind": "amount",
+                "text": "The portfolio from which an institution reports credit operations.",
+                "unit": "BRL",
+                "value": "1000000"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.rot": {
+              "act": "TEST-CN-LEI-30-2027",
+              "object": {
+                "domain": "prazos",
+                "id": "p.rot",
+                "kind": "count",
+                "text": "A test parameter.",
+                "unit": "units",
+                "value": "2"
+              },
+              "owner": "TEST-CN"
+            },
+            "prazo_reporte_credito": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "prazos",
+                "id": "prazo_reporte_credito",
+                "kind": "days",
+                "text": "Days to file a credit-operation report.",
+                "unit": "days",
+                "value": "10"
+              },
+              "owner": "TEST-BCB"
+            },
+            "revisao_modelo_max": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "governanca",
+                "id": "revisao_modelo_max",
+                "kind": "days",
+                "text": "The longest interval between model reviews.",
+                "unit": "days",
+                "value": "180"
+              },
+              "owner": "TEST-BCB"
+            },
+            "revisao_modelo_min": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "governanca",
+                "id": "revisao_modelo_min",
+                "kind": "days",
+                "text": "The shortest interval between model reviews.",
+                "unit": "days",
+                "value": "30"
+              },
+              "owner": "TEST-BCB"
+            }
+          },
+          "purposes_due": [],
+          "terms": {
+            "bcb.t1": {
+              "act": "TEST-BCB-RES-41-2027",
+              "object": {
+                "id": "bcb.t1",
+                "kind": "action",
+                "label": "T1",
+                "text": "A test action."
+              },
+              "owner": "TEST-BCB"
+            },
+            "bcb.t3": {
+              "act": "TEST-BCB-RES-41-2027",
+              "object": {
+                "id": "bcb.t3",
+                "kind": "action",
+                "label": "T3",
+                "text": "Another test action."
+              },
+              "owner": "TEST-BCB"
+            },
+            "carteira_credito": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "id": "carteira_credito",
+                "kind": "attribute",
+                "label": "Carteira de crédito",
+                "text": "The institution's outstanding credit portfolio, in reais.",
+                "unit": "BRL"
+              },
+              "owner": "TEST-BCB"
+            },
+            "compartilhar_dados_pesquisa": {
+              "act": "TEST-CN-LEI-33-2027",
+              "object": {
+                "id": "compartilhar_dados_pesquisa",
+                "kind": "action",
+                "label": "Compartilhar dados para pesquisa",
+                "text": "Sharing anonymised customer data for research."
+              },
+              "owner": "TEST-CN"
+            },
+            "compartilhar_dados_sem_consentimento": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "compartilhar_dados_sem_consentimento",
+                "kind": "action",
+                "label": "Compartilhar dados sem consentimento",
+                "text": "Passing a customer's personal data to a third party without the customer's consent."
+              },
+              "owner": "TEST-CN"
+            },
+            "concessao_credito": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "id": "concessao_credito",
+                "kind": "activity",
+                "label": "Concessão de crédito",
+                "text": "Granting credit to a customer."
+              },
+              "owner": "TEST-BCB"
+            },
+            "manter_politica_risco": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "id": "manter_politica_risco",
+                "kind": "action",
+                "label": "Manter política de risco de crédito",
+                "text": "Keeping a credit-risk policy adequate to the institution's portfolio."
+              },
+              "owner": "TEST-BCB"
+            },
+            "reportar_operacao_credito": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "id": "reportar_operacao_credito",
+                "kind": "action",
+                "label": "Reportar operação de crédito",
+                "text": "Filing a report of a credit operation with the supervisor."
+              },
+              "owner": "TEST-BCB"
+            },
+            "revisar_modelo_risco": {
+              "act": "TEST-BCB-RES-30-2027",
+              "object": {
+                "id": "revisar_modelo_risco",
+                "kind": "action",
+                "label": "Revisar modelo de risco",
+                "text": "Reviewing the credit-risk model and its validation data."
+              },
+              "owner": "TEST-BCB"
+            }
+          }
+        }
+      },
+      {
+        "at": "2027-10-09T12:00:00Z",
+        "snapshot": {
+          "at": "2027-10-09T12:00:00Z",
+          "classes": {
+            "bcb.digital": {
+              "act": "TEST-BCB-RES-32-2027",
+              "object": {
+                "id": "bcb.digital",
+                "label": "Credor digital",
+                "parent": "instituicao_financeira",
+                "text": "An authorized lender operating only online."
+              },
+              "owner": "TEST-BCB"
+            },
+            "bcb.f2": {
+              "act": "TEST-BCB-RES-37-2027",
+              "object": {
+                "id": "bcb.f2",
+                "label": "F2",
+                "parent": "bcb.g2",
+                "text": "A test firm."
+              },
+              "owner": "TEST-BCB"
+            },
+            "bcb.g2": {
+              "act": "TEST-CN-LEI-32-2027",
+              "object": {
+                "id": "bcb.g2",
+                "label": "G2",
+                "text": "A test group outside the financial system."
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.associacao": {
+              "act": "TEST-CN-LEI-33-2027",
+              "object": {
+                "id": "cn.associacao",
+                "label": "Associação",
+                "text": "A civil association."
+              },
+              "owner": "TEST-CN"
+            },
+            "credor_autorizado": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "credor_autorizado",
+                "label": "Credor autorizado",
+                "parent": "instituicao_financeira",
+                "text": "An institution authorized to lend."
+              },
+              "owner": "TEST-CN"
+            },
+            "instituicao_financeira": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "instituicao_financeira",
+                "label": "Instituição financeira",
+                "text": "Any institution the regulator authorizes to operate."
+              },
+              "owner": "TEST-CN"
+            }
+          },
+          "digest": "sha256:8c07e41e807f3b40b1d9f926f9479d67a444e0c4a7059a773903c7aef9b38a9a",
+          "entrenched": [
+            "obligation:cvm.revisao"
+          ],
+          "excepted": {},
+          "lapsed": [
+            "TEST-BCB-RES-35-2027"
+          ],
+          "obligations": {
+            "bcb.o": {
+              "act": "TEST-CN-LEI-34-2027",
+              "object": {
+                "action": "bcb.t3",
+                "applies_if": "always",
+                "domain": "governanca",
+                "evidence": "record",
+                "id": "bcb.o",
+                "kind": "must_do",
+                "subject": "credor_autorizado",
+                "text": "Test obligation.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "bcb.politica-risco": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "action": "manter_politica_risco",
+                "applies_if": {
+                  "activity": "concessao_credito"
+                },
+                "domain": "governanca",
+                "evidence": "control",
+                "id": "bcb.politica-risco",
+                "kind": "must_implement",
+                "subject": "credor_autorizado",
+                "text": "An authorized lender keeps a credit-risk policy adequate to the size and risk of its portfolio.",
+                "tier": "principle"
+              },
+              "owner": "TEST-BCB"
+            },
+            "bcb.reporte-credito": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "action": "reportar_operacao_credito",
+                "applies_if": {
+                  "all": [
+                    {
+                      "activity": "concessao_credito"
+                    },
+                    {
+                      "attr": "carteira_credito",
+                      "op": ">=",
+                      "param": "limite_reporte_credito"
+                    }
+                  ]
+                },
+                "deadline": {
+                  "within_days": "prazo_reporte_credito"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "bcb.reporte-credito",
+                "kind": "must_report",
+                "subject": "credor_autorizado",
+                "text": "An authorized lender whose portfolio reaches the limit reports each credit operation within the deadline.",
+                "tier": "executable"
+              },
+              "owner": "TEST-BCB"
+            },
+            "bcb.revisao-modelo": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "action": "revisar_modelo_risco",
+                "applies_if": {
+                  "activity": "concessao_credito"
+                },
+                "choice": {
+                  "max": "revisao_modelo_max",
+                  "min": "revisao_modelo_min"
+                },
+                "domain": "governanca",
+                "evidence": "record",
+                "id": "bcb.revisao-modelo",
+                "kind": "must_do",
+                "subject": "credor_autorizado",
+                "text": "An authorized lender reviews its credit-risk model at an interval it declares, within the bounds.",
+                "tier": "parameterized"
+              },
+              "owner": "TEST-BCB"
+            },
+            "cn.excecao-associacao": {
+              "act": "TEST-CN-LEI-33-2027",
+              "object": {
+                "action": "compartilhar_dados_pesquisa",
+                "applies_if": "always",
+                "domain": "privacidade",
+                "evidence": "log",
+                "id": "cn.excecao-associacao",
+                "kind": "must_do",
+                "overrides": [
+                  "cn.sigilo"
+                ],
+                "subject": "cn.associacao",
+                "text": "A civil association may share anonymised data for research.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.sigilo": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "action": "compartilhar_dados_sem_consentimento",
+                "applies_if": "always",
+                "domain": "privacidade",
+                "evidence": "log",
+                "id": "cn.sigilo",
+                "kind": "must_not",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution does not pass a customer's personal data to a third party without the customer's consent.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cvm.revisao": {
+              "act": "TEST-CVM-RES-30-2027",
+              "object": {
+                "action": "revisar_modelo_risco",
+                "applies_if": "always",
+                "domain": "governanca",
+                "evidence": "record",
+                "id": "cvm.revisao",
+                "kind": "must_do",
+                "subject": "credor_autorizado",
+                "text": "A lender reviews its risk model.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CVM"
+            }
+          },
+          "parameters": {
+            "limite_reporte_credito": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "limite_reporte_credito",
+                "kind": "amount",
+                "text": "The portfolio from which an institution reports credit operations.",
+                "unit": "BRL",
+                "value": "1000000"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.rot": {
+              "act": "TEST-CN-LEI-30-2027",
+              "object": {
+                "domain": "prazos",
+                "id": "p.rot",
+                "kind": "count",
+                "text": "A test parameter.",
+                "unit": "units",
+                "value": "2"
+              },
+              "owner": "TEST-CN"
+            },
+            "prazo_reporte_credito": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "prazos",
+                "id": "prazo_reporte_credito",
+                "kind": "days",
+                "text": "Days to file a credit-operation report.",
+                "unit": "days",
+                "value": "10"
+              },
+              "owner": "TEST-BCB"
+            },
+            "revisao_modelo_max": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "governanca",
+                "id": "revisao_modelo_max",
+                "kind": "days",
+                "text": "The longest interval between model reviews.",
+                "unit": "days",
+                "value": "180"
+              },
+              "owner": "TEST-BCB"
+            },
+            "revisao_modelo_min": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "governanca",
+                "id": "revisao_modelo_min",
+                "kind": "days",
+                "text": "The shortest interval between model reviews.",
+                "unit": "days",
+                "value": "30"
+              },
+              "owner": "TEST-BCB"
+            }
+          },
+          "purposes_due": [],
+          "terms": {
+            "bcb.t1": {
+              "act": "TEST-BCB-RES-41-2027",
+              "object": {
+                "id": "bcb.t1",
+                "kind": "action",
+                "label": "T1",
+                "text": "A test action."
+              },
+              "owner": "TEST-BCB"
+            },
+            "bcb.t3": {
+              "act": "TEST-BCB-RES-41-2027",
+              "object": {
+                "id": "bcb.t3",
+                "kind": "action",
+                "label": "T3",
+                "text": "Another test action."
+              },
+              "owner": "TEST-BCB"
+            },
+            "carteira_credito": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "id": "carteira_credito",
+                "kind": "attribute",
+                "label": "Carteira de crédito",
+                "text": "The institution's outstanding credit portfolio, in reais.",
+                "unit": "BRL"
+              },
+              "owner": "TEST-BCB"
+            },
+            "compartilhar_dados_pesquisa": {
+              "act": "TEST-CN-LEI-33-2027",
+              "object": {
+                "id": "compartilhar_dados_pesquisa",
+                "kind": "action",
+                "label": "Compartilhar dados para pesquisa",
+                "text": "Sharing anonymised customer data for research."
+              },
+              "owner": "TEST-CN"
+            },
+            "compartilhar_dados_sem_consentimento": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "compartilhar_dados_sem_consentimento",
+                "kind": "action",
+                "label": "Compartilhar dados sem consentimento",
+                "text": "Passing a customer's personal data to a third party without the customer's consent."
+              },
+              "owner": "TEST-CN"
+            },
+            "concessao_credito": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "id": "concessao_credito",
+                "kind": "activity",
+                "label": "Concessão de crédito",
+                "text": "Granting credit to a customer."
+              },
+              "owner": "TEST-BCB"
+            },
+            "manter_politica_risco": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "id": "manter_politica_risco",
+                "kind": "action",
+                "label": "Manter política de risco de crédito",
+                "text": "Keeping a credit-risk policy adequate to the institution's portfolio."
+              },
+              "owner": "TEST-BCB"
+            },
+            "reportar_operacao_credito": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "id": "reportar_operacao_credito",
+                "kind": "action",
+                "label": "Reportar operação de crédito",
+                "text": "Filing a report of a credit operation with the supervisor."
+              },
+              "owner": "TEST-BCB"
+            },
+            "revisar_modelo_risco": {
+              "act": "TEST-BCB-RES-30-2027",
+              "object": {
+                "id": "revisar_modelo_risco",
+                "kind": "action",
+                "label": "Revisar modelo de risco",
+                "text": "Reviewing the credit-risk model and its validation data."
+              },
+              "owner": "TEST-BCB"
+            }
+          }
+        }
+      }
+    ]
+  },
+  "network": "rp:vectors"
+}

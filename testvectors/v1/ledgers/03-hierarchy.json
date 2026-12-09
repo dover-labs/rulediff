@@ -1,0 +1,3505 @@
+{
+  "about": "Hierarchy of norms: geneses refused (an instrument code with a hyphen, a threshold above the keys, a key shared by two issuers, a signature by an unlisted key); a regulator's board creating and entrenching a duty in one act, entrenching another, and refused below its rule; a higher law amending a protected duty, taking ownership and ending the protection; a higher issuer refused when it tries to release a protection it does not own, and a lower one refused by rank; a revoke ending a protection and a re-creation without it; overrides refused from a lower and from an equal rank, accepted from the owner and from a higher rank; oracle answers with obligations set aside (including by a rule itself set aside, and one whose own condition is unknown), undetermined because an overriding rule's condition is unknown, and a query refused for an unknown class.",
+  "entries": [
+    {
+      "note": "refused: an instrument code with a hyphen would let two issuers produce the same act id",
+      "record": {
+        "census_sources": [
+          "dc9eb13143583d8184b733dc60acd06fc42a3e4db8efca0b768fab380abcbbe2"
+        ],
+        "created_at": "2027-02-01T12:00:00Z",
+        "issuers": [
+          {
+            "entrenchment": {
+              "delay": "P90D",
+              "majority_bp": "6000",
+              "members": "100"
+            },
+            "id": "TEST-CN",
+            "instruments": [
+              "LEI"
+            ],
+            "keys": [
+              "ad0739494d8214326e6384185f4ff753706f21d6c309ce4325709b5272b3ff44",
+              "b197207799e2b49ca137ec43f3f5759a8e4edb76e56faaab460504e9f77ec747",
+              "302ae67d6af44b94ca3599c4c271d2bddc28f4a900dc3a116d3d321aea517ce0"
+            ],
+            "name": "Congresso (teste)",
+            "rank": "3",
+            "threshold": "2"
+          },
+          {
+            "id": "TEST-BCB",
+            "instruments": [
+              "RES-A"
+            ],
+            "keys": [
+              "855e2d719fee2f0bb0b524fbb457ec9ae33694aae964fa4b5dad5300f0347fc8",
+              "9edd4b59865bc9c44d4c42d3678a4e5aa75062a0fb6e60f4575f3c4d6348edd4",
+              "67b1130eff0616573b091c6d590a01ae8e5046ef99f6d7b1187ddc8ac6268574"
+            ],
+            "name": "Banco Central (teste)",
+            "rank": "1",
+            "threshold": "2"
+          },
+          {
+            "entrenchment": {
+              "delay": "P30D",
+              "majority_bp": "8000",
+              "members": "5"
+            },
+            "id": "TEST-CVM",
+            "instruments": [
+              "RES"
+            ],
+            "keys": [
+              "146b6b6e044867028ae9d0627393b0e76f264dfb508083f0a115ac18849d76a0"
+            ],
+            "name": "Comissão de Valores (teste)",
+            "rank": "1",
+            "threshold": "1"
+          }
+        ],
+        "network": "rp:vectors",
+        "schema": "rp.genesis/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "R5sjnv+U2gUK+haEVuooLrKHBEstwygQ8jTRvHUfouyku8neqWZkydfZ/IMY4Q3lScC1CQNo5taccZWFt24dCg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "rM4dRjhZIcEkICDO0OW/a1h4TWR0jI3+WuKv5+VwpVtj2oo8dQHtpBehPQRtDOJHV2on5iGL2KR+0cB8LPZNCw=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "s0fyG+I7l7Yvjkcdhj51UJrLAFXZzO2CxoOHi0SteDgZZ8dnq6ALt5LHqY44z+0YN35Iy5M4zf5AcdbplTmJBQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "+ds9ZSp2mkcwA2XaMaRFhx98wJjwDbM1IBH5bxedeptvAvy2NPkaKn+CamXEihDoJv9iSAkyfOxLCTZo8A0bCw=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:fe1cb49fff6aaa1a42ffb6637f82c7747dbab7f285338df8bb308160887a76e9",
+            "value": "va7uh0MyAWi9V8oTkX+3NaBDSaKGV/dsDlowMMwFL+fCG6foYjOEnKLH5ETFy24SCzo8/gchokiuTV09jCwcBQ=="
+          }
+        ]
+      },
+      "time": "2027-02-01T12:00:00Z"
+    },
+    {
+      "note": "refused: a threshold of zero, which no signature would ever need to meet",
+      "record": {
+        "census_sources": [
+          "dc9eb13143583d8184b733dc60acd06fc42a3e4db8efca0b768fab380abcbbe2"
+        ],
+        "created_at": "2027-02-01T12:00:00Z",
+        "issuers": [
+          {
+            "entrenchment": {
+              "delay": "P90D",
+              "majority_bp": "6000",
+              "members": "100"
+            },
+            "id": "TEST-CN",
+            "instruments": [
+              "LEI"
+            ],
+            "keys": [
+              "ad0739494d8214326e6384185f4ff753706f21d6c309ce4325709b5272b3ff44",
+              "b197207799e2b49ca137ec43f3f5759a8e4edb76e56faaab460504e9f77ec747",
+              "302ae67d6af44b94ca3599c4c271d2bddc28f4a900dc3a116d3d321aea517ce0"
+            ],
+            "name": "Congresso (teste)",
+            "rank": "3",
+            "threshold": "0"
+          },
+          {
+            "id": "TEST-BCB",
+            "instruments": [
+              "RES",
+              "CIRC"
+            ],
+            "keys": [
+              "855e2d719fee2f0bb0b524fbb457ec9ae33694aae964fa4b5dad5300f0347fc8",
+              "9edd4b59865bc9c44d4c42d3678a4e5aa75062a0fb6e60f4575f3c4d6348edd4",
+              "67b1130eff0616573b091c6d590a01ae8e5046ef99f6d7b1187ddc8ac6268574"
+            ],
+            "name": "Banco Central (teste)",
+            "rank": "1",
+            "threshold": "2"
+          },
+          {
+            "entrenchment": {
+              "delay": "P30D",
+              "majority_bp": "8000",
+              "members": "5"
+            },
+            "id": "TEST-CVM",
+            "instruments": [
+              "RES"
+            ],
+            "keys": [
+              "146b6b6e044867028ae9d0627393b0e76f264dfb508083f0a115ac18849d76a0"
+            ],
+            "name": "Comissão de Valores (teste)",
+            "rank": "1",
+            "threshold": "1"
+          }
+        ],
+        "network": "rp:vectors",
+        "schema": "rp.genesis/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "shDWBt3UxPwQnma//p8AQOvK4eLAmd0IJqsQXiR0J6Q7vc/UelD8RFnO4c+0trzsNLGV58GvlQTzOIpHciUOBA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "34IxeYhz7CGcrFY6elCedQpS05pnaOYijGoUlck8SgA3ZklOoVeKPuJYtyOQ8JneU1LfdW0NY6/lk+TkRg7NAg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "yT8Y3ClhRMic9ixzZAj1DsQFA9eglmXEIUZvniPKxXn6CvOh50NKyPqik9AJrbFiBDBlhE+ab0qH/8/83Zg/Cg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "Im9xT+pHL/6/UdTeC3cs1mjM45lfjzGHh88+Sq80GqQ/JfAU/Fs4vNeL5kdcMpy4bFAqLDZt6bBpRulFwMoJBw=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:fe1cb49fff6aaa1a42ffb6637f82c7747dbab7f285338df8bb308160887a76e9",
+            "value": "8x1CSLUWfR7gPDgKFfucTPNuZSBo7+3Grqr7L0FHMEmzwf1qc2gFgK62pLmHjrja/pn0j8mD/bRucDGzdEc7BA=="
+          }
+        ]
+      },
+      "time": "2027-02-01T12:00:00Z"
+    },
+    {
+      "note": "refused: a census source key that is also an issuer's key",
+      "record": {
+        "census_sources": [
+          "67b1130eff0616573b091c6d590a01ae8e5046ef99f6d7b1187ddc8ac6268574"
+        ],
+        "created_at": "2027-02-01T12:00:00Z",
+        "issuers": [
+          {
+            "entrenchment": {
+              "delay": "P90D",
+              "majority_bp": "6000",
+              "members": "100"
+            },
+            "id": "TEST-CN",
+            "instruments": [
+              "LEI"
+            ],
+            "keys": [
+              "ad0739494d8214326e6384185f4ff753706f21d6c309ce4325709b5272b3ff44",
+              "b197207799e2b49ca137ec43f3f5759a8e4edb76e56faaab460504e9f77ec747",
+              "302ae67d6af44b94ca3599c4c271d2bddc28f4a900dc3a116d3d321aea517ce0"
+            ],
+            "name": "Congresso (teste)",
+            "rank": "3",
+            "threshold": "2"
+          },
+          {
+            "id": "TEST-BCB",
+            "instruments": [
+              "RES",
+              "CIRC"
+            ],
+            "keys": [
+              "855e2d719fee2f0bb0b524fbb457ec9ae33694aae964fa4b5dad5300f0347fc8",
+              "9edd4b59865bc9c44d4c42d3678a4e5aa75062a0fb6e60f4575f3c4d6348edd4",
+              "67b1130eff0616573b091c6d590a01ae8e5046ef99f6d7b1187ddc8ac6268574"
+            ],
+            "name": "Banco Central (teste)",
+            "rank": "1",
+            "threshold": "2"
+          },
+          {
+            "entrenchment": {
+              "delay": "P30D",
+              "majority_bp": "8000",
+              "members": "5"
+            },
+            "id": "TEST-CVM",
+            "instruments": [
+              "RES"
+            ],
+            "keys": [
+              "146b6b6e044867028ae9d0627393b0e76f264dfb508083f0a115ac18849d76a0"
+            ],
+            "name": "Comissão de Valores (teste)",
+            "rank": "1",
+            "threshold": "1"
+          }
+        ],
+        "network": "rp:vectors",
+        "schema": "rp.genesis/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "OVawd1GCv1lh7alfPkh0ZiwYUUrdRFTqequMW9SAkjERwdHgUE0t6RJUpXjXyIoGJBfELgsp/jKBRoQstDVmCw=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "0XYsaIKuPfzs9iq0LmMO9/YggwYC6GHORRreN/9OExvCHF2P5axaIBoIpBJoqc052cyyRaig7boY2EoyiQDwBg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "jFKZSw9tnHeZaB/CSoFVQa7UkYel46/IYfv0+JepMpfqfnV630opSQvBl7WqoOQrueKfsbbGYS3s43d8I2wdBw=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "WIEGbdHHVPaSTh4zd7C9zsfJxFvhgbBK7/8v6RknaYhNde+KSVQvLrROiRVG9JjiZeywAF48NMLrk0N7Xs7mBQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:fe1cb49fff6aaa1a42ffb6637f82c7747dbab7f285338df8bb308160887a76e9",
+            "value": "qihT44rqbNe9qCIYxdEYD8SK0R/oynnVg9qVVvdX5+3L4zHOt+qzxFJGkKe82cXAslanMhEyQnJXJMncG1EgDA=="
+          }
+        ]
+      },
+      "time": "2027-02-01T12:00:00Z"
+    },
+    {
+      "note": "refused: a census source key listed twice",
+      "record": {
+        "census_sources": [
+          "dc9eb13143583d8184b733dc60acd06fc42a3e4db8efca0b768fab380abcbbe2",
+          "dc9eb13143583d8184b733dc60acd06fc42a3e4db8efca0b768fab380abcbbe2"
+        ],
+        "created_at": "2027-02-01T12:00:00Z",
+        "issuers": [
+          {
+            "entrenchment": {
+              "delay": "P90D",
+              "majority_bp": "6000",
+              "members": "100"
+            },
+            "id": "TEST-CN",
+            "instruments": [
+              "LEI"
+            ],
+            "keys": [
+              "ad0739494d8214326e6384185f4ff753706f21d6c309ce4325709b5272b3ff44",
+              "b197207799e2b49ca137ec43f3f5759a8e4edb76e56faaab460504e9f77ec747",
+              "302ae67d6af44b94ca3599c4c271d2bddc28f4a900dc3a116d3d321aea517ce0"
+            ],
+            "name": "Congresso (teste)",
+            "rank": "3",
+            "threshold": "2"
+          },
+          {
+            "id": "TEST-BCB",
+            "instruments": [
+              "RES",
+              "CIRC"
+            ],
+            "keys": [
+              "855e2d719fee2f0bb0b524fbb457ec9ae33694aae964fa4b5dad5300f0347fc8",
+              "9edd4b59865bc9c44d4c42d3678a4e5aa75062a0fb6e60f4575f3c4d6348edd4",
+              "67b1130eff0616573b091c6d590a01ae8e5046ef99f6d7b1187ddc8ac6268574"
+            ],
+            "name": "Banco Central (teste)",
+            "rank": "1",
+            "threshold": "2"
+          },
+          {
+            "entrenchment": {
+              "delay": "P30D",
+              "majority_bp": "8000",
+              "members": "5"
+            },
+            "id": "TEST-CVM",
+            "instruments": [
+              "RES"
+            ],
+            "keys": [
+              "146b6b6e044867028ae9d0627393b0e76f264dfb508083f0a115ac18849d76a0"
+            ],
+            "name": "Comissão de Valores (teste)",
+            "rank": "1",
+            "threshold": "1"
+          }
+        ],
+        "network": "rp:vectors",
+        "schema": "rp.genesis/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "rrryPkYl3mAdQUQcCrwW667M+XzZ32CA5x98+gLaz6hVHoAx8cmx+XHLObZGyl6e03fspeQcax2ERE5kjv0qDA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "/cDUY+Kc39YLbJNddqhLwjZTeFr9hFlzZphlvKSZvgi0qU8HdvCA4/NInQbwgEbBAQhDegtLJAawsOHqs/06Cg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "Cj65WZvPhvKccNjEcN+YZYCWQ9C8BfRbe4jBvMyKoAkc3BfsIBA2jyawXpzqZehLEXadklytGzyqOPhSv+OVCQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "y1GewDVvIyo6B4GxBZlmnX8viTA3jK2nv2EmN0tHJPnzDgHLRJPmlLoWK4BlRhSxDNNuJio483Mn3IZsvmY8CA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:fe1cb49fff6aaa1a42ffb6637f82c7747dbab7f285338df8bb308160887a76e9",
+            "value": "3GypkGkMDfNsOrbToUI9j1scaajFf1Fc3yW48oz3AN0+uC0wGpksWYkNCOvT/jGSDmlJWPMqkyoPcZ6mMQhCCg=="
+          }
+        ]
+      },
+      "time": "2027-02-01T12:00:00Z"
+    },
+    {
+      "note": "refused: a census source key signs the genesis, which only issuers' keys sign",
+      "record": {
+        "census_sources": [
+          "dc9eb13143583d8184b733dc60acd06fc42a3e4db8efca0b768fab380abcbbe2"
+        ],
+        "created_at": "2027-02-01T12:00:00Z",
+        "issuers": [
+          {
+            "entrenchment": {
+              "delay": "P90D",
+              "majority_bp": "6000",
+              "members": "100"
+            },
+            "id": "TEST-CN",
+            "instruments": [
+              "LEI"
+            ],
+            "keys": [
+              "ad0739494d8214326e6384185f4ff753706f21d6c309ce4325709b5272b3ff44",
+              "b197207799e2b49ca137ec43f3f5759a8e4edb76e56faaab460504e9f77ec747",
+              "302ae67d6af44b94ca3599c4c271d2bddc28f4a900dc3a116d3d321aea517ce0"
+            ],
+            "name": "Congresso (teste)",
+            "rank": "3",
+            "threshold": "2"
+          },
+          {
+            "id": "TEST-BCB",
+            "instruments": [
+              "RES",
+              "CIRC"
+            ],
+            "keys": [
+              "855e2d719fee2f0bb0b524fbb457ec9ae33694aae964fa4b5dad5300f0347fc8",
+              "9edd4b59865bc9c44d4c42d3678a4e5aa75062a0fb6e60f4575f3c4d6348edd4",
+              "67b1130eff0616573b091c6d590a01ae8e5046ef99f6d7b1187ddc8ac6268574"
+            ],
+            "name": "Banco Central (teste)",
+            "rank": "1",
+            "threshold": "2"
+          },
+          {
+            "entrenchment": {
+              "delay": "P30D",
+              "majority_bp": "8000",
+              "members": "5"
+            },
+            "id": "TEST-CVM",
+            "instruments": [
+              "RES"
+            ],
+            "keys": [
+              "146b6b6e044867028ae9d0627393b0e76f264dfb508083f0a115ac18849d76a0"
+            ],
+            "name": "Comissão de Valores (teste)",
+            "rank": "1",
+            "threshold": "1"
+          }
+        ],
+        "network": "rp:vectors",
+        "schema": "rp.genesis/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "8H0Cg0PdlwY6cXV3bCG3fXdwOpasySL1SxgB4RQXCCbP8gAp81mHgawiJz3ExnEDiNv1zFlOhiRpKG2aEjnwDA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "8g9cRX+JegDQYm2stCylMkyqTTIhmk2xrld4iW2uX+QG/RpYQfdL1pDFqs2Pe2KVZP3wg1LVkmC/x4P2N/ZyCg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "qKbzoC8jippX5vcEA66vjWTJmlADzbcynXFPWUyCrd+LUa24d/F41afTgk9MNFZ+cwotxbR3wMQ0OAOUvOw9DA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "x/zwvh5YLxzcWjELxs/CCILvrDTxoPwbO4dBJBINYcIwwicnlPFgCe7rYSVZP7+a1e7lz745fggTXY8cwkmnDQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:fe1cb49fff6aaa1a42ffb6637f82c7747dbab7f285338df8bb308160887a76e9",
+            "value": "Q7KOp2+LAcufyCLDka0fznoxd9FxXVd0tqxFumT6ZwAflyu0Df3Ejh/JLLqoTWq4fD5G/zBtQspuV7aJErX5Dw=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:69eee9d7e9a661e5559427e2fa24cc9a813b3041dd613c2b0e7dff24df4840d2",
+            "value": "Sdwl8frgtrhCWdRyAmPFNxvQjZ4AJ3oXNOagI5X/f9MzTzZiaJtXEM9C1vdEUs8JALb2gcxZwC0DrcHP72nADA=="
+          }
+        ]
+      },
+      "time": "2027-02-01T12:00:00Z"
+    },
+    {
+      "note": "refused: one key listed by two issuers would count toward both thresholds",
+      "record": {
+        "census_sources": [
+          "dc9eb13143583d8184b733dc60acd06fc42a3e4db8efca0b768fab380abcbbe2"
+        ],
+        "created_at": "2027-02-01T12:00:00Z",
+        "issuers": [
+          {
+            "entrenchment": {
+              "delay": "P90D",
+              "majority_bp": "6000",
+              "members": "100"
+            },
+            "id": "TEST-CN",
+            "instruments": [
+              "LEI"
+            ],
+            "keys": [
+              "ad0739494d8214326e6384185f4ff753706f21d6c309ce4325709b5272b3ff44",
+              "b197207799e2b49ca137ec43f3f5759a8e4edb76e56faaab460504e9f77ec747",
+              "302ae67d6af44b94ca3599c4c271d2bddc28f4a900dc3a116d3d321aea517ce0"
+            ],
+            "name": "Congresso (teste)",
+            "rank": "3",
+            "threshold": "2"
+          },
+          {
+            "id": "TEST-BCB",
+            "instruments": [
+              "RES",
+              "CIRC"
+            ],
+            "keys": [
+              "855e2d719fee2f0bb0b524fbb457ec9ae33694aae964fa4b5dad5300f0347fc8",
+              "9edd4b59865bc9c44d4c42d3678a4e5aa75062a0fb6e60f4575f3c4d6348edd4",
+              "67b1130eff0616573b091c6d590a01ae8e5046ef99f6d7b1187ddc8ac6268574"
+            ],
+            "name": "Banco Central (teste)",
+            "rank": "1",
+            "threshold": "2"
+          },
+          {
+            "entrenchment": {
+              "delay": "P30D",
+              "majority_bp": "8000",
+              "members": "5"
+            },
+            "id": "TEST-CVM",
+            "instruments": [
+              "RES"
+            ],
+            "keys": [
+              "146b6b6e044867028ae9d0627393b0e76f264dfb508083f0a115ac18849d76a0",
+              "67b1130eff0616573b091c6d590a01ae8e5046ef99f6d7b1187ddc8ac6268574"
+            ],
+            "name": "Comissão de Valores (teste)",
+            "rank": "1",
+            "threshold": "1"
+          }
+        ],
+        "network": "rp:vectors",
+        "schema": "rp.genesis/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "x4lHzL7jVcB/W7S/Z09B5+VnMbITPd8mBh0nfO8x7nlLDCa5cZtb7kD1ZXaS8UDRVb3fLfNZ1iYIDXaE0LB3Aw=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "9iLQfjzEn6sJ2Du/r6kOSohJP0af3KQwT5bxjIAZoSKEW1sjXU+qvIb03PfxiIw/icj6GHjLIoztRGiKnl1XBQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "V485uzSnpPTYwW9c37MJUz50ZkqcVk6WjF4vceCNjLQ//jbLo+s03JD1XZGMJwnzVAcgMmADy9dbZP87LtOwDg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "KjYKtRTZRHNDBXJZiFckBoZiMgYpFQWB4BvPMvsSd8qfvrN6I5ezNIQDVgfygvPXYWF9M5l59pFv7pRhOFuFCQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:fe1cb49fff6aaa1a42ffb6637f82c7747dbab7f285338df8bb308160887a76e9",
+            "value": "4x5ir+H7njnAXXWLphBTW06yBp+SSHpiR3Lr7Ov6KyaNAgw8CilzyicEuEFw1f4K9yr910tw4GaYu6mTwndeAg=="
+          }
+        ]
+      },
+      "time": "2027-02-01T12:00:00Z"
+    },
+    {
+      "note": "refused: a key no issuer lists signs the genesis",
+      "record": {
+        "census_sources": [
+          "dc9eb13143583d8184b733dc60acd06fc42a3e4db8efca0b768fab380abcbbe2"
+        ],
+        "created_at": "2027-02-01T12:00:00Z",
+        "issuers": [
+          {
+            "entrenchment": {
+              "delay": "P90D",
+              "majority_bp": "6000",
+              "members": "100"
+            },
+            "id": "TEST-CN",
+            "instruments": [
+              "LEI"
+            ],
+            "keys": [
+              "ad0739494d8214326e6384185f4ff753706f21d6c309ce4325709b5272b3ff44",
+              "b197207799e2b49ca137ec43f3f5759a8e4edb76e56faaab460504e9f77ec747",
+              "302ae67d6af44b94ca3599c4c271d2bddc28f4a900dc3a116d3d321aea517ce0"
+            ],
+            "name": "Congresso (teste)",
+            "rank": "3",
+            "threshold": "2"
+          },
+          {
+            "id": "TEST-BCB",
+            "instruments": [
+              "RES",
+              "CIRC"
+            ],
+            "keys": [
+              "855e2d719fee2f0bb0b524fbb457ec9ae33694aae964fa4b5dad5300f0347fc8",
+              "9edd4b59865bc9c44d4c42d3678a4e5aa75062a0fb6e60f4575f3c4d6348edd4",
+              "67b1130eff0616573b091c6d590a01ae8e5046ef99f6d7b1187ddc8ac6268574"
+            ],
+            "name": "Banco Central (teste)",
+            "rank": "1",
+            "threshold": "2"
+          },
+          {
+            "entrenchment": {
+              "delay": "P30D",
+              "majority_bp": "8000",
+              "members": "5"
+            },
+            "id": "TEST-CVM",
+            "instruments": [
+              "RES"
+            ],
+            "keys": [
+              "146b6b6e044867028ae9d0627393b0e76f264dfb508083f0a115ac18849d76a0"
+            ],
+            "name": "Comissão de Valores (teste)",
+            "rank": "1",
+            "threshold": "1"
+          }
+        ],
+        "network": "rp:vectors",
+        "schema": "rp.genesis/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "8H0Cg0PdlwY6cXV3bCG3fXdwOpasySL1SxgB4RQXCCbP8gAp81mHgawiJz3ExnEDiNv1zFlOhiRpKG2aEjnwDA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "8g9cRX+JegDQYm2stCylMkyqTTIhmk2xrld4iW2uX+QG/RpYQfdL1pDFqs2Pe2KVZP3wg1LVkmC/x4P2N/ZyCg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "qKbzoC8jippX5vcEA66vjWTJmlADzbcynXFPWUyCrd+LUa24d/F41afTgk9MNFZ+cwotxbR3wMQ0OAOUvOw9DA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "x/zwvh5YLxzcWjELxs/CCILvrDTxoPwbO4dBJBINYcIwwicnlPFgCe7rYSVZP7+a1e7lz745fggTXY8cwkmnDQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:fe1cb49fff6aaa1a42ffb6637f82c7747dbab7f285338df8bb308160887a76e9",
+            "value": "Q7KOp2+LAcufyCLDka0fznoxd9FxXVd0tqxFumT6ZwAflyu0Df3Ejh/JLLqoTWq4fD5G/zBtQspuV7aJErX5Dw=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:ec52f25958f07dfdd576341c636638d943459d1fa41281b06554207c8ac77289",
+            "value": "O3m27WiMFa9fpFt6jAQTwMQVh4ebAOPa2ojxKPJ0Ax1o36SZO3ASZ4MkhwRP0S9Nyt0OBKwL56NYzIRyVgc5Aw=="
+          }
+        ]
+      },
+      "time": "2027-02-01T12:00:00Z"
+    },
+    {
+      "note": "genesis",
+      "record": {
+        "census_sources": [
+          "dc9eb13143583d8184b733dc60acd06fc42a3e4db8efca0b768fab380abcbbe2"
+        ],
+        "created_at": "2027-02-01T12:00:00Z",
+        "issuers": [
+          {
+            "entrenchment": {
+              "delay": "P90D",
+              "majority_bp": "6000",
+              "members": "100"
+            },
+            "id": "TEST-CN",
+            "instruments": [
+              "LEI"
+            ],
+            "keys": [
+              "ad0739494d8214326e6384185f4ff753706f21d6c309ce4325709b5272b3ff44",
+              "b197207799e2b49ca137ec43f3f5759a8e4edb76e56faaab460504e9f77ec747",
+              "302ae67d6af44b94ca3599c4c271d2bddc28f4a900dc3a116d3d321aea517ce0"
+            ],
+            "name": "Congresso (teste)",
+            "rank": "3",
+            "threshold": "2"
+          },
+          {
+            "id": "TEST-BCB",
+            "instruments": [
+              "RES",
+              "CIRC"
+            ],
+            "keys": [
+              "855e2d719fee2f0bb0b524fbb457ec9ae33694aae964fa4b5dad5300f0347fc8",
+              "9edd4b59865bc9c44d4c42d3678a4e5aa75062a0fb6e60f4575f3c4d6348edd4",
+              "67b1130eff0616573b091c6d590a01ae8e5046ef99f6d7b1187ddc8ac6268574"
+            ],
+            "name": "Banco Central (teste)",
+            "rank": "1",
+            "threshold": "2"
+          },
+          {
+            "entrenchment": {
+              "delay": "P30D",
+              "majority_bp": "8000",
+              "members": "5"
+            },
+            "id": "TEST-CVM",
+            "instruments": [
+              "RES"
+            ],
+            "keys": [
+              "146b6b6e044867028ae9d0627393b0e76f264dfb508083f0a115ac18849d76a0"
+            ],
+            "name": "Comissão de Valores (teste)",
+            "rank": "1",
+            "threshold": "1"
+          }
+        ],
+        "network": "rp:vectors",
+        "schema": "rp.genesis/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "8H0Cg0PdlwY6cXV3bCG3fXdwOpasySL1SxgB4RQXCCbP8gAp81mHgawiJz3ExnEDiNv1zFlOhiRpKG2aEjnwDA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "8g9cRX+JegDQYm2stCylMkyqTTIhmk2xrld4iW2uX+QG/RpYQfdL1pDFqs2Pe2KVZP3wg1LVkmC/x4P2N/ZyCg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "qKbzoC8jippX5vcEA66vjWTJmlADzbcynXFPWUyCrd+LUa24d/F41afTgk9MNFZ+cwotxbR3wMQ0OAOUvOw9DA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "x/zwvh5YLxzcWjELxs/CCILvrDTxoPwbO4dBJBINYcIwwicnlPFgCe7rYSVZP7+a1e7lz745fggTXY8cwkmnDQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:fe1cb49fff6aaa1a42ffb6637f82c7747dbab7f285338df8bb308160887a76e9",
+            "value": "Q7KOp2+LAcufyCLDka0fznoxd9FxXVd0tqxFumT6ZwAflyu0Df3Ejh/JLLqoTWq4fD5G/zBtQspuV7aJErX5Dw=="
+          }
+        ]
+      },
+      "time": "2027-02-01T12:00:00Z"
+    },
+    {
+      "note": "the founding law",
+      "record": {
+        "act_id": "TEST-CN-LEI-1-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "100",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "51"
+        },
+        "in_force_from": "2027-02-02T12:01:00Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "1",
+        "ops": [
+          {
+            "class": {
+              "id": "instituicao_financeira",
+              "label": "Instituição financeira",
+              "text": "Any institution the regulator authorizes to operate."
+            },
+            "op": "put_class"
+          },
+          {
+            "class": {
+              "id": "credor_autorizado",
+              "label": "Credor autorizado",
+              "parent": "instituicao_financeira",
+              "text": "An institution authorized to lend."
+            },
+            "op": "put_class"
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "compartilhar_dados_sem_consentimento",
+              "kind": "action",
+              "label": "Compartilhar dados sem consentimento",
+              "text": "Passing a customer's personal data to a third party without the customer's consent."
+            }
+          },
+          {
+            "obligation": {
+              "action": "compartilhar_dados_sem_consentimento",
+              "applies_if": "always",
+              "domain": "privacidade",
+              "evidence": "log",
+              "id": "cn.sigilo",
+              "kind": "must_not",
+              "subject": "instituicao_financeira",
+              "text": "A financial institution does not pass a customer's personal data to a third party without the customer's consent.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          }
+        ],
+        "published_at": "2027-02-01T12:01:00Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "consent-complaints",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-02-01T12:01:00Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Customer data stays with the customer unless the customer consents."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "s4ZrWNPDNI0B9EgUXlfl7xWw0iqRIY05uOgQA16P6m2eMnokb3yOf33OTLKvEApvDsX6J2z2AYHi2o2FJuWaBQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "/JR0taaeVpEqbnIgWz564w3QQVMHzZJwfsO0KIcpO8bq3TkolBtetTOGs8r/4nqZOVzNh8/NI5Q26BItoatBAg=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:01:00Z"
+    },
+    {
+      "note": "the census",
+      "record": {
+        "at": "2027-02-01T12:02:00Z",
+        "counts": {
+          "credor_autorizado": "40",
+          "instituicao_financeira": "150"
+        },
+        "network": "rp:vectors",
+        "schema": "rp.census/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:69eee9d7e9a661e5559427e2fa24cc9a813b3041dd613c2b0e7dff24df4840d2",
+          "value": "nv48yQoSxTQ/WLYYimODxvDfQl8L6meoMOqArVxEDpztsBzN0htWHyTZ+NijymlTMnvR11898VKJ57E3k8a0DQ=="
+        },
+        "source": "ed25519:69eee9d7e9a661e5559427e2fa24cc9a813b3041dd613c2b0e7dff24df4840d2"
+      },
+      "time": "2027-02-01T12:02:00Z"
+    },
+    {
+      "note": "TEST-CVM-RES-1-2027: two duties of the securities regulator; the board creates the first and entrenches it in the same act, 4 of its 5 members and 30 days",
+      "record": {
+        "act_id": "TEST-CVM-RES-1-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "5",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "4"
+        },
+        "in_force_from": "2027-03-03T12:03:00Z",
+        "instrument": "RES",
+        "issuer": "TEST-CVM",
+        "network": "rp:vectors",
+        "number": "1",
+        "ops": [
+          {
+            "op": "put_term",
+            "term": {
+              "id": "oferta_publica",
+              "kind": "activity",
+              "label": "Oferta pública",
+              "text": "Offering securities to the public."
+            }
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "registrar_oferta",
+              "kind": "action",
+              "label": "Registrar oferta",
+              "text": "Registering an offering with the regulator."
+            }
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "informar_risco",
+              "kind": "action",
+              "label": "Informar risco",
+              "text": "Telling customers the risks of a product."
+            }
+          },
+          {
+            "obligation": {
+              "action": "registrar_oferta",
+              "applies_if": {
+                "all": [
+                  {
+                    "activity": "oferta_publica"
+                  }
+                ]
+              },
+              "domain": "autorizacao",
+              "evidence": "record",
+              "id": "cvm.registro-oferta",
+              "kind": "must_do",
+              "subject": "credor_autorizado",
+              "text": "An authorized lender registers each public offering.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          },
+          {
+            "op": "entrench",
+            "target": {
+              "id": "cvm.registro-oferta",
+              "kind": "obligation"
+            }
+          },
+          {
+            "obligation": {
+              "action": "informar_risco",
+              "applies_if": "always",
+              "domain": "protecao_cliente",
+              "evidence": "attestation",
+              "id": "cvm.aviso-risco",
+              "kind": "must_disclose",
+              "subject": "instituicao_financeira",
+              "text": "A financial institution tells its customers the risks of what it sells.",
+              "tier": "principle"
+            },
+            "op": "put_obligation"
+          }
+        ],
+        "published_at": "2027-02-01T12:03:00Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-03-07T12:00:00Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:fe1cb49fff6aaa1a42ffb6637f82c7747dbab7f285338df8bb308160887a76e9",
+            "value": "fQp6nV0OeLtLd2xkf0LKu7ZsrHZWZP3WAVmDCvNiT9b5ne2Z85rfoO9LwbruL3Ne5derg04m2Tkppi21oCmVAw=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:03:00Z"
+    },
+    {
+      "note": "the board entrenches the second duty by a separate act: named ESTRUTURAL, since protection has no verb but is not editorial",
+      "record": {
+        "act_id": "TEST-CVM-RES-2-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "5",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "4"
+        },
+        "in_force_from": "2027-03-03T12:04:00Z",
+        "instrument": "RES",
+        "issuer": "TEST-CVM",
+        "network": "rp:vectors",
+        "number": "2",
+        "ops": [
+          {
+            "op": "entrench",
+            "target": {
+              "id": "cvm.aviso-risco",
+              "kind": "obligation"
+            }
+          }
+        ],
+        "published_at": "2027-02-01T12:04:00Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:fe1cb49fff6aaa1a42ffb6637f82c7747dbab7f285338df8bb308160887a76e9",
+            "value": "f2VhOOIVNQWN0cZEDLr3wJ8IRB3tH6lzQnHo81ZdoQdEl1ZkKT/FjUgCdBC7+Ahoc6ngwS3HQhsig0OTv/GeBg=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:04:00Z"
+    },
+    {
+      "note": "refused (entrenched): the board redefining, by an ordinary resolution, a term its protected duty reads inside a nested condition",
+      "record": {
+        "act_id": "TEST-CVM-RES-8-2027",
+        "in_force_from": "2027-03-08T12:00:00Z",
+        "instrument": "RES",
+        "issuer": "TEST-CVM",
+        "network": "rp:vectors",
+        "number": "8",
+        "ops": [
+          {
+            "op": "put_term",
+            "term": {
+              "id": "oferta_publica",
+              "kind": "activity",
+              "label": "Oferta pública",
+              "text": "Offering securities to more than fifty people."
+            }
+          }
+        ],
+        "published_at": "2027-02-01T12:04:10Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:fe1cb49fff6aaa1a42ffb6637f82c7747dbab7f285338df8bb308160887a76e9",
+            "value": "gW1PGkDqSxLuYIYiAt6Ib+9RLXBg2b6q+FT0z7jTT7SA4auKz1mxonzgQoYAg7n7whUAB2zL+WaQ7bffpXXHBw=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:04:10Z"
+    },
+    {
+      "note": "the congress redefines the term the regulator's protected duty acts on, by ordinary law: a higher rank is not bound by the regulator's protection, and takes the term over",
+      "record": {
+        "act_id": "TEST-CN-LEI-5-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "100",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "51"
+        },
+        "in_force_from": "2027-03-09T12:00:00Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "5",
+        "ops": [
+          {
+            "op": "put_term",
+            "term": {
+              "id": "registrar_oferta",
+              "kind": "action",
+              "label": "Registrar oferta",
+              "text": "Registering an offering with the regulator before it starts."
+            }
+          }
+        ],
+        "published_at": "2027-02-01T12:04:20Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-03-07T12:00:00Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "IMNCFanjVnxDQuX4Y9z6IE5tdbGb+DBwHJBsOiFhZMJQjVAcxKAvao2sDEQ0zz2CR7sE9eG7XKSmE5f/7CDdBg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "hhKIJSPSOb+nyd3VFqQt2+fGpBniNZKpjT+iQJCMNHVSZuZTRJLRNp/hxVQj9e2iWL6Q9hmdQ6o1NZZnAdciAA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:04:20Z"
+    },
+    {
+      "note": "refused (entrenched): 3 of 5 do not release what the board protected",
+      "record": {
+        "act_id": "TEST-CVM-RES-3-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "5",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "3"
+        },
+        "in_force_from": "2027-03-03T12:05:00Z",
+        "instrument": "RES",
+        "issuer": "TEST-CVM",
+        "network": "rp:vectors",
+        "number": "3",
+        "ops": [
+          {
+            "id": "cvm.registro-oferta",
+            "op": "revoke_obligation"
+          }
+        ],
+        "published_at": "2027-02-01T12:05:00Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-03-07T12:00:00Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:fe1cb49fff6aaa1a42ffb6637f82c7747dbab7f285338df8bb308160887a76e9",
+            "value": "ahg3WymVxV4xzV64kRKMGNR/xobaUsjEgoLXJZvAyOXFO++3T2CFkKUwtINo5VbTmqDDocQtTn12psd5mnnACQ=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:05:00Z"
+    },
+    {
+      "note": "the congress amends the regulator's protected duty by an ordinary law: the regulator's self-binding does not bind a higher norm; the law takes ownership and the entrenchment ends",
+      "record": {
+        "act_id": "TEST-CN-LEI-2-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "100",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "51"
+        },
+        "in_force_from": "2027-03-13T12:00:00Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "2",
+        "ops": [
+          {
+            "op": "put_term",
+            "term": {
+              "id": "distribuicao_propria",
+              "kind": "activity",
+              "label": "Distribuição própria",
+              "text": "Distributing only the institution's own securities."
+            }
+          },
+          {
+            "obligation": {
+              "action": "registrar_oferta",
+              "applies_if": {
+                "all": [
+                  {
+                    "activity": "oferta_publica"
+                  },
+                  {
+                    "not": {
+                      "activity": "distribuicao_propria"
+                    }
+                  }
+                ]
+              },
+              "domain": "autorizacao",
+              "evidence": "record",
+              "id": "cvm.registro-oferta",
+              "kind": "must_do",
+              "subject": "credor_autorizado",
+              "text": "An authorized lender registers each public offering, unless it distributes only its own securities.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          }
+        ],
+        "published_at": "2027-02-01T12:06:00Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-03-07T12:00:00Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "iBy4kBivhAWP2aZBg77fY7AumvX2T8Zymbb6U2/mbR0WhJYH1hcYnPfhq1vfZ4KO7YfNZ7D7WtQmFcLzR8wtDw=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "vfESiSigx7J6rr6bYHXVhUFU6fwmyAohYicSjm8MP1lVqhu7YEK9+UaHcdvzTSgz4uMA7x1umKA+oKUT1A6DCA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:06:00Z"
+    },
+    {
+      "note": "refused (owner): the congress outranks the regulator but does not own its duty, so it cannot release the regulator's protection without taking the duty over",
+      "record": {
+        "act_id": "TEST-CN-LEI-3-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "100",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "61"
+        },
+        "in_force_from": "2027-06-01T12:00:00Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "3",
+        "ops": [
+          {
+            "op": "disentrench",
+            "target": {
+              "id": "cvm.aviso-risco",
+              "kind": "obligation"
+            }
+          }
+        ],
+        "published_at": "2027-02-01T12:07:00Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "/9osa5oiYbiElj8YM6SsGvDvjEU7ACwprV5UHTRW9h32yKK5tAe1rFqw0e47UkHLBb0uzeDtB3vynrr9EfztAg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "3DM/z14elz7PL6z89K/dLpYlTXy5SNNrblv87B0djc2svyANDD121WmQ+cipHPdHYIUXy+orRV5LbjFhkOs4AQ=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:07:00Z"
+    },
+    {
+      "note": "refused (owner): the regulator does not outrank the congress; the rank check comes before any other check of the operation",
+      "record": {
+        "act_id": "TEST-CVM-RES-9-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "5",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "4"
+        },
+        "in_force_from": "2027-03-03T12:07:01Z",
+        "instrument": "RES",
+        "issuer": "TEST-CVM",
+        "network": "rp:vectors",
+        "number": "9",
+        "ops": [
+          {
+            "op": "disentrench",
+            "target": {
+              "id": "cn.sigilo",
+              "kind": "obligation"
+            }
+          }
+        ],
+        "published_at": "2027-02-01T12:07:01Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:fe1cb49fff6aaa1a42ffb6637f82c7747dbab7f285338df8bb308160887a76e9",
+            "value": "VZPURBT9d4nPDwHtqHpXuWAEIY9Z1zfmDc0uAJ3pfr6cVjOX1iBY0O4unHUThMmjSaXzhlIVk6nehok+SK6MAg=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:07:01Z"
+    },
+    {
+      "note": "the board revokes its protected duty, meeting its own rule: the entrenchment goes with it",
+      "record": {
+        "act_id": "TEST-CVM-RES-4-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "5",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "4"
+        },
+        "in_force_from": "2027-03-03T12:08:00Z",
+        "instrument": "RES",
+        "issuer": "TEST-CVM",
+        "network": "rp:vectors",
+        "number": "4",
+        "ops": [
+          {
+            "id": "cvm.aviso-risco",
+            "op": "revoke_obligation"
+          }
+        ],
+        "published_at": "2027-02-01T12:08:00Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-03-07T12:00:00Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:fe1cb49fff6aaa1a42ffb6637f82c7747dbab7f285338df8bb308160887a76e9",
+            "value": "/E0L8X2oEJGj9W/NFc/FPSFlGX98vGFuTwhrzuO4akOeMoYKczFFZLneW7pP4Y899lMyXeWOTMBYaO2if81pBA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:08:00Z"
+    },
+    {
+      "note": "the regulator creates the duty again by an ordinary resolution: the new duty is not protected",
+      "record": {
+        "act_id": "TEST-CVM-RES-5-2027",
+        "in_force_from": "2027-03-04T12:09:00Z",
+        "instrument": "RES",
+        "issuer": "TEST-CVM",
+        "network": "rp:vectors",
+        "number": "5",
+        "ops": [
+          {
+            "obligation": {
+              "action": "informar_risco",
+              "applies_if": "always",
+              "domain": "protecao_cliente",
+              "evidence": "attestation",
+              "id": "cvm.aviso-risco",
+              "kind": "must_disclose",
+              "subject": "instituicao_financeira",
+              "text": "A financial institution tells its customers, in writing, the risks of what it sells.",
+              "tier": "principle"
+            },
+            "op": "put_obligation"
+          }
+        ],
+        "published_at": "2027-02-01T12:09:00Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-03-07T12:00:00Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:fe1cb49fff6aaa1a42ffb6637f82c7747dbab7f285338df8bb308160887a76e9",
+            "value": "nFbHblnE/Gu3+3pqiA6FrrojQVLlcrBh6bZ5TCkmz1z7ED5JQdlQHKzNZbvX0uVmn6kVsIrka+T1utR+fFU7Cg=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:09:00Z"
+    },
+    {
+      "note": "refused (owner): a regulation cannot set aside a law by declaring an override; its only finding, since nothing pending is to blame",
+      "record": {
+        "act_id": "TEST-BCB-RES-1-2027",
+        "in_force_from": "2027-02-02T12:10:00Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "1",
+        "ops": [
+          {
+            "obligation": {
+              "action": "compartilhar_dados_sem_consentimento",
+              "applies_if": "always",
+              "domain": "privacidade",
+              "evidence": "log",
+              "id": "bcb.dispensa-sigilo",
+              "kind": "must_do",
+              "overrides": [
+                "cn.sigilo"
+              ],
+              "subject": "credor_autorizado",
+              "text": "x",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          }
+        ],
+        "published_at": "2027-02-01T12:10:00Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-03-07T12:00:00Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "p8D5UXgASuhkrZ+IZyyWEG8MHrn9eEOSV2xQE6RaF4dMHFuQmEPV2Icev0MGKIIPeS+SziZ37dayGUq0P/+eCw=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "ujZL+qWD0scJ2wriJOADXW0M+5ElkX90Arm+9UinfZfq1LiKalrqFSUJigKVCDfTpzKJ9VkpiRFYTdjG4EqSDA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:10:00Z"
+    },
+    {
+      "note": "refused (owner): the central bank shares the regulator's rank, so it cannot set aside the regulator's duty; an override is an amendment, open only to the owner or a higher rank",
+      "record": {
+        "act_id": "TEST-BCB-RES-2-2027",
+        "in_force_from": "2027-03-05T12:00:00Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "2",
+        "ops": [
+          {
+            "op": "put_term",
+            "term": {
+              "id": "carteira_credito",
+              "kind": "attribute",
+              "label": "Carteira de crédito",
+              "text": "The institution's outstanding credit portfolio, in reais.",
+              "unit": "BRL"
+            }
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "informar_risco_simplificado",
+              "kind": "action",
+              "label": "Informar risco (formulário simplificado)",
+              "text": "Telling customers the risks on the simplified form."
+            }
+          },
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "protecao_cliente",
+              "id": "limite_simplificado",
+              "kind": "amount",
+              "text": "The portfolio below which a lender may use the simplified form.",
+              "unit": "BRL",
+              "value": "500000"
+            }
+          },
+          {
+            "obligation": {
+              "action": "informar_risco_simplificado",
+              "applies_if": {
+                "attr": "carteira_credito",
+                "op": "<",
+                "param": "limite_simplificado"
+              },
+              "domain": "protecao_cliente",
+              "evidence": "record",
+              "id": "bcb.aviso-simplificado",
+              "kind": "must_disclose",
+              "overrides": [
+                "cvm.aviso-risco"
+              ],
+              "subject": "credor_autorizado",
+              "text": "A lender whose portfolio is below the limit tells customers the risks on the simplified form, instead of the general duty.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          }
+        ],
+        "published_at": "2027-02-01T12:11:00Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-03-07T12:00:00Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "nvmZWfT3I6I/pWFzRR8XGSZvdgNfWLmdutwnsTlmvBGWZGZwD0B/3Zritm53eitu+5nHZqpe+FNHLTv5CP92Bg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "78e7tsycEKRU+2ZtIuRxVsvKWDwuk7TLxJmUdhB74b33nm/bgQYoMzRKSTPIU+C9ZV5SnfEsbYeFA1MxNznZCg=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:11:00Z"
+    },
+    {
+      "note": "the regulator itself sets aside its general duty for small lenders: the special rule over the general, by the rule's owner",
+      "record": {
+        "act_id": "TEST-CVM-RES-6-2027",
+        "in_force_from": "2027-03-05T12:00:00Z",
+        "instrument": "RES",
+        "issuer": "TEST-CVM",
+        "network": "rp:vectors",
+        "number": "6",
+        "ops": [
+          {
+            "op": "put_term",
+            "term": {
+              "id": "carteira_credito",
+              "kind": "attribute",
+              "label": "Carteira de crédito",
+              "text": "The institution's outstanding credit portfolio, in reais.",
+              "unit": "BRL"
+            }
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "informar_risco_simplificado",
+              "kind": "action",
+              "label": "Informar risco (formulário simplificado)",
+              "text": "Telling customers the risks on the simplified form."
+            }
+          },
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "protecao_cliente",
+              "id": "limite_simplificado",
+              "kind": "amount",
+              "text": "The portfolio below which a lender may use the simplified form.",
+              "unit": "BRL",
+              "value": "500000"
+            }
+          },
+          {
+            "obligation": {
+              "action": "informar_risco_simplificado",
+              "applies_if": {
+                "attr": "carteira_credito",
+                "op": "<",
+                "param": "limite_simplificado"
+              },
+              "domain": "protecao_cliente",
+              "evidence": "record",
+              "id": "cvm.aviso-simplificado",
+              "kind": "must_disclose",
+              "overrides": [
+                "cvm.aviso-risco"
+              ],
+              "subject": "credor_autorizado",
+              "text": "A lender whose portfolio is below the limit tells customers the risks on the simplified form, instead of the general duty.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          }
+        ],
+        "published_at": "2027-02-01T12:11:01Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-03-07T12:00:00Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:fe1cb49fff6aaa1a42ffb6637f82c7747dbab7f285338df8bb308160887a76e9",
+            "value": "Qq6TlLma5ehXJoDFXjaLN+qAE71wUaSlSpR9Gfuib0/fUAli7lRBUlg1Recw0t8zhbmONytKNZ1mVCiG/IuvAg=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:11:01Z"
+    },
+    {
+      "note": "a law sets aside the regulator's special rule for microcredit: a higher rank may override",
+      "record": {
+        "act_id": "TEST-CN-LEI-4-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "100",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "51"
+        },
+        "in_force_from": "2027-03-06T12:00:00Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "4",
+        "ops": [
+          {
+            "op": "put_term",
+            "term": {
+              "id": "microcredito",
+              "kind": "activity",
+              "label": "Microcrédito",
+              "text": "Lending small amounts to individuals and micro-enterprises."
+            }
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "informar_risco_oral",
+              "kind": "action",
+              "label": "Informar risco oralmente",
+              "text": "Telling customers the risks in person, orally."
+            }
+          },
+          {
+            "obligation": {
+              "action": "informar_risco_oral",
+              "applies_if": {
+                "activity": "microcredito"
+              },
+              "domain": "protecao_cliente",
+              "evidence": "record",
+              "id": "cn.aviso-microcredito",
+              "kind": "must_disclose",
+              "overrides": [
+                "cvm.aviso-simplificado"
+              ],
+              "subject": "credor_autorizado",
+              "text": "A lender making microcredit tells customers the risks orally, instead of on the simplified form.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          }
+        ],
+        "published_at": "2027-02-01T12:12:00Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-03-07T12:00:00Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "yiOxKEoBnMDxMlXaPsglLtHlGwjHozx2ImPw9BT3KXWlZJRp99H4C8ZFzNwfcYvq4mfr6EvwjX36WnxIWoJrBA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "8P85WmGsdFJjuPcsQ0zMeqoFpPTLazZjKwkoR0DrNoa9zIfPt3QIf7m+rqeeYStYFtcrYIubFk8JcbxvmxrDDQ=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:12:00Z"
+    }
+  ],
+  "expect": {
+    "diffs": [
+      {
+        "changes": [
+          {
+            "causes": [
+              "TEST-CVM-RES-1-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "informar_risco",
+            "kind": "term",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-CVM-RES-1-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "oferta_publica",
+            "kind": "term",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-CVM-RES-1-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "registrar_oferta",
+            "kind": "term",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-CVM-RES-1-2027"
+            ],
+            "change": "created",
+            "domain": "autorizacao",
+            "fields": [],
+            "id": "cvm.registro-oferta",
+            "kind": "obligation",
+            "subjects": [
+              "credor_autorizado"
+            ],
+            "substantive": true,
+            "verb": "EXIGE"
+          },
+          {
+            "causes": [
+              "TEST-CVM-RES-1-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "obligation:cvm.registro-oferta",
+            "kind": "entrenchment",
+            "substantive": true
+          }
+        ],
+        "from": "2027-02-03T12:00:00Z",
+        "to": "2027-03-04T12:00:00Z"
+      },
+      {
+        "changes": [
+          {
+            "causes": [
+              "TEST-CVM-RES-6-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "carteira_credito",
+            "kind": "term",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-CN-LEI-2-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "distribuicao_propria",
+            "kind": "term",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-CN-LEI-4-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "informar_risco_oral",
+            "kind": "term",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-CVM-RES-6-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "informar_risco_simplificado",
+            "kind": "term",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-CN-LEI-4-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "microcredito",
+            "kind": "term",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-CN-LEI-5-2027"
+            ],
+            "change": "changed",
+            "fields": [
+              {
+                "after": "TEST-CN",
+                "before": "TEST-CVM",
+                "path": "owner"
+              },
+              {
+                "after": "Registering an offering with the regulator before it starts.",
+                "before": "Registering an offering with the regulator.",
+                "path": "text"
+              }
+            ],
+            "id": "registrar_oferta",
+            "kind": "term",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-CVM-RES-6-2027"
+            ],
+            "change": "created",
+            "domain": "protecao_cliente",
+            "fields": [],
+            "id": "limite_simplificado",
+            "kind": "parameter",
+            "subjects": [
+              "credor_autorizado"
+            ],
+            "substantive": true,
+            "verb": "FIXA"
+          },
+          {
+            "causes": [
+              "TEST-CN-LEI-4-2027"
+            ],
+            "change": "created",
+            "domain": "protecao_cliente",
+            "fields": [],
+            "id": "cn.aviso-microcredito",
+            "kind": "obligation",
+            "subjects": [
+              "credor_autorizado"
+            ],
+            "substantive": true,
+            "verb": "EXIGE"
+          },
+          {
+            "causes": [
+              "TEST-CVM-RES-5-2027"
+            ],
+            "change": "created",
+            "domain": "protecao_cliente",
+            "fields": [],
+            "id": "cvm.aviso-risco",
+            "kind": "obligation",
+            "subjects": [
+              "instituicao_financeira"
+            ],
+            "substantive": true,
+            "verb": "EXIGE"
+          },
+          {
+            "causes": [
+              "TEST-CVM-RES-6-2027"
+            ],
+            "change": "created",
+            "domain": "protecao_cliente",
+            "fields": [],
+            "id": "cvm.aviso-simplificado",
+            "kind": "obligation",
+            "subjects": [
+              "credor_autorizado"
+            ],
+            "substantive": true,
+            "verb": "EXIGE"
+          },
+          {
+            "causes": [
+              "TEST-CN-LEI-2-2027"
+            ],
+            "change": "changed",
+            "domain": "autorizacao",
+            "fields": [
+              {
+                "after": {
+                  "all": [
+                    {
+                      "activity": "oferta_publica"
+                    },
+                    {
+                      "not": {
+                        "activity": "distribuicao_propria"
+                      }
+                    }
+                  ]
+                },
+                "before": {
+                  "all": [
+                    {
+                      "activity": "oferta_publica"
+                    }
+                  ]
+                },
+                "path": "applies_if"
+              },
+              {
+                "after": "TEST-CN",
+                "before": "TEST-CVM",
+                "path": "owner"
+              },
+              {
+                "after": "An authorized lender registers each public offering, unless it distributes only its own securities.",
+                "before": "An authorized lender registers each public offering.",
+                "path": "text"
+              }
+            ],
+            "id": "cvm.registro-oferta",
+            "kind": "obligation",
+            "subjects": [
+              "credor_autorizado"
+            ],
+            "substantive": true,
+            "verb": "CONDICIONA"
+          },
+          {
+            "causes": [
+              "TEST-CN-LEI-5-2027",
+              "TEST-CN-LEI-2-2027"
+            ],
+            "change": "changed",
+            "domain": "autorizacao",
+            "fields": [
+              {
+                "after": {
+                  "id": "distribuicao_propria",
+                  "kind": "activity",
+                  "text": "Distributing only the institution's own securities."
+                },
+                "before": null,
+                "path": "term:distribuicao_propria"
+              },
+              {
+                "after": {
+                  "id": "registrar_oferta",
+                  "kind": "action",
+                  "text": "Registering an offering with the regulator before it starts."
+                },
+                "before": {
+                  "id": "registrar_oferta",
+                  "kind": "action",
+                  "text": "Registering an offering with the regulator."
+                },
+                "path": "term:registrar_oferta"
+              }
+            ],
+            "id": "cvm.registro-oferta",
+            "kind": "reach",
+            "subjects": [
+              "credor_autorizado"
+            ],
+            "substantive": true,
+            "verb": "CONDICIONA"
+          },
+          {
+            "causes": [
+              "TEST-CN-LEI-2-2027"
+            ],
+            "change": "revoked",
+            "fields": [],
+            "id": "obligation:cvm.registro-oferta",
+            "kind": "entrenchment",
+            "substantive": true
+          }
+        ],
+        "from": "2027-03-04T12:00:00Z",
+        "to": "2027-03-14T12:00:00Z"
+      }
+    ],
+    "entries": [
+      {
+        "accepted": false,
+        "outputs": [],
+        "reason": "instruments match [A-Z][A-Z0-9]{0,15}"
+      },
+      {
+        "accepted": false,
+        "outputs": [],
+        "reason": "threshold is between 1 and the number of keys"
+      },
+      {
+        "accepted": false,
+        "outputs": [],
+        "reason": "a census source key is not an issuer key"
+      },
+      {
+        "accepted": false,
+        "outputs": [],
+        "reason": "a key is listed twice"
+      },
+      {
+        "accepted": false,
+        "outputs": [],
+        "reason": "key ed25519:69eee9d7e9a661e5559427e2fa24cc9a813b3041dd613c2b0e7dff24df4840d2 is not one this record may be signed by"
+      },
+      {
+        "accepted": false,
+        "outputs": [],
+        "reason": "a key belongs to one issuer only"
+      },
+      {
+        "accepted": false,
+        "outputs": [],
+        "reason": "key ed25519:ec52f25958f07dfdd576341c636638d943459d1fa41281b06554207c8ac77289 is not one this record may be signed by"
+      },
+      {
+        "accepted": true,
+        "outputs": []
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:a05a2e8716efa9837becf5727688aa731c406b770ead0919183fc59ed8a6f5e4",
+            "act_id": "TEST-CN-LEI-1-2027",
+            "changes": [
+              {
+                "change": "created",
+                "fields": [],
+                "id": "compartilhar_dados_sem_consentimento",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "credor_autorizado",
+                "kind": "class",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "instituicao_financeira",
+                "kind": "class",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "domain": "privacidade",
+                "fields": [],
+                "id": "cn.sigilo",
+                "kind": "obligation",
+                "subjects": [
+                  "instituicao_financeira"
+                ],
+                "substantive": true,
+                "verb": "VEDA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-02-02T12:01:00Z",
+            "lapses": [],
+            "name": "TEST-CN-LEI-1-2027: VEDA PRIVACIDADE E DADOS (INSTITUICAO FINANCEIRA)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "outputs": []
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:bf9dff706f7619f7573060c19507df1a4c6fecb516043b23ec5635ee8d60f6cc",
+            "act_id": "TEST-CVM-RES-1-2027",
+            "changes": [
+              {
+                "change": "created",
+                "fields": [],
+                "id": "informar_risco",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "oferta_publica",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "registrar_oferta",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "domain": "protecao_cliente",
+                "fields": [],
+                "id": "cvm.aviso-risco",
+                "kind": "obligation",
+                "subjects": [
+                  "instituicao_financeira"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              },
+              {
+                "change": "created",
+                "domain": "autorizacao",
+                "fields": [],
+                "id": "cvm.registro-oferta",
+                "kind": "obligation",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "obligation:cvm.registro-oferta",
+                "kind": "entrenchment",
+                "substantive": true
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-03-03T12:03:00Z",
+            "lapses": [],
+            "name": "TEST-CVM-RES-1-2027: EXIGE PROTEÇÃO AO CLIENTE (INSTITUICAO FINANCEIRA); EXIGE AUTORIZAÇÃO (CREDOR AUTORIZADO)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:1b670f8be8030598b8af22f7d15bcadf289fe044f169f0d86b4d0d9445fdcb9d",
+            "act_id": "TEST-CVM-RES-2-2027",
+            "changes": [
+              {
+                "change": "created",
+                "fields": [],
+                "id": "obligation:cvm.aviso-risco",
+                "kind": "entrenchment",
+                "substantive": true
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-03-03T12:04:00Z",
+            "lapses": [],
+            "name": "TEST-CVM-RES-2-2027: ESTRUTURAL",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "entrenched",
+            "detail": "the act weakens obligation cvm.registro-oferta, entrenched by TEST-CVM, without its rule",
+            "path": "obligation:cvm.registro-oferta"
+          }
+        ],
+        "outputs": [],
+        "reason": "entrenched at obligation:cvm.registro-oferta: the act weakens obligation cvm.registro-oferta, entrenched by TEST-CVM, without its rule"
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:e4d20827e66c5996a5734e5199335f658f985a4f2a4abbb545e06063f06a5b61",
+            "act_id": "TEST-CN-LEI-5-2027",
+            "changes": [
+              {
+                "change": "changed",
+                "fields": [
+                  {
+                    "after": "TEST-CN",
+                    "before": "TEST-CVM",
+                    "path": "owner"
+                  },
+                  {
+                    "after": "Registering an offering with the regulator before it starts.",
+                    "before": "Registering an offering with the regulator.",
+                    "path": "text"
+                  }
+                ],
+                "id": "registrar_oferta",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "changed",
+                "domain": "autorizacao",
+                "fields": [
+                  {
+                    "after": {
+                      "id": "registrar_oferta",
+                      "kind": "action",
+                      "text": "Registering an offering with the regulator before it starts."
+                    },
+                    "before": {
+                      "id": "registrar_oferta",
+                      "kind": "action",
+                      "text": "Registering an offering with the regulator."
+                    },
+                    "path": "term:registrar_oferta"
+                  }
+                ],
+                "id": "cvm.registro-oferta",
+                "kind": "reach",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "FIXA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-03-09T12:00:00Z",
+            "lapses": [],
+            "name": "TEST-CN-LEI-5-2027: FIXA AUTORIZAÇÃO (CREDOR AUTORIZADO)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "entrenched",
+            "detail": "obligation:cvm.registro-oferta is entrenched by TEST-CVM; its rule is not met",
+            "path": "ops[0]"
+          }
+        ],
+        "outputs": [],
+        "reason": "entrenched at ops[0]: obligation:cvm.registro-oferta is entrenched by TEST-CVM; its rule is not met"
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:1810b85152f549fb5a2127682ce062cb70206790e3950b38efb4a9a803772cf5",
+            "act_id": "TEST-CN-LEI-2-2027",
+            "changes": [
+              {
+                "change": "created",
+                "fields": [],
+                "id": "distribuicao_propria",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "changed",
+                "domain": "autorizacao",
+                "fields": [
+                  {
+                    "after": {
+                      "all": [
+                        {
+                          "activity": "oferta_publica"
+                        },
+                        {
+                          "not": {
+                            "activity": "distribuicao_propria"
+                          }
+                        }
+                      ]
+                    },
+                    "before": {
+                      "all": [
+                        {
+                          "activity": "oferta_publica"
+                        }
+                      ]
+                    },
+                    "path": "applies_if"
+                  },
+                  {
+                    "after": "TEST-CN",
+                    "before": "TEST-CVM",
+                    "path": "owner"
+                  },
+                  {
+                    "after": "An authorized lender registers each public offering, unless it distributes only its own securities.",
+                    "before": "An authorized lender registers each public offering.",
+                    "path": "text"
+                  }
+                ],
+                "id": "cvm.registro-oferta",
+                "kind": "obligation",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              },
+              {
+                "change": "changed",
+                "domain": "autorizacao",
+                "fields": [
+                  {
+                    "after": {
+                      "id": "distribuicao_propria",
+                      "kind": "activity",
+                      "text": "Distributing only the institution's own securities."
+                    },
+                    "before": null,
+                    "path": "term:distribuicao_propria"
+                  }
+                ],
+                "id": "cvm.registro-oferta",
+                "kind": "reach",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              },
+              {
+                "change": "revoked",
+                "fields": [],
+                "id": "obligation:cvm.registro-oferta",
+                "kind": "entrenchment",
+                "substantive": true
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-03-13T12:00:00Z",
+            "lapses": [],
+            "name": "TEST-CN-LEI-2-2027: CONDICIONA AUTORIZAÇÃO (CREDOR AUTORIZADO)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "owner",
+            "detail": "obligation:cvm.aviso-risco belongs to TEST-CVM; only its owner disentrenches it",
+            "path": "ops[0]"
+          }
+        ],
+        "outputs": [],
+        "reason": "owner at ops[0]: obligation:cvm.aviso-risco belongs to TEST-CVM; only its owner disentrenches it"
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "owner",
+            "detail": "obligation:cn.sigilo belongs to TEST-CN, which TEST-CVM does not outrank",
+            "path": "ops[0]"
+          }
+        ],
+        "outputs": [],
+        "reason": "owner at ops[0]: obligation:cn.sigilo belongs to TEST-CN, which TEST-CVM does not outrank"
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:4fed2223934b5cbc399f7def93385d147c2066bd56f3a534790047e09951a367",
+            "act_id": "TEST-CVM-RES-4-2027",
+            "changes": [
+              {
+                "change": "revoked",
+                "domain": "protecao_cliente",
+                "fields": [],
+                "id": "cvm.aviso-risco",
+                "kind": "obligation",
+                "subjects": [
+                  "instituicao_financeira"
+                ],
+                "substantive": true,
+                "verb": "REVOGA"
+              },
+              {
+                "change": "revoked",
+                "fields": [],
+                "id": "obligation:cvm.aviso-risco",
+                "kind": "entrenchment",
+                "substantive": true
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-03-03T12:08:00Z",
+            "lapses": [],
+            "name": "TEST-CVM-RES-4-2027: REVOGA PROTEÇÃO AO CLIENTE (INSTITUICAO FINANCEIRA)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:7de3c0b8c76354ef9e907b76683a1cd9efa9a29728566545a7b8c814fd94054d",
+            "act_id": "TEST-CVM-RES-5-2027",
+            "changes": [
+              {
+                "change": "created",
+                "domain": "protecao_cliente",
+                "fields": [],
+                "id": "cvm.aviso-risco",
+                "kind": "obligation",
+                "subjects": [
+                  "instituicao_financeira"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-03-04T12:09:00Z",
+            "lapses": [],
+            "name": "TEST-CVM-RES-5-2027: EXIGE PROTEÇÃO AO CLIENTE (INSTITUICAO FINANCEIRA)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "owner",
+            "detail": "overridden obligation cn.sigilo belongs to TEST-CN, which TEST-BCB does not outrank",
+            "path": "obligation:bcb.dispensa-sigilo",
+            "ref": "obligation:cn.sigilo"
+          }
+        ],
+        "outputs": [],
+        "reason": "owner at obligation:bcb.dispensa-sigilo: overridden obligation cn.sigilo belongs to TEST-CN, which TEST-BCB does not outrank"
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "owner",
+            "detail": "overridden obligation cvm.aviso-risco belongs to TEST-CVM, which TEST-BCB does not outrank",
+            "path": "obligation:bcb.aviso-simplificado",
+            "ref": "obligation:cvm.aviso-risco"
+          }
+        ],
+        "outputs": [],
+        "reason": "owner at obligation:bcb.aviso-simplificado: overridden obligation cvm.aviso-risco belongs to TEST-CVM, which TEST-BCB does not outrank"
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:79aa745f41e42b24e3f1891ee8fcfc99a29965c0995c4d6ec3c667ced294125c",
+            "act_id": "TEST-CVM-RES-6-2027",
+            "changes": [
+              {
+                "change": "created",
+                "fields": [],
+                "id": "carteira_credito",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "informar_risco_simplificado",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "domain": "protecao_cliente",
+                "fields": [],
+                "id": "limite_simplificado",
+                "kind": "parameter",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "FIXA"
+              },
+              {
+                "change": "created",
+                "domain": "protecao_cliente",
+                "fields": [],
+                "id": "cvm.aviso-simplificado",
+                "kind": "obligation",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              },
+              {
+                "change": "changed",
+                "domain": "protecao_cliente",
+                "fields": [
+                  {
+                    "after": {
+                      "classes": {
+                        "credor_autorizado": "An institution authorized to lend."
+                      },
+                      "object": {
+                        "action": "informar_risco_simplificado",
+                        "applies_if": {
+                          "attr": "carteira_credito",
+                          "op": "<",
+                          "param": "limite_simplificado"
+                        },
+                        "domain": "protecao_cliente",
+                        "evidence": "record",
+                        "id": "cvm.aviso-simplificado",
+                        "kind": "must_disclose",
+                        "subject": "credor_autorizado",
+                        "tier": "executable"
+                      },
+                      "terms": {
+                        "carteira_credito": {
+                          "id": "carteira_credito",
+                          "kind": "attribute",
+                          "text": "The institution's outstanding credit portfolio, in reais.",
+                          "unit": "BRL"
+                        },
+                        "informar_risco_simplificado": {
+                          "id": "informar_risco_simplificado",
+                          "kind": "action",
+                          "text": "Telling customers the risks on the simplified form."
+                        }
+                      }
+                    },
+                    "before": null,
+                    "path": "exception:cvm.aviso-simplificado"
+                  }
+                ],
+                "id": "cvm.aviso-risco",
+                "kind": "reach",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-03-05T12:00:00Z",
+            "lapses": [],
+            "name": "TEST-CVM-RES-6-2027: EXIGE PROTEÇÃO AO CLIENTE (CREDOR AUTORIZADO); FIXA PROTEÇÃO AO CLIENTE (CREDOR AUTORIZADO); CONDICIONA PROTEÇÃO AO CLIENTE (CREDOR AUTORIZADO)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:d4624aafada4c32c4d564994c55a0860fbd8baa3d0a0db099555fe1ba3f8b167",
+            "act_id": "TEST-CN-LEI-4-2027",
+            "changes": [
+              {
+                "change": "created",
+                "fields": [],
+                "id": "informar_risco_oral",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "microcredito",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "domain": "protecao_cliente",
+                "fields": [],
+                "id": "cn.aviso-microcredito",
+                "kind": "obligation",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              },
+              {
+                "change": "changed",
+                "domain": "protecao_cliente",
+                "fields": [
+                  {
+                    "after": {
+                      "classes": {
+                        "credor_autorizado": "An institution authorized to lend."
+                      },
+                      "object": {
+                        "action": "informar_risco_oral",
+                        "applies_if": {
+                          "activity": "microcredito"
+                        },
+                        "domain": "protecao_cliente",
+                        "evidence": "record",
+                        "id": "cn.aviso-microcredito",
+                        "kind": "must_disclose",
+                        "subject": "credor_autorizado",
+                        "tier": "executable"
+                      },
+                      "terms": {
+                        "informar_risco_oral": {
+                          "id": "informar_risco_oral",
+                          "kind": "action",
+                          "text": "Telling customers the risks in person, orally."
+                        },
+                        "microcredito": {
+                          "id": "microcredito",
+                          "kind": "activity",
+                          "text": "Lending small amounts to individuals and micro-enterprises."
+                        }
+                      }
+                    },
+                    "before": null,
+                    "path": "exception:cn.aviso-microcredito"
+                  }
+                ],
+                "id": "cvm.aviso-simplificado",
+                "kind": "reach",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-03-06T12:00:00Z",
+            "lapses": [],
+            "name": "TEST-CN-LEI-4-2027: EXIGE PROTEÇÃO AO CLIENTE (CREDOR AUTORIZADO); CONDICIONA PROTEÇÃO AO CLIENTE (CREDOR AUTORIZADO)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      }
+    ],
+    "queries": [
+      {
+        "answer": {
+          "applicable": [
+            {
+              "obligation": {
+                "action": "compartilhar_dados_sem_consentimento",
+                "applies_if": "always",
+                "domain": "privacidade",
+                "evidence": "log",
+                "id": "cn.sigilo",
+                "kind": "must_not",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution does not pass a customer's personal data to a third party without the customer's consent.",
+                "tier": "executable"
+              },
+              "parameters": {}
+            },
+            {
+              "obligation": {
+                "action": "informar_risco_simplificado",
+                "applies_if": {
+                  "attr": "carteira_credito",
+                  "op": "<",
+                  "param": "limite_simplificado"
+                },
+                "domain": "protecao_cliente",
+                "evidence": "record",
+                "id": "cvm.aviso-simplificado",
+                "kind": "must_disclose",
+                "overrides": [
+                  "cvm.aviso-risco"
+                ],
+                "subject": "credor_autorizado",
+                "text": "A lender whose portfolio is below the limit tells customers the risks on the simplified form, instead of the general duty.",
+                "tier": "executable"
+              },
+              "parameters": {
+                "limite_simplificado": "500000"
+              }
+            },
+            {
+              "obligation": {
+                "action": "registrar_oferta",
+                "applies_if": {
+                  "all": [
+                    {
+                      "activity": "oferta_publica"
+                    },
+                    {
+                      "not": {
+                        "activity": "distribuicao_propria"
+                      }
+                    }
+                  ]
+                },
+                "domain": "autorizacao",
+                "evidence": "record",
+                "id": "cvm.registro-oferta",
+                "kind": "must_do",
+                "subject": "credor_autorizado",
+                "text": "An authorized lender registers each public offering, unless it distributes only its own securities.",
+                "tier": "executable"
+              },
+              "parameters": {}
+            }
+          ],
+          "as_of": "2027-02-01T12:12:00Z",
+          "at": "2027-03-14T12:00:00Z",
+          "final": false,
+          "set_aside": [
+            {
+              "by": [
+                "cvm.aviso-simplificado"
+              ],
+              "obligation_id": "cvm.aviso-risco"
+            }
+          ],
+          "snapshot_digest": "sha256:fc48559029c87411faba35094d4f65c977e65f0b2d0799d19c705adfa889b4dc",
+          "undetermined": []
+        },
+        "query": {
+          "activities": [
+            "oferta_publica"
+          ],
+          "at": "2027-03-14T12:00:00Z",
+          "attrs": {
+            "carteira_credito": "300000"
+          },
+          "class": "credor_autorizado"
+        }
+      },
+      {
+        "answer": {
+          "applicable": [
+            {
+              "obligation": {
+                "action": "compartilhar_dados_sem_consentimento",
+                "applies_if": "always",
+                "domain": "privacidade",
+                "evidence": "log",
+                "id": "cn.sigilo",
+                "kind": "must_not",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution does not pass a customer's personal data to a third party without the customer's consent.",
+                "tier": "executable"
+              },
+              "parameters": {}
+            }
+          ],
+          "as_of": "2027-02-01T12:12:00Z",
+          "at": "2027-03-14T12:00:00Z",
+          "final": false,
+          "set_aside": [],
+          "snapshot_digest": "sha256:fc48559029c87411faba35094d4f65c977e65f0b2d0799d19c705adfa889b4dc",
+          "undetermined": [
+            {
+              "may_be_set_aside_by": [
+                "cvm.aviso-simplificado"
+              ],
+              "missing": [
+                "carteira_credito"
+              ],
+              "obligation_id": "cvm.aviso-risco"
+            },
+            {
+              "missing": [
+                "carteira_credito"
+              ],
+              "obligation_id": "cvm.aviso-simplificado"
+            }
+          ]
+        },
+        "query": {
+          "activities": [],
+          "at": "2027-03-14T12:00:00Z",
+          "attrs": {},
+          "class": "credor_autorizado"
+        }
+      },
+      {
+        "answer": {
+          "applicable": [
+            {
+              "obligation": {
+                "action": "compartilhar_dados_sem_consentimento",
+                "applies_if": "always",
+                "domain": "privacidade",
+                "evidence": "log",
+                "id": "cn.sigilo",
+                "kind": "must_not",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution does not pass a customer's personal data to a third party without the customer's consent.",
+                "tier": "executable"
+              },
+              "parameters": {}
+            },
+            {
+              "obligation": {
+                "action": "informar_risco",
+                "applies_if": "always",
+                "domain": "protecao_cliente",
+                "evidence": "attestation",
+                "id": "cvm.aviso-risco",
+                "kind": "must_disclose",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution tells its customers, in writing, the risks of what it sells.",
+                "tier": "principle"
+              },
+              "parameters": {}
+            }
+          ],
+          "as_of": "2027-02-01T12:12:00Z",
+          "at": "2027-03-14T12:00:00Z",
+          "final": false,
+          "set_aside": [],
+          "snapshot_digest": "sha256:fc48559029c87411faba35094d4f65c977e65f0b2d0799d19c705adfa889b4dc",
+          "undetermined": []
+        },
+        "query": {
+          "activities": [
+            "oferta_publica",
+            "distribuicao_propria"
+          ],
+          "at": "2027-03-14T12:00:00Z",
+          "attrs": {
+            "carteira_credito": "900000"
+          },
+          "class": "credor_autorizado"
+        }
+      },
+      {
+        "answer": {
+          "applicable": [
+            {
+              "obligation": {
+                "action": "compartilhar_dados_sem_consentimento",
+                "applies_if": "always",
+                "domain": "privacidade",
+                "evidence": "log",
+                "id": "cn.sigilo",
+                "kind": "must_not",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution does not pass a customer's personal data to a third party without the customer's consent.",
+                "tier": "executable"
+              },
+              "parameters": {}
+            },
+            {
+              "obligation": {
+                "action": "informar_risco",
+                "applies_if": "always",
+                "domain": "protecao_cliente",
+                "evidence": "attestation",
+                "id": "cvm.aviso-risco",
+                "kind": "must_disclose",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution tells its customers, in writing, the risks of what it sells.",
+                "tier": "principle"
+              },
+              "parameters": {}
+            }
+          ],
+          "as_of": "2027-02-01T12:12:00Z",
+          "at": "2027-03-14T12:00:00Z",
+          "final": false,
+          "set_aside": [],
+          "snapshot_digest": "sha256:fc48559029c87411faba35094d4f65c977e65f0b2d0799d19c705adfa889b4dc",
+          "undetermined": []
+        },
+        "query": {
+          "activities": [],
+          "at": "2027-03-14T12:00:00Z",
+          "attrs": {},
+          "class": "instituicao_financeira"
+        }
+      },
+      {
+        "answer": {
+          "applicable": [
+            {
+              "obligation": {
+                "action": "informar_risco_oral",
+                "applies_if": {
+                  "activity": "microcredito"
+                },
+                "domain": "protecao_cliente",
+                "evidence": "record",
+                "id": "cn.aviso-microcredito",
+                "kind": "must_disclose",
+                "overrides": [
+                  "cvm.aviso-simplificado"
+                ],
+                "subject": "credor_autorizado",
+                "text": "A lender making microcredit tells customers the risks orally, instead of on the simplified form.",
+                "tier": "executable"
+              },
+              "parameters": {}
+            },
+            {
+              "obligation": {
+                "action": "compartilhar_dados_sem_consentimento",
+                "applies_if": "always",
+                "domain": "privacidade",
+                "evidence": "log",
+                "id": "cn.sigilo",
+                "kind": "must_not",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution does not pass a customer's personal data to a third party without the customer's consent.",
+                "tier": "executable"
+              },
+              "parameters": {}
+            }
+          ],
+          "as_of": "2027-02-01T12:12:00Z",
+          "at": "2027-03-14T12:00:00Z",
+          "final": false,
+          "set_aside": [
+            {
+              "by": [
+                "cvm.aviso-simplificado"
+              ],
+              "obligation_id": "cvm.aviso-risco"
+            },
+            {
+              "by": [
+                "cn.aviso-microcredito"
+              ],
+              "obligation_id": "cvm.aviso-simplificado"
+            }
+          ],
+          "snapshot_digest": "sha256:fc48559029c87411faba35094d4f65c977e65f0b2d0799d19c705adfa889b4dc",
+          "undetermined": []
+        },
+        "query": {
+          "activities": [
+            "microcredito"
+          ],
+          "at": "2027-03-14T12:00:00Z",
+          "attrs": {
+            "carteira_credito": "300000"
+          },
+          "class": "credor_autorizado"
+        }
+      },
+      {
+        "answer": {
+          "applicable": [
+            {
+              "obligation": {
+                "action": "informar_risco_oral",
+                "applies_if": {
+                  "activity": "microcredito"
+                },
+                "domain": "protecao_cliente",
+                "evidence": "record",
+                "id": "cn.aviso-microcredito",
+                "kind": "must_disclose",
+                "overrides": [
+                  "cvm.aviso-simplificado"
+                ],
+                "subject": "credor_autorizado",
+                "text": "A lender making microcredit tells customers the risks orally, instead of on the simplified form.",
+                "tier": "executable"
+              },
+              "parameters": {}
+            },
+            {
+              "obligation": {
+                "action": "compartilhar_dados_sem_consentimento",
+                "applies_if": "always",
+                "domain": "privacidade",
+                "evidence": "log",
+                "id": "cn.sigilo",
+                "kind": "must_not",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution does not pass a customer's personal data to a third party without the customer's consent.",
+                "tier": "executable"
+              },
+              "parameters": {}
+            }
+          ],
+          "as_of": "2027-02-01T12:12:00Z",
+          "at": "2027-03-14T12:00:00Z",
+          "final": false,
+          "set_aside": [
+            {
+              "by": [
+                "cn.aviso-microcredito"
+              ],
+              "obligation_id": "cvm.aviso-simplificado"
+            }
+          ],
+          "snapshot_digest": "sha256:fc48559029c87411faba35094d4f65c977e65f0b2d0799d19c705adfa889b4dc",
+          "undetermined": [
+            {
+              "may_be_set_aside_by": [
+                "cvm.aviso-simplificado"
+              ],
+              "missing": [
+                "carteira_credito"
+              ],
+              "obligation_id": "cvm.aviso-risco"
+            }
+          ]
+        },
+        "query": {
+          "activities": [
+            "microcredito"
+          ],
+          "at": "2027-03-14T12:00:00Z",
+          "attrs": {},
+          "class": "credor_autorizado"
+        }
+      },
+      {
+        "answer": {
+          "refused": "class classe_inexistente is not in force at 2027-03-14T12:00:00Z"
+        },
+        "query": {
+          "activities": [],
+          "at": "2027-03-14T12:00:00Z",
+          "attrs": {},
+          "class": "classe_inexistente"
+        }
+      }
+    ],
+    "snapshots": [
+      {
+        "at": "2027-03-04T12:00:00Z",
+        "snapshot": {
+          "at": "2027-03-04T12:00:00Z",
+          "classes": {
+            "credor_autorizado": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "credor_autorizado",
+                "label": "Credor autorizado",
+                "parent": "instituicao_financeira",
+                "text": "An institution authorized to lend."
+              },
+              "owner": "TEST-CN"
+            },
+            "instituicao_financeira": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "instituicao_financeira",
+                "label": "Instituição financeira",
+                "text": "Any institution the regulator authorizes to operate."
+              },
+              "owner": "TEST-CN"
+            }
+          },
+          "digest": "sha256:45dbd63cba477cfc3b456bcf13c1bc2d550e421c5d137e52ba056edff7e8cda5",
+          "entrenched": [
+            "obligation:cvm.registro-oferta"
+          ],
+          "excepted": {},
+          "lapsed": [],
+          "obligations": {
+            "cn.sigilo": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "action": "compartilhar_dados_sem_consentimento",
+                "applies_if": "always",
+                "domain": "privacidade",
+                "evidence": "log",
+                "id": "cn.sigilo",
+                "kind": "must_not",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution does not pass a customer's personal data to a third party without the customer's consent.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cvm.registro-oferta": {
+              "act": "TEST-CVM-RES-1-2027",
+              "object": {
+                "action": "registrar_oferta",
+                "applies_if": {
+                  "all": [
+                    {
+                      "activity": "oferta_publica"
+                    }
+                  ]
+                },
+                "domain": "autorizacao",
+                "evidence": "record",
+                "id": "cvm.registro-oferta",
+                "kind": "must_do",
+                "subject": "credor_autorizado",
+                "text": "An authorized lender registers each public offering.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CVM"
+            }
+          },
+          "parameters": {},
+          "purposes_due": [],
+          "terms": {
+            "compartilhar_dados_sem_consentimento": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "compartilhar_dados_sem_consentimento",
+                "kind": "action",
+                "label": "Compartilhar dados sem consentimento",
+                "text": "Passing a customer's personal data to a third party without the customer's consent."
+              },
+              "owner": "TEST-CN"
+            },
+            "informar_risco": {
+              "act": "TEST-CVM-RES-1-2027",
+              "object": {
+                "id": "informar_risco",
+                "kind": "action",
+                "label": "Informar risco",
+                "text": "Telling customers the risks of a product."
+              },
+              "owner": "TEST-CVM"
+            },
+            "oferta_publica": {
+              "act": "TEST-CVM-RES-1-2027",
+              "object": {
+                "id": "oferta_publica",
+                "kind": "activity",
+                "label": "Oferta pública",
+                "text": "Offering securities to the public."
+              },
+              "owner": "TEST-CVM"
+            },
+            "registrar_oferta": {
+              "act": "TEST-CVM-RES-1-2027",
+              "object": {
+                "id": "registrar_oferta",
+                "kind": "action",
+                "label": "Registrar oferta",
+                "text": "Registering an offering with the regulator."
+              },
+              "owner": "TEST-CVM"
+            }
+          }
+        }
+      },
+      {
+        "at": "2027-03-14T12:00:00Z",
+        "snapshot": {
+          "at": "2027-03-14T12:00:00Z",
+          "classes": {
+            "credor_autorizado": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "credor_autorizado",
+                "label": "Credor autorizado",
+                "parent": "instituicao_financeira",
+                "text": "An institution authorized to lend."
+              },
+              "owner": "TEST-CN"
+            },
+            "instituicao_financeira": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "instituicao_financeira",
+                "label": "Instituição financeira",
+                "text": "Any institution the regulator authorizes to operate."
+              },
+              "owner": "TEST-CN"
+            }
+          },
+          "digest": "sha256:fc48559029c87411faba35094d4f65c977e65f0b2d0799d19c705adfa889b4dc",
+          "entrenched": [],
+          "excepted": {},
+          "lapsed": [],
+          "obligations": {
+            "cn.aviso-microcredito": {
+              "act": "TEST-CN-LEI-4-2027",
+              "object": {
+                "action": "informar_risco_oral",
+                "applies_if": {
+                  "activity": "microcredito"
+                },
+                "domain": "protecao_cliente",
+                "evidence": "record",
+                "id": "cn.aviso-microcredito",
+                "kind": "must_disclose",
+                "overrides": [
+                  "cvm.aviso-simplificado"
+                ],
+                "subject": "credor_autorizado",
+                "text": "A lender making microcredit tells customers the risks orally, instead of on the simplified form.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.sigilo": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "action": "compartilhar_dados_sem_consentimento",
+                "applies_if": "always",
+                "domain": "privacidade",
+                "evidence": "log",
+                "id": "cn.sigilo",
+                "kind": "must_not",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution does not pass a customer's personal data to a third party without the customer's consent.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cvm.aviso-risco": {
+              "act": "TEST-CVM-RES-5-2027",
+              "object": {
+                "action": "informar_risco",
+                "applies_if": "always",
+                "domain": "protecao_cliente",
+                "evidence": "attestation",
+                "id": "cvm.aviso-risco",
+                "kind": "must_disclose",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution tells its customers, in writing, the risks of what it sells.",
+                "tier": "principle"
+              },
+              "owner": "TEST-CVM"
+            },
+            "cvm.aviso-simplificado": {
+              "act": "TEST-CVM-RES-6-2027",
+              "object": {
+                "action": "informar_risco_simplificado",
+                "applies_if": {
+                  "attr": "carteira_credito",
+                  "op": "<",
+                  "param": "limite_simplificado"
+                },
+                "domain": "protecao_cliente",
+                "evidence": "record",
+                "id": "cvm.aviso-simplificado",
+                "kind": "must_disclose",
+                "overrides": [
+                  "cvm.aviso-risco"
+                ],
+                "subject": "credor_autorizado",
+                "text": "A lender whose portfolio is below the limit tells customers the risks on the simplified form, instead of the general duty.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CVM"
+            },
+            "cvm.registro-oferta": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "registrar_oferta",
+                "applies_if": {
+                  "all": [
+                    {
+                      "activity": "oferta_publica"
+                    },
+                    {
+                      "not": {
+                        "activity": "distribuicao_propria"
+                      }
+                    }
+                  ]
+                },
+                "domain": "autorizacao",
+                "evidence": "record",
+                "id": "cvm.registro-oferta",
+                "kind": "must_do",
+                "subject": "credor_autorizado",
+                "text": "An authorized lender registers each public offering, unless it distributes only its own securities.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            }
+          },
+          "parameters": {
+            "limite_simplificado": {
+              "act": "TEST-CVM-RES-6-2027",
+              "object": {
+                "domain": "protecao_cliente",
+                "id": "limite_simplificado",
+                "kind": "amount",
+                "text": "The portfolio below which a lender may use the simplified form.",
+                "unit": "BRL",
+                "value": "500000"
+              },
+              "owner": "TEST-CVM"
+            }
+          },
+          "purposes_due": [],
+          "terms": {
+            "carteira_credito": {
+              "act": "TEST-CVM-RES-6-2027",
+              "object": {
+                "id": "carteira_credito",
+                "kind": "attribute",
+                "label": "Carteira de crédito",
+                "text": "The institution's outstanding credit portfolio, in reais.",
+                "unit": "BRL"
+              },
+              "owner": "TEST-CVM"
+            },
+            "compartilhar_dados_sem_consentimento": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "compartilhar_dados_sem_consentimento",
+                "kind": "action",
+                "label": "Compartilhar dados sem consentimento",
+                "text": "Passing a customer's personal data to a third party without the customer's consent."
+              },
+              "owner": "TEST-CN"
+            },
+            "distribuicao_propria": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "id": "distribuicao_propria",
+                "kind": "activity",
+                "label": "Distribuição própria",
+                "text": "Distributing only the institution's own securities."
+              },
+              "owner": "TEST-CN"
+            },
+            "informar_risco": {
+              "act": "TEST-CVM-RES-1-2027",
+              "object": {
+                "id": "informar_risco",
+                "kind": "action",
+                "label": "Informar risco",
+                "text": "Telling customers the risks of a product."
+              },
+              "owner": "TEST-CVM"
+            },
+            "informar_risco_oral": {
+              "act": "TEST-CN-LEI-4-2027",
+              "object": {
+                "id": "informar_risco_oral",
+                "kind": "action",
+                "label": "Informar risco oralmente",
+                "text": "Telling customers the risks in person, orally."
+              },
+              "owner": "TEST-CN"
+            },
+            "informar_risco_simplificado": {
+              "act": "TEST-CVM-RES-6-2027",
+              "object": {
+                "id": "informar_risco_simplificado",
+                "kind": "action",
+                "label": "Informar risco (formulário simplificado)",
+                "text": "Telling customers the risks on the simplified form."
+              },
+              "owner": "TEST-CVM"
+            },
+            "microcredito": {
+              "act": "TEST-CN-LEI-4-2027",
+              "object": {
+                "id": "microcredito",
+                "kind": "activity",
+                "label": "Microcrédito",
+                "text": "Lending small amounts to individuals and micro-enterprises."
+              },
+              "owner": "TEST-CN"
+            },
+            "oferta_publica": {
+              "act": "TEST-CVM-RES-1-2027",
+              "object": {
+                "id": "oferta_publica",
+                "kind": "activity",
+                "label": "Oferta pública",
+                "text": "Offering securities to the public."
+              },
+              "owner": "TEST-CVM"
+            },
+            "registrar_oferta": {
+              "act": "TEST-CN-LEI-5-2027",
+              "object": {
+                "id": "registrar_oferta",
+                "kind": "action",
+                "label": "Registrar oferta",
+                "text": "Registering an offering with the regulator before it starts."
+              },
+              "owner": "TEST-CN"
+            }
+          }
+        }
+      }
+    ]
+  },
+  "network": "rp:vectors"
+}

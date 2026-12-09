@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: '0 12 * * 2'
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          path: rulediff
+      - name: Strict ISO C99 interp golden vectors (-DNDEBUG)
+        working-directory: rulediff/core-v1
+        run: |
+          gcc -std=c99 -O3 -Wall -Wextra -Werror -DNDEBUG -Ic c/test_rp_interp.c -o /tmp/test_rp_interp
+          /tmp/test_rp_interp ../testvectors/v1/interp_golden_v1.tsv
+      - name: Independent Python conformance suite
+        working-directory: rulediff
+        run: python3 conformance/check.py
+      - name: Lean 4 formal proofs
+        working-directory: rulediff
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/36ddaff586712bd1b667caf5ee2a55137eb5a89a/elan-init.sh -o /tmp/elan-init.sh
+          echo "a620ff1641616222c8d37c54845492004bb84d6877cdbc944dd65c1aa685bf53  /tmp/elan-init.sh" | sha256sum -c -
+          sh /tmp/elan-init.sh -y --default-toolchain leanprover/lean4:v4.36.0
+          export PATH="$HOME/.elan/bin:$PATH"
+          lean spec/proofs/RpInterpLayer.lean
+      - uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca
+      - name: Rust release tests and vector reproduction check
+        working-directory: rulediff/core-v1
+        run: |
+          cargo test --release --workspace
+          cargo run --release -p rp-vectors -- check ../testvectors/v1

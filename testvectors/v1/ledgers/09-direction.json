@@ -1,0 +1,4532 @@
+{
+  "about": "Draft 17: an entrenched duty's protection guards against loosening by default and against any change with `guards: \"any\"`; the ledger reads the stricter way at each place a duty reads a parameter (a shorter deadline, a narrower choice, a condition that holds in more cases, an exception that holds in fewer; a `not` turns the way, and `==` or `!=` has none), and a parameter change passes without the rule only when it tightens every protected duty that reads it. A lower issuer may tighten a higher protected duty; the guard is changed with the rule; snapshots list it.",
+  "entries": [
+    {
+      "note": "genesis: a congress of rank 3 over a central bank of rank 1",
+      "record": {
+        "census_sources": [
+          "dc9eb13143583d8184b733dc60acd06fc42a3e4db8efca0b768fab380abcbbe2"
+        ],
+        "created_at": "2027-02-01T12:00:00Z",
+        "issuers": [
+          {
+            "entrenchment": {
+              "delay": "P90D",
+              "majority_bp": "6000",
+              "members": "100"
+            },
+            "id": "TEST-CN",
+            "instruments": [
+              "LEI"
+            ],
+            "keys": [
+              "ad0739494d8214326e6384185f4ff753706f21d6c309ce4325709b5272b3ff44",
+              "b197207799e2b49ca137ec43f3f5759a8e4edb76e56faaab460504e9f77ec747",
+              "302ae67d6af44b94ca3599c4c271d2bddc28f4a900dc3a116d3d321aea517ce0"
+            ],
+            "name": "Congresso (teste)",
+            "rank": "3",
+            "threshold": "2"
+          },
+          {
+            "id": "TEST-BCB",
+            "instruments": [
+              "RES",
+              "CIRC"
+            ],
+            "keys": [
+              "855e2d719fee2f0bb0b524fbb457ec9ae33694aae964fa4b5dad5300f0347fc8",
+              "9edd4b59865bc9c44d4c42d3678a4e5aa75062a0fb6e60f4575f3c4d6348edd4",
+              "67b1130eff0616573b091c6d590a01ae8e5046ef99f6d7b1187ddc8ac6268574"
+            ],
+            "name": "Banco Central (teste)",
+            "rank": "1",
+            "threshold": "2"
+          }
+        ],
+        "network": "rp:vectors",
+        "schema": "rp.genesis/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "mNCWq8gisHM18Ku5JdnxLBTQEHvXlZJ7C2RXMfYsaAgsP0I3G00C09juJcHSxwgu9Ni6Rpa1lynP9etCJoReBg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "6g/h7MesZk7obD2KhQkISr2A4BrPxuLq1nGF71Mm20kgRfzE85JBMULCA9zzajkcl/sQzDdft9r7+GGgi+I2Dg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "wH8XV+X78oEKn5hzNX9zjfjWE+27xcU3T7Bfu8h8DnnXIlEfTyozvWvhRQkv/UZnWhz+70kWWS0w9ZF76lE4BA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "3/d79JroDQrF+TkZGh9EsokIfMiuqJew9qMssSwXST6oz65SwSKzktoCNZiyRhKuX05JzerAmlarNnzv/qJkCw=="
+          }
+        ]
+      },
+      "time": "2027-02-01T12:00:00Z"
+    },
+    {
+      "note": "the congress defines the institutions, an action and an attribute",
+      "record": {
+        "act_id": "TEST-CN-LEI-1-2027",
+        "in_force_from": "2027-02-02T12:00:00Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "1",
+        "ops": [
+          {
+            "class": {
+              "id": "instituicao_financeira",
+              "label": "Instituição financeira",
+              "text": "Any institution the regulator authorizes."
+            },
+            "op": "put_class"
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "cn.acao",
+              "kind": "action",
+              "label": "Reportar",
+              "text": "Reporting to the congress."
+            }
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "cn.carteira",
+              "kind": "attribute",
+              "label": "Carteira",
+              "text": "The portfolio, in reais.",
+              "unit": "BRL"
+            }
+          }
+        ],
+        "published_at": "2027-02-01T12:01:00Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "sG6BdFfpbkSDvLOX3EE5eDJ0RVaoVeWzAgDO74j6WyvJlirG/rC1/L7hdVl9s+2ZNgpBzMqRcHNavYI10DsGBw=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "vCCmaTtVDN7nDduf4zmHj/bVfSejfo3MxExCEJE3hgFK1LBeQwnN0E5Oy2gfob5X6GEnihyXwsXr0tScoyxrBg=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:01:00Z"
+    },
+    {
+      "note": "the central bank sets the limits, a deadline and a pair of bounds the congress's duties will read",
+      "record": {
+        "act_id": "TEST-BCB-RES-1-2027",
+        "in_force_from": "2027-02-02T12:00:01Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "1",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.lim",
+              "kind": "amount",
+              "text": "A portfolio limit of the central bank's.",
+              "unit": "BRL",
+              "value": "100"
+            }
+          },
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.prazo",
+              "kind": "days",
+              "text": "A deadline of the central bank's.",
+              "unit": "days",
+              "value": "15"
+            }
+          },
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.min",
+              "kind": "ratio_bp",
+              "text": "A bound of the central bank's.",
+              "unit": "bp",
+              "value": "1000"
+            }
+          },
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.max",
+              "kind": "ratio_bp",
+              "text": "A bound of the central bank's.",
+              "unit": "bp",
+              "value": "5000"
+            }
+          },
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.neg",
+              "kind": "amount",
+              "text": "A portfolio limit of the central bank's.",
+              "unit": "BRL",
+              "value": "70"
+            }
+          },
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.eq",
+              "kind": "amount",
+              "text": "A portfolio limit of the central bank's.",
+              "unit": "BRL",
+              "value": "50"
+            }
+          },
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.strict",
+              "kind": "amount",
+              "text": "A portfolio limit of the central bank's.",
+              "unit": "BRL",
+              "value": "100"
+            }
+          },
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.two",
+              "kind": "amount",
+              "text": "A portfolio limit of the central bank's.",
+              "unit": "BRL",
+              "value": "100"
+            }
+          },
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.xlim",
+              "kind": "amount",
+              "text": "A portfolio limit of the central bank's.",
+              "unit": "BRL",
+              "value": "1000"
+            }
+          },
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.flip",
+              "kind": "amount",
+              "text": "A portfolio limit of the central bank's.",
+              "unit": "BRL",
+              "value": "100"
+            }
+          },
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.later",
+              "kind": "amount",
+              "text": "A portfolio limit of the central bank's.",
+              "unit": "BRL",
+              "value": "100"
+            }
+          },
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.same",
+              "kind": "ratio_bp",
+              "text": "A bound of the central bank's.",
+              "unit": "bp",
+              "value": "3000"
+            }
+          },
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.xd",
+              "kind": "days",
+              "text": "A deadline of the central bank's.",
+              "unit": "days",
+              "value": "10"
+            }
+          }
+        ],
+        "published_at": "2027-02-01T12:01:01Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "C7sxNniZPt2/cw7AJNpL5jJVw7zz5h6/p92X1FpOuo4um1jk2pDMxbc4nXtePDFhi0ubbDfuaRtmKhogZq33AA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "Qm6WCsaLQk+Zb405Qa3NtmQx7mRPFw1IslxCjGTMjx2CL8DDCr5kIRYUD6f4pcSMNmvUlulxIru9FqEh3FjWDg=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:01:01Z"
+    },
+    {
+      "note": "with its vote, the congress creates seven duties reading the central bank's parameters and an exception, and entrenches them: cn.d5 guarding against any change, the others against loosening, the default",
+      "record": {
+        "act_id": "TEST-CN-LEI-2-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "100",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "60"
+        },
+        "in_force_from": "2027-05-02T12:01:02Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "2",
+        "ops": [
+          {
+            "obligation": {
+              "action": "cn.acao",
+              "applies_if": {
+                "attr": "cn.carteira",
+                "op": ">=",
+                "param": "p.lim"
+              },
+              "deadline": {
+                "within_days": "p.prazo"
+              },
+              "domain": "reporte",
+              "evidence": "filing",
+              "id": "cn.d1",
+              "kind": "must_report",
+              "subject": "instituicao_financeira",
+              "text": "An institution whose portfolio reaches the limit reports within the deadline.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          },
+          {
+            "obligation": {
+              "action": "cn.acao",
+              "applies_if": "always",
+              "choice": {
+                "max": "p.max",
+                "min": "p.min"
+              },
+              "domain": "reporte",
+              "evidence": "filing",
+              "id": "cn.d2",
+              "kind": "must_do",
+              "subject": "instituicao_financeira",
+              "text": "An institution reports a share of its book within the bounds.",
+              "tier": "parameterized"
+            },
+            "op": "put_obligation"
+          },
+          {
+            "obligation": {
+              "action": "cn.acao",
+              "applies_if": {
+                "not": {
+                  "attr": "cn.carteira",
+                  "op": "<=",
+                  "param": "p.neg"
+                }
+              },
+              "domain": "reporte",
+              "evidence": "filing",
+              "id": "cn.d3",
+              "kind": "must_do",
+              "subject": "instituicao_financeira",
+              "text": "An institution whose portfolio is not at most the limit reports.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          },
+          {
+            "obligation": {
+              "action": "cn.acao",
+              "applies_if": {
+                "attr": "cn.carteira",
+                "op": "==",
+                "param": "p.eq"
+              },
+              "domain": "reporte",
+              "evidence": "filing",
+              "id": "cn.d4",
+              "kind": "must_do",
+              "subject": "instituicao_financeira",
+              "text": "An institution whose portfolio equals the limit reports.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          },
+          {
+            "obligation": {
+              "action": "cn.acao",
+              "applies_if": {
+                "attr": "cn.carteira",
+                "op": ">=",
+                "param": "p.strict"
+              },
+              "domain": "reporte",
+              "evidence": "filing",
+              "id": "cn.d5",
+              "kind": "must_do",
+              "subject": "instituicao_financeira",
+              "text": "An institution whose portfolio reaches the strict limit reports.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          },
+          {
+            "obligation": {
+              "action": "cn.acao",
+              "applies_if": {
+                "attr": "cn.carteira",
+                "op": ">=",
+                "param": "p.two"
+              },
+              "domain": "reporte",
+              "evidence": "filing",
+              "id": "cn.d6",
+              "kind": "must_do",
+              "subject": "instituicao_financeira",
+              "text": "Large institutions report.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          },
+          {
+            "obligation": {
+              "action": "cn.acao",
+              "applies_if": {
+                "attr": "cn.carteira",
+                "op": "<",
+                "param": "p.two"
+              },
+              "domain": "reporte",
+              "evidence": "filing",
+              "id": "cn.d7",
+              "kind": "must_do",
+              "subject": "instituicao_financeira",
+              "text": "Small institutions report too.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          },
+          {
+            "obligation": {
+              "action": "cn.acao",
+              "applies_if": {
+                "attr": "cn.carteira",
+                "op": ">=",
+                "param": "p.xlim"
+              },
+              "domain": "reporte",
+              "evidence": "filing",
+              "id": "cn.x",
+              "kind": "must_do",
+              "overrides": [
+                "cn.d1"
+              ],
+              "subject": "instituicao_financeira",
+              "text": "The largest institutions report elsewhere, not under cn.d1.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          },
+          {
+            "obligation": {
+              "action": "cn.acao",
+              "applies_if": {
+                "attr": "cn.carteira",
+                "op": ">=",
+                "param": "p.flip"
+              },
+              "domain": "reporte",
+              "evidence": "filing",
+              "id": "cn.d8",
+              "kind": "must_do",
+              "subject": "instituicao_financeira",
+              "text": "An institution whose portfolio reaches the limit reports.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          },
+          {
+            "obligation": {
+              "action": "cn.acao",
+              "applies_if": {
+                "attr": "cn.carteira",
+                "op": ">=",
+                "param": "p.later"
+              },
+              "domain": "reporte",
+              "evidence": "filing",
+              "id": "cn.d9",
+              "kind": "must_do",
+              "subject": "instituicao_financeira",
+              "text": "An institution whose portfolio reaches the later limit reports.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          },
+          {
+            "obligation": {
+              "action": "cn.acao",
+              "applies_if": "always",
+              "choice": {
+                "max": "p.same",
+                "min": "p.same"
+              },
+              "domain": "reporte",
+              "evidence": "filing",
+              "id": "cn.d10",
+              "kind": "must_do",
+              "subject": "instituicao_financeira",
+              "text": "An institution reports a share of its book fixed by one bound.",
+              "tier": "parameterized"
+            },
+            "op": "put_obligation"
+          },
+          {
+            "obligation": {
+              "action": "cn.acao",
+              "applies_if": "always",
+              "deadline": {
+                "within_days": "p.xd"
+              },
+              "domain": "reporte",
+              "evidence": "filing",
+              "id": "cn.y",
+              "kind": "must_report",
+              "overrides": [
+                "cn.d10"
+              ],
+              "subject": "instituicao_financeira",
+              "text": "Reporting within a deadline instead of the fixed share.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          },
+          {
+            "op": "entrench",
+            "target": {
+              "id": "cn.d1",
+              "kind": "obligation"
+            }
+          },
+          {
+            "op": "entrench",
+            "target": {
+              "id": "cn.d2",
+              "kind": "obligation"
+            }
+          },
+          {
+            "op": "entrench",
+            "target": {
+              "id": "cn.d3",
+              "kind": "obligation"
+            }
+          },
+          {
+            "op": "entrench",
+            "target": {
+              "id": "cn.d4",
+              "kind": "obligation"
+            }
+          },
+          {
+            "op": "entrench",
+            "target": {
+              "id": "cn.d6",
+              "kind": "obligation"
+            }
+          },
+          {
+            "op": "entrench",
+            "target": {
+              "id": "cn.d7",
+              "kind": "obligation"
+            }
+          },
+          {
+            "op": "entrench",
+            "target": {
+              "id": "cn.d8",
+              "kind": "obligation"
+            }
+          },
+          {
+            "op": "entrench",
+            "target": {
+              "id": "cn.d9",
+              "kind": "obligation"
+            }
+          },
+          {
+            "op": "entrench",
+            "target": {
+              "id": "cn.d10",
+              "kind": "obligation"
+            }
+          },
+          {
+            "guards": "any",
+            "op": "entrench",
+            "target": {
+              "id": "cn.d5",
+              "kind": "obligation"
+            }
+          }
+        ],
+        "published_at": "2027-02-01T12:01:02Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-06-05T12:01:02Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "446OGtqnzxslB50qPwlCIKlZWNTmXt7jLK8QN5s1fTBFkLOhqzY0XMwdX6rKsPou+1H9scyXpFfjhUQ/+DsGAA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "azPDNSv96yp1pBv/p+++SZXSXNMOdAy4+VyQpRWqxR+I4l6B6Lp+z5ZRH1h4fcDCUMFDeFRye9vsi2gYyptrDA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:01:02Z"
+    },
+    {
+      "note": "the central bank, below the congress, lowers the limit cn.d1 reads as `portfolio >= limit`: the duty binds more institutions, a tightening, which a protection against loosening lets through (a floor a lower issuer may raise)",
+      "record": {
+        "act_id": "TEST-BCB-RES-2-2027",
+        "in_force_from": "2027-05-13T12:01:02Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "2",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.lim",
+              "kind": "amount",
+              "text": "A portfolio limit of the central bank's.",
+              "unit": "BRL",
+              "value": "50"
+            }
+          }
+        ],
+        "published_at": "2027-05-12T12:01:02Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "D+JWb8diXApLLgU6ZPvr+rNVxsFHetojRKJ/hbCQjRgUyFlNwgZVsIAj3oshH2837xp4BtArg3vmfpix2WE7Dg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "eb2zxZQTW9go43dUb1J3MpslaPY3zFn4pBYXdBhfbMaeMoclVV0EPGv1DvmH/q8vToUjSmNwkYZmc07994VnBA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:02Z"
+    },
+    {
+      "note": "refused (entrenched): raising it binds fewer, a loosening",
+      "record": {
+        "act_id": "TEST-BCB-RES-3-2027",
+        "in_force_from": "2027-05-13T12:01:03Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "3",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.lim",
+              "kind": "amount",
+              "text": "A portfolio limit of the central bank's.",
+              "unit": "BRL",
+              "value": "200"
+            }
+          }
+        ],
+        "published_at": "2027-05-12T12:01:03Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "Qv5W4clrtmv0KoG+S48VXTEzjXxM7b4e7Kc4Am1dWUq4YGAKE/O3OKUKIyfw7QsSYaFyqOYmWWj6o26qwzqCDw=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "SsqnSo6dz8iC1H7dyI/v6EOse1LpVilnOIf/lgfspAbf1hwOimaL7lD+q9MzXv1Q+VQz8whOHFClVo9FRHlQDQ=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:03Z"
+    },
+    {
+      "note": "shortening cn.d1's deadline: stricter",
+      "record": {
+        "act_id": "TEST-BCB-RES-4-2027",
+        "in_force_from": "2027-05-13T12:01:04Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "4",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.prazo",
+              "kind": "days",
+              "text": "A deadline of the central bank's.",
+              "unit": "days",
+              "value": "10"
+            }
+          }
+        ],
+        "published_at": "2027-05-12T12:01:04Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "Ho201x5WM6LXl+Q/2E+TffbLcixByI3icA1DAk5ooU2e9f6nIXYVBuobUqYCnK58rwGgMWVMy+Zuv0gsUJdMCA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "cdV2Favc/maaH8JiMeNHuR+RAUD/ZW8cQ1RmDNOse5zFgV8UEHCptlOQP9NifKqcb15jB0HWA3T6rd/EifufAQ=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:04Z"
+    },
+    {
+      "note": "refused (entrenched): lengthening it",
+      "record": {
+        "act_id": "TEST-BCB-RES-5-2027",
+        "in_force_from": "2027-05-13T12:01:05Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "5",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.prazo",
+              "kind": "days",
+              "text": "A deadline of the central bank's.",
+              "unit": "days",
+              "value": "20"
+            }
+          }
+        ],
+        "published_at": "2027-05-12T12:01:05Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "hwcrXGHl3tUZEyWEYjluqia9iP5NsPl0m5xdFN5aj09ZXlCDXNIKtMm0BZ2iyTYQ4us9mdxkaeWLZjnrAxh3Dw=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "yMuW1AgtAnjuZYnnFocdNCj8CYqGJbcN/sv01hjNe0xFjoD4P1mUjWarl4cjGBr/8a3qfX3niYoK+49M0baABA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:05Z"
+    },
+    {
+      "note": "raising the lower bound of cn.d2's choice narrows it: stricter",
+      "record": {
+        "act_id": "TEST-BCB-RES-6-2027",
+        "in_force_from": "2027-05-13T12:01:06Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "6",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.min",
+              "kind": "ratio_bp",
+              "text": "A bound of the central bank's.",
+              "unit": "bp",
+              "value": "2000"
+            }
+          }
+        ],
+        "published_at": "2027-05-12T12:01:06Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "aRLgT0ftIVIzIwO+/q3JddBMEgPGilHpIKgWEWw0IirlD10ibpxhbKOriLvwmmufO/NeqhjlCP7WUQdKAwlCBQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "ZY3crm2CVW20p8gZLNCsgW3MgxJj/PB2QDYUu9P+HhZUAlY2LmGggTGYWh8ef5bnT6xY17mSiyTS46QSzJRFCA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:06Z"
+    },
+    {
+      "note": "refused (entrenched): raising the upper bound widens it",
+      "record": {
+        "act_id": "TEST-BCB-RES-7-2027",
+        "in_force_from": "2027-05-13T12:01:07Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "7",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.max",
+              "kind": "ratio_bp",
+              "text": "A bound of the central bank's.",
+              "unit": "bp",
+              "value": "6000"
+            }
+          }
+        ],
+        "published_at": "2027-05-12T12:01:07Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "v4Dgmsr1Z3iG/FUQf6ipnTBSLwnIkdOsya8wEriqasrnJDHTdktlFyjOHZtrgjlR1xRafed3SqrOE4hl0LrsBQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "HL7A9de6m3qRRqrFovl4ssar0B0wxrcsFwzh3Y4VXYH0VrQP0rRbfYXYygLUupkVHYxtvox7laXKgJkO3HRwAA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:07Z"
+    },
+    {
+      "note": "lowering the limit cn.d3 reads under a `not` (`not portfolio <= limit`): the duty binds more",
+      "record": {
+        "act_id": "TEST-BCB-RES-8-2027",
+        "in_force_from": "2027-05-13T12:01:08Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "8",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.neg",
+              "kind": "amount",
+              "text": "A portfolio limit of the central bank's.",
+              "unit": "BRL",
+              "value": "60"
+            }
+          }
+        ],
+        "published_at": "2027-05-12T12:01:08Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "gsQKi108OQTrywu+Xy+3g7hnYLlVk0aQgJZBk3QDtIvmp8PudN5476awKX19nSbOHxFeWhLwve+R1O/kC0N3Bw=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "7dsOcKcl6Y+SFF1fXffX3NyyW0Z395Ah8PKiOaCS9wtQskoyEWQ5smnkIfJ3tJ2IACZ4JREx3pt2BKXlnhyDCA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:08Z"
+    },
+    {
+      "note": "refused (entrenched): raising it binds fewer; the `not` turns the comparison's way",
+      "record": {
+        "act_id": "TEST-BCB-RES-9-2027",
+        "in_force_from": "2027-05-13T12:01:09Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "9",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.neg",
+              "kind": "amount",
+              "text": "A portfolio limit of the central bank's.",
+              "unit": "BRL",
+              "value": "80"
+            }
+          }
+        ],
+        "published_at": "2027-05-12T12:01:09Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "6D4PCHl9bUa0H6tc4CQKLFNM15sMuYl5GFMQXKXfDFJ+I3YenxK/Da89EMHm/ycQ2UQT3wudKCvZsgBkCaFpBA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "58QXCKE9hh1ozwblFrQ18h9tC/zkzMK4KRzKgnfcmZLEL1sn3zbN+rP7smZT2c2q1WzHbEmsiBUUEOlUoMnfCA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:09Z"
+    },
+    {
+      "note": "refused (entrenched): cn.d4 compares with `==`, which has no stricter way, so any change counts as loosening",
+      "record": {
+        "act_id": "TEST-BCB-RES-10-2027",
+        "in_force_from": "2027-05-13T12:01:10Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "10",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.eq",
+              "kind": "amount",
+              "text": "A portfolio limit of the central bank's.",
+              "unit": "BRL",
+              "value": "49"
+            }
+          }
+        ],
+        "published_at": "2027-05-12T12:01:10Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "RIdKXCcJBkUCvQYZsRJ2bAWRabYIB5MrgmzDbRk44173npJG9pqsibydLGex++s7E3gb4jnP1DSSKmbGSjQhAA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "tzgOY4wi8iPTEW/qp0QVVl2JkUZSvzIkg3IucayFvpgsnYp0ZaTFuv2lqDyRD5lYe2P99WAEhuyJDysyBTKjBQ=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:10Z"
+    },
+    {
+      "note": "refused (entrenched): lowering the limit cn.d5 reads would tighten it, but its protection guards against any change",
+      "record": {
+        "act_id": "TEST-BCB-RES-11-2027",
+        "in_force_from": "2027-05-13T12:01:11Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "11",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.strict",
+              "kind": "amount",
+              "text": "A portfolio limit of the central bank's.",
+              "unit": "BRL",
+              "value": "50"
+            }
+          }
+        ],
+        "published_at": "2027-05-12T12:01:11Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "OAqKEVF293idgAqyaTaM09P11aoMk79R8DhCINZ58UkK1xxWJQ1OaOmsbBpdMfJVZvMFZLppPQuaiCebO9pnAw=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "94X2DYxdeN27m/7Kvm/6ldNG/Jcqt+M39a5pK1RYedBOqiGX3FdJ6b6teyATECAtceLHoZRNfYojvL5mUdQYDg=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:11Z"
+    },
+    {
+      "note": "refused (entrenched): one limit read two ways, by cn.d6 as `>=` and cn.d7 as `<`; lowering it tightens cn.d6 and loosens cn.d7, and a change passes only if it tightens every protected duty that reads it",
+      "record": {
+        "act_id": "TEST-BCB-RES-12-2027",
+        "in_force_from": "2027-05-13T12:01:12Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "12",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.two",
+              "kind": "amount",
+              "text": "A portfolio limit of the central bank's.",
+              "unit": "BRL",
+              "value": "50"
+            }
+          }
+        ],
+        "published_at": "2027-05-12T12:01:12Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "NzpKW8N9ivPypVlRpotwG1kSpc02bCuBkCYuaPU2/98RLAP7FbWqvJxiYH3OMObeJbMLOIRwMgSuXBUL0dkYAw=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "3rM3zPVg0mKTYemYI/6Ny36I1M2UGlPSS4lrcGtXYP21ePT4E+W9LK+b1XPhpZZLLRVFMgf7ieluxdufIVjaAw=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:12Z"
+    },
+    {
+      "note": "raising the limit of cn.x, the exception to cn.d1, sets the duty aside for fewer institutions: stricter for cn.d1",
+      "record": {
+        "act_id": "TEST-BCB-RES-13-2027",
+        "in_force_from": "2027-05-13T12:01:13Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "13",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.xlim",
+              "kind": "amount",
+              "text": "A portfolio limit of the central bank's.",
+              "unit": "BRL",
+              "value": "2000"
+            }
+          }
+        ],
+        "published_at": "2027-05-12T12:01:13Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "VPROLc/v10lhLpoyWuywdbW7IJ+2lFSg7lQhZbaiikNGu6lH7nCwegQroFweH7ppDV+T7bFBFNyV+rDMWCExBQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "fX6t3XqJvzNzRYc2mK8PLo1Ucv3kfizlG0YJiMHFFtGsTAkaPCalyt89XdFREdUX5DKHIuwu8hP1HT5PO0QvBQ=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:13Z"
+    },
+    {
+      "note": "refused (entrenched): lowering it sets cn.d1 aside for more",
+      "record": {
+        "act_id": "TEST-BCB-RES-14-2027",
+        "in_force_from": "2027-05-13T12:01:14Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "14",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.xlim",
+              "kind": "amount",
+              "text": "A portfolio limit of the central bank's.",
+              "unit": "BRL",
+              "value": "500"
+            }
+          }
+        ],
+        "published_at": "2027-05-12T12:01:14Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "c7OgYnQTjUpEZm8+EBM7TDxmVO2RZOAqnhTYM1yQjHfKy9BcdZTfj+E1sg2l21L9diW+zB7SMFNn5asTM5ztBA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "Y7KpfAFcFxkMid62d3z1g+1CuqrXq7lJqXgj+ZMWUGBNzeD49LtX66VNtKsBIwh68yXs6GQvJ/HlWFfPO467AQ=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:14Z"
+    },
+    {
+      "note": "refused (entrenched): one act lowering the limit and lengthening the deadline; the duty is weakened by the act as a whole",
+      "record": {
+        "act_id": "TEST-BCB-RES-15-2027",
+        "in_force_from": "2027-05-13T12:01:15Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "15",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.lim",
+              "kind": "amount",
+              "text": "A portfolio limit of the central bank's.",
+              "unit": "BRL",
+              "value": "40"
+            }
+          },
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.prazo",
+              "kind": "days",
+              "text": "A deadline of the central bank's.",
+              "unit": "days",
+              "value": "30"
+            }
+          }
+        ],
+        "published_at": "2027-05-12T12:01:15Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "do25LlBqy7JtxChGvrFZL13nCHlOE7IpWHsfOvP4260SLiaiRM0WBNshx4lPMyppWtKuyHhUAjkr//zrQD78CQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "3Jfa0w2OYK0ZRQYMvEutCDmtOlY+66E7XcQa+AK7S5KdAXxa//5BwqBCW44G4j3u0W/wqKqP+trbncJRMTpEAw=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:15Z"
+    },
+    {
+      "note": "refused (schema): `guards` is `loosening` or `any`",
+      "record": {
+        "act_id": "TEST-CN-LEI-3-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "100",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "60"
+        },
+        "in_force_from": "2027-08-10T12:01:16Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "3",
+        "ops": [
+          {
+            "guards": "both",
+            "op": "entrench",
+            "target": {
+              "id": "cn.d1",
+              "kind": "obligation"
+            }
+          }
+        ],
+        "published_at": "2027-05-12T12:01:16Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-09-23T12:01:02Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "Lj3w0cLl7oGlTOoifv9ETtdmMLq/KbeKH8/w8TFfTscr38uJQJas0YLrPYT1lGxVGF420z9VL00XI9IDyZSsBg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "kR25EbGyt1PBNtkYmj/BQPsSOQ3EQwEWe+1DTVmf4GmEnm7wcL8LA6rLtJg7AoLblEjxd4iJhrFuZj9uAgDoBw=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:16Z"
+    },
+    {
+      "note": "refused (schema): only an obligation's entrenchment says what it guards against; any change of an entrenched class takes the rule",
+      "record": {
+        "act_id": "TEST-CN-LEI-4-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "100",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "60"
+        },
+        "in_force_from": "2027-08-10T12:01:17Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "4",
+        "ops": [
+          {
+            "guards": "any",
+            "op": "entrench",
+            "target": {
+              "id": "instituicao_financeira",
+              "kind": "class"
+            }
+          }
+        ],
+        "published_at": "2027-05-12T12:01:17Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-09-23T12:01:02Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "xdHa4O1OrKZRm3wTA57PyCPTYC4sfzmxSNI0A2Sf0JprLNPrJx9+JSKbF1vJXrq7lxRU6NzP0h+2hAc3AU2pBw=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "o1zjjd2te7LR3UxwQjuT3obYBjNb8Pz0IIdQYEaaohuxVXuEU4Bu/qN0etQHNSmUfWD1gS85bc0EmPoo4ogUAw=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:17Z"
+    },
+    {
+      "note": "refused (entrenched): the congress turns cn.d1's protection to `any` without its rule",
+      "record": {
+        "act_id": "TEST-CN-LEI-5-2027",
+        "in_force_from": "2027-05-13T12:01:18Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "5",
+        "ops": [
+          {
+            "guards": "any",
+            "op": "entrench",
+            "target": {
+              "id": "cn.d1",
+              "kind": "obligation"
+            }
+          }
+        ],
+        "published_at": "2027-05-12T12:01:18Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "zCfCfE1LByFUL/zz/QdomXlxtAGBRler+JLo62qa9OzA8CGmWktHTPxXzmwrOdhmk7u28a32XBeSgY3D+p1oDA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "mWJ5OHwTc8o/P0K9MgkR3G6zk5RZ+RQmVmBluNPWEJH36Zq8xNRDiSAY8gOytCQ4GRoSxl5FTrtTfSryTziOBg=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:18Z"
+    },
+    {
+      "note": "with its rule, the congress turns cn.d1's protection to guard against any change",
+      "record": {
+        "act_id": "TEST-CN-LEI-6-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "100",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "60"
+        },
+        "in_force_from": "2027-08-10T12:01:19Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "6",
+        "ops": [
+          {
+            "guards": "any",
+            "op": "entrench",
+            "target": {
+              "id": "cn.d1",
+              "kind": "obligation"
+            }
+          }
+        ],
+        "published_at": "2027-05-12T12:01:19Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-09-23T12:01:19Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "+OUzQ1jmanmCUcCw1wmxPaS9Xf7n1lhLri+yBNTB0XQo9AtjRt7VIn8bNonx3wS2U36ZcWYNAoFA8FWVLs55BQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "IGkqoH4sHMToLJ5Dceeb5aZfjS3V9+EFE/7XWHC4E8JU1e8VKy+qgV7mcqs7xHDG8gs05YdCJ8PK4u/AEbCFCw=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-05-12T12:01:19Z"
+    },
+    {
+      "note": "refused (entrenched): lowering cn.d1's limit, a tightening the protection let through before, now that it guards against any change",
+      "record": {
+        "act_id": "TEST-BCB-RES-16-2027",
+        "in_force_from": "2027-08-12T12:01:19Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "16",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.lim",
+              "kind": "amount",
+              "text": "A portfolio limit of the central bank's.",
+              "unit": "BRL",
+              "value": "40"
+            }
+          }
+        ],
+        "published_at": "2027-08-11T12:01:19Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "4H9nT8cghOz9FnPT16ipW2tP6Xj36MtSfCeOxnSWS4SWQ5lfEa63TUXWhlU7ySFgSjn+bYp4QEVyfDvtOT/SDg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "DLRd9qqksWXFGu1C7ifODokLUjffYdG6dgyTHIlmci+5GgB4u0ky7aD4e46AdWD7kc4BvEXyTU4cnuppYoJ+CA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-08-11T12:01:19Z"
+    },
+    {
+      "note": "with its rule, the congress turns cn.d9's protection to `any`, in force in a hundred days",
+      "record": {
+        "act_id": "TEST-CN-LEI-7-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "100",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "60"
+        },
+        "in_force_from": "2027-11-19T12:01:29Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "7",
+        "ops": [
+          {
+            "guards": "any",
+            "op": "entrench",
+            "target": {
+              "id": "cn.d9",
+              "kind": "obligation"
+            }
+          }
+        ],
+        "published_at": "2027-08-11T12:01:29Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-12-23T12:01:29Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "CJNaXYPDv2koc4oEKUtSQ8wwlln5ixzVzKfC6mePOIvSsfYAi2JfV5sq6RjEI/gY8riUm4BH1BGJb+o9KbBSDQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "SCONbfN6F6uzZG/ES9ITinvKdoBWzihu/aav/tt27Qa46/RQokdIX5aWdGMscCMT5nCjyxehRsKdMaVLYI9rAA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-08-11T12:01:29Z"
+    },
+    {
+      "note": "meanwhile the central bank lowers the limit cn.d9 reads, a tightening: the protection is read as it stands at the act's position, and a pending switch to `any` freezes nothing today, as a pending entrenchment does not",
+      "record": {
+        "act_id": "TEST-BCB-RES-17-2027",
+        "in_force_from": "2027-08-12T12:01:30Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "17",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.later",
+              "kind": "amount",
+              "text": "A portfolio limit of the central bank's.",
+              "unit": "BRL",
+              "value": "50"
+            }
+          }
+        ],
+        "published_at": "2027-08-11T12:01:30Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "/p6Yql5Wi98jsWbPcm6H6ddhKRCTCc4s8k5GVVqFi1NnydMWBe98kTBnvlU8Bq/fiGv5d6HC4BR6d1TE7xHkCA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "9FLjYqZMCS8Ml9faHopSvJJrpGP16IOg9LB6FJ5KwdHJb76MKW5eMtkD/dmNhclqyenuzVSbHNRNjOD1/gdTDg=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-08-11T12:01:30Z"
+    },
+    {
+      "note": "with its rule, the congress turns cn.d8's comparison round, in force in a hundred days: the duty will bind institutions below the limit",
+      "record": {
+        "act_id": "TEST-CN-LEI-8-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "100",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "60"
+        },
+        "in_force_from": "2027-11-19T12:01:31Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "8",
+        "ops": [
+          {
+            "obligation": {
+              "action": "cn.acao",
+              "applies_if": {
+                "attr": "cn.carteira",
+                "op": "<",
+                "param": "p.flip"
+              },
+              "domain": "reporte",
+              "evidence": "filing",
+              "id": "cn.d8",
+              "kind": "must_do",
+              "subject": "instituicao_financeira",
+              "text": "An institution whose portfolio is below the limit reports.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          }
+        ],
+        "published_at": "2027-08-11T12:01:31Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-12-23T12:01:29Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "dfBLXsHCq6/wfWYczysfMgm9zHHJbFyvZkNEzHpEJId7CVC/LF+DkooNYeDLiKzkq4OCGAqFRzlw5IyOprznCg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "pgh0xXzGmJlKiH63tmIEtSs5LkIp3tpVpPER9LoNSCvSFg4GmPkGA+MYB5AT0feuwtTeeDTXGvhye+bNehgwDQ=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-08-11T12:01:31Z"
+    },
+    {
+      "note": "refused (entrenched): lowering cn.d8's limit tightens the duty as it reads today, and loosens it once the congress's turn takes effect; the way is read from the duty at each point the check compares",
+      "record": {
+        "act_id": "TEST-BCB-RES-18-2027",
+        "in_force_from": "2027-08-12T12:01:32Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "18",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.flip",
+              "kind": "amount",
+              "text": "A portfolio limit of the central bank's.",
+              "unit": "BRL",
+              "value": "50"
+            }
+          }
+        ],
+        "published_at": "2027-08-11T12:01:32Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "3vFfWgJth4isgMQbcFjWVq8JxQPhRTzKMadMDmsvyeD4FEQvzGyNo8BlN32NFJ6PQoFCtH7XuwWt9PlUhaPPBA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "4NQK9l1YwcJutZuCHkGIT8CwhZMDNqamHHWfnV5JkPdleaY9fjYUthwmDs6cF6krf/yiYsmFK6CHv4rt1R7hAA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-08-11T12:01:32Z"
+    },
+    {
+      "note": "refused (entrenched): cn.d10's choice reads one bound as its minimum and its maximum, which disagree, so it has no stricter way",
+      "record": {
+        "act_id": "TEST-BCB-RES-19-2027",
+        "in_force_from": "2027-08-12T12:01:33Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "19",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.same",
+              "kind": "ratio_bp",
+              "text": "A bound of the central bank's.",
+              "unit": "bp",
+              "value": "3500"
+            }
+          }
+        ],
+        "published_at": "2027-08-11T12:01:33Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "RNTKT5ogQ7Vsf3EAmI5okpMq/kxi/vEsR3p8SVgi4QKEUmcEm/phI4jL0Oa+r1aGW9q2sarGxYBjGlZJ2dMtAg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "X97lRHUbByVFOokUOeRdrEcRdLJsCPUcA8Auq4Z3iehZxIprxvDaGFN2PkleSPmrAGWU+pKh2UpyDvIketnVBw=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-08-11T12:01:33Z"
+    },
+    {
+      "note": "refused (entrenched): shortening the deadline of cn.y, the exception to cn.d10, says nothing of when it sets cn.d10 aside, so it has no stricter way for cn.d10",
+      "record": {
+        "act_id": "TEST-BCB-RES-20-2027",
+        "in_force_from": "2027-08-12T12:01:34Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "20",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.xd",
+              "kind": "days",
+              "text": "A deadline of the central bank's.",
+              "unit": "days",
+              "value": "5"
+            }
+          }
+        ],
+        "published_at": "2027-08-11T12:01:34Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "4WGPvcorimgfZb8awJgigtlQ8Ufy2WL8dnF6/GpxHAT4gx5Z7RiZkne5B7tfhEm36KYxITZK0YsFpC75M+F+AQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "OYxVR4lypJkmSWiVunv9PNuP4IFejfMFY/gX8IY/pl6m714o4soHvJ8PB8ief5kpaadUL1RDiJrArTE0+mLADA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-08-11T12:01:34Z"
+    },
+    {
+      "note": "refused (entrenched): and lengthening it, either way",
+      "record": {
+        "act_id": "TEST-BCB-RES-22-2027",
+        "in_force_from": "2027-08-12T12:01:34Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "22",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.xd",
+              "kind": "days",
+              "text": "A deadline of the central bank's.",
+              "unit": "days",
+              "value": "20"
+            }
+          }
+        ],
+        "published_at": "2027-08-11T12:01:34Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "5oMs9agK1tXw4bKERVwFl9TVM/sxU7hxcHTH+6XHpA7UAQ/Y5UHbwLtZSqlL97muaNhWFRvUz0FlcwPM4ynuDg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "+dnX4a3YHbXqjBkfSSTwbHZZLDrzlDAnrfPUY1GHFLgYse3M/XnyG+MoKU53SduFlh/uDxYgecDtP93nRgLuAw=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-08-11T12:01:34Z"
+    },
+    {
+      "note": "refused (schema): a release says nothing of what it guards against",
+      "record": {
+        "act_id": "TEST-CN-LEI-9-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "100",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "60"
+        },
+        "in_force_from": "2027-11-09T12:01:35Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "9",
+        "ops": [
+          {
+            "guards": "any",
+            "op": "disentrench",
+            "target": {
+              "id": "cn.d2",
+              "kind": "obligation"
+            }
+          }
+        ],
+        "published_at": "2027-08-11T12:01:35Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-12-23T12:01:29Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "4pUUE2p/G7RZoNMmwAOVLkyxQyDvG4HFrYT4tZht/DIMCKybJsOAibe0EbroAw2h997Si7eR90Gp/IyX9VqdDQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "KmDiNQ6pa9M/umDO98UXUoo/xR8vN9OMnevEDZ7V8qsAW5t9dDZ1/S5KNHJspivV6xxx33tWEC03EvE95UbSCg=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-08-11T12:01:35Z"
+    },
+    {
+      "note": "with its rule, the congress entrenches cn.d1 again without `guards`, which re-records its exceptions; the protection keeps `any`, since an omission never loosens it",
+      "record": {
+        "act_id": "TEST-CN-LEI-10-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "100",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "60"
+        },
+        "in_force_from": "2027-11-10T12:01:36Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "10",
+        "ops": [
+          {
+            "op": "entrench",
+            "target": {
+              "id": "cn.d1",
+              "kind": "obligation"
+            }
+          }
+        ],
+        "published_at": "2027-08-11T12:01:36Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-12-23T12:01:36Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "1NuxNwSRcbas9frSm7NSpCY36OzhsBzGquMbrT2AXGjBNzRAbBeNJEylTvQ9fpgkB5KecoyMOB2vkTRKtju6CQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "0Ownrwsg2qeUdYGufzZSa2CmHqJtTqSpAWYnCpiXjr0drBaLIPIhJrHHHrf/ZNkX3QdOkFr58hvGzfLaQEjdDA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-08-11T12:01:36Z"
+    },
+    {
+      "note": "refused (entrenched): lowering cn.d1's limit, after the entrenchment without `guards` took effect: the protection still guards against any change",
+      "record": {
+        "act_id": "TEST-BCB-RES-21-2027",
+        "in_force_from": "2027-11-12T12:01:36Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "21",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "reporte",
+              "id": "p.lim",
+              "kind": "amount",
+              "text": "A portfolio limit of the central bank's.",
+              "unit": "BRL",
+              "value": "45"
+            }
+          }
+        ],
+        "published_at": "2027-11-11T12:01:36Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "j2GTSrbzzZKZwdHGwKrOGDDJ9RtLPOZiqfnSNeAJZLDj1v+/0O9kBrvvRGSl7/IAdfJ+2unVYSVkFYXPmK1dDQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "9MvXCBdG5pWRCZ5ktgLm00GSPO2s+Lh5v6WMRkn6+DAtksE0TaDw1DmPW12hr76kfiS7tzyEm3tP5P+vpo6IAw=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-11-11T12:01:36Z"
+    }
+  ],
+  "expect": {
+    "diffs": [
+      {
+        "changes": [
+          {
+            "causes": [
+              "TEST-BCB-RES-2-2027"
+            ],
+            "change": "changed",
+            "domain": "reporte",
+            "fields": [
+              {
+                "after": "50",
+                "before": "100",
+                "path": "value"
+              }
+            ],
+            "id": "p.lim",
+            "kind": "parameter",
+            "subjects": [
+              "instituicao_financeira"
+            ],
+            "substantive": true,
+            "verb": "REDUZ"
+          },
+          {
+            "causes": [
+              "TEST-BCB-RES-6-2027"
+            ],
+            "change": "changed",
+            "domain": "reporte",
+            "fields": [
+              {
+                "after": "2000",
+                "before": "1000",
+                "path": "value"
+              }
+            ],
+            "id": "p.min",
+            "kind": "parameter",
+            "subjects": [
+              "instituicao_financeira"
+            ],
+            "substantive": true,
+            "verb": "ELEVA"
+          },
+          {
+            "causes": [
+              "TEST-BCB-RES-8-2027"
+            ],
+            "change": "changed",
+            "domain": "reporte",
+            "fields": [
+              {
+                "after": "60",
+                "before": "70",
+                "path": "value"
+              }
+            ],
+            "id": "p.neg",
+            "kind": "parameter",
+            "subjects": [
+              "instituicao_financeira"
+            ],
+            "substantive": true,
+            "verb": "REDUZ"
+          },
+          {
+            "causes": [
+              "TEST-BCB-RES-4-2027"
+            ],
+            "change": "changed",
+            "domain": "reporte",
+            "fields": [
+              {
+                "after": "10",
+                "before": "15",
+                "path": "value"
+              }
+            ],
+            "id": "p.prazo",
+            "kind": "parameter",
+            "subjects": [
+              "instituicao_financeira"
+            ],
+            "substantive": true,
+            "verb": "ANTECIPA"
+          },
+          {
+            "causes": [
+              "TEST-BCB-RES-13-2027"
+            ],
+            "change": "changed",
+            "domain": "reporte",
+            "fields": [
+              {
+                "after": "2000",
+                "before": "1000",
+                "path": "value"
+              }
+            ],
+            "id": "p.xlim",
+            "kind": "parameter",
+            "subjects": [
+              "instituicao_financeira"
+            ],
+            "substantive": true,
+            "verb": "ELEVA"
+          },
+          {
+            "causes": [
+              "TEST-CN-LEI-6-2027"
+            ],
+            "change": "changed",
+            "fields": [
+              {
+                "after": "any",
+                "before": "loosening",
+                "path": "guards"
+              }
+            ],
+            "id": "obligation:cn.d1",
+            "kind": "entrenchment",
+            "substantive": true
+          }
+        ],
+        "from": "2027-05-12T12:01:19Z",
+        "to": "2027-08-11T12:01:19Z"
+      }
+    ],
+    "entries": [
+      {
+        "accepted": true,
+        "outputs": []
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:d14edaa0e06b10e660fae07bb2d02b8305d78711f4aa4d29947d3773ef82dfef",
+            "act_id": "TEST-CN-LEI-1-2027",
+            "changes": [
+              {
+                "change": "created",
+                "fields": [],
+                "id": "cn.acao",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "cn.carteira",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "instituicao_financeira",
+                "kind": "class",
+                "substantive": true
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-02-02T12:00:00Z",
+            "lapses": [],
+            "name": "TEST-CN-LEI-1-2027: ESTRUTURAL",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:11be9bdbe303b36a5cbeabfe9a68c9c8b4e54d6b4ec5380d2f3a676fc68038cb",
+            "act_id": "TEST-BCB-RES-1-2027",
+            "changes": [
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "p.eq",
+                "kind": "parameter",
+                "subjects": [],
+                "substantive": true,
+                "verb": "FIXA"
+              },
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "p.flip",
+                "kind": "parameter",
+                "subjects": [],
+                "substantive": true,
+                "verb": "FIXA"
+              },
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "p.later",
+                "kind": "parameter",
+                "subjects": [],
+                "substantive": true,
+                "verb": "FIXA"
+              },
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "p.lim",
+                "kind": "parameter",
+                "subjects": [],
+                "substantive": true,
+                "verb": "FIXA"
+              },
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "p.max",
+                "kind": "parameter",
+                "subjects": [],
+                "substantive": true,
+                "verb": "FIXA"
+              },
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "p.min",
+                "kind": "parameter",
+                "subjects": [],
+                "substantive": true,
+                "verb": "FIXA"
+              },
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "p.neg",
+                "kind": "parameter",
+                "subjects": [],
+                "substantive": true,
+                "verb": "FIXA"
+              },
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "p.prazo",
+                "kind": "parameter",
+                "subjects": [],
+                "substantive": true,
+                "verb": "FIXA"
+              },
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "p.same",
+                "kind": "parameter",
+                "subjects": [],
+                "substantive": true,
+                "verb": "FIXA"
+              },
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "p.strict",
+                "kind": "parameter",
+                "subjects": [],
+                "substantive": true,
+                "verb": "FIXA"
+              },
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "p.two",
+                "kind": "parameter",
+                "subjects": [],
+                "substantive": true,
+                "verb": "FIXA"
+              },
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "p.xd",
+                "kind": "parameter",
+                "subjects": [],
+                "substantive": true,
+                "verb": "FIXA"
+              },
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "p.xlim",
+                "kind": "parameter",
+                "subjects": [],
+                "substantive": true,
+                "verb": "FIXA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-02-02T12:00:01Z",
+            "lapses": [],
+            "name": "TEST-BCB-RES-1-2027: FIXA REPORTE REGULATÓRIO",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:22557d014b69d27e3a9054598f3b361541aca5cc28d48fb7cd9e6b8d4719e2cf",
+            "act_id": "TEST-CN-LEI-2-2027",
+            "changes": [
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "cn.d1",
+                "kind": "obligation",
+                "subjects": [
+                  "instituicao_financeira"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              },
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "cn.d10",
+                "kind": "obligation",
+                "subjects": [
+                  "instituicao_financeira"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              },
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "cn.d2",
+                "kind": "obligation",
+                "subjects": [
+                  "instituicao_financeira"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              },
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "cn.d3",
+                "kind": "obligation",
+                "subjects": [
+                  "instituicao_financeira"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              },
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "cn.d4",
+                "kind": "obligation",
+                "subjects": [
+                  "instituicao_financeira"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              },
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "cn.d5",
+                "kind": "obligation",
+                "subjects": [
+                  "instituicao_financeira"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              },
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "cn.d6",
+                "kind": "obligation",
+                "subjects": [
+                  "instituicao_financeira"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              },
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "cn.d7",
+                "kind": "obligation",
+                "subjects": [
+                  "instituicao_financeira"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              },
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "cn.d8",
+                "kind": "obligation",
+                "subjects": [
+                  "instituicao_financeira"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              },
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "cn.d9",
+                "kind": "obligation",
+                "subjects": [
+                  "instituicao_financeira"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              },
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "cn.x",
+                "kind": "obligation",
+                "subjects": [
+                  "instituicao_financeira"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              },
+              {
+                "change": "created",
+                "domain": "reporte",
+                "fields": [],
+                "id": "cn.y",
+                "kind": "obligation",
+                "subjects": [
+                  "instituicao_financeira"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "obligation:cn.d1",
+                "kind": "entrenchment",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "obligation:cn.d10",
+                "kind": "entrenchment",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "obligation:cn.d2",
+                "kind": "entrenchment",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "obligation:cn.d3",
+                "kind": "entrenchment",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "obligation:cn.d4",
+                "kind": "entrenchment",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "obligation:cn.d5",
+                "kind": "entrenchment",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "obligation:cn.d6",
+                "kind": "entrenchment",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "obligation:cn.d7",
+                "kind": "entrenchment",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "obligation:cn.d8",
+                "kind": "entrenchment",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "obligation:cn.d9",
+                "kind": "entrenchment",
+                "substantive": true
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-05-02T12:01:02Z",
+            "lapses": [],
+            "name": "TEST-CN-LEI-2-2027: EXIGE REPORTE REGULATÓRIO (INSTITUICAO FINANCEIRA)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:97417dfbafb2d171eba83e5e2876b791ae8521ce532d33aae369b87824c23a8b",
+            "act_id": "TEST-BCB-RES-2-2027",
+            "changes": [
+              {
+                "change": "changed",
+                "domain": "reporte",
+                "fields": [
+                  {
+                    "after": "50",
+                    "before": "100",
+                    "path": "value"
+                  }
+                ],
+                "id": "p.lim",
+                "kind": "parameter",
+                "subjects": [
+                  "instituicao_financeira"
+                ],
+                "substantive": true,
+                "verb": "REDUZ"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-05-13T12:01:02Z",
+            "lapses": [],
+            "name": "TEST-BCB-RES-2-2027: REDUZ REPORTE REGULATÓRIO (INSTITUICAO FINANCEIRA)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "entrenched",
+            "detail": "the act weakens obligation cn.d1, entrenched by TEST-CN, without its rule",
+            "path": "obligation:cn.d1"
+          }
+        ],
+        "outputs": [],
+        "reason": "entrenched at obligation:cn.d1: the act weakens obligation cn.d1, entrenched by TEST-CN, without its rule"
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:abd40a08160a22d63829f513f5ae49a66301088d6f96629bc0520d677ca92263",
+            "act_id": "TEST-BCB-RES-4-2027",
+            "changes": [
+              {
+                "change": "changed",
+                "domain": "reporte",
+                "fields": [
+                  {
+                    "after": "10",
+                    "before": "15",
+                    "path": "value"
+                  }
+                ],
+                "id": "p.prazo",
+                "kind": "parameter",
+                "subjects": [
+                  "instituicao_financeira"
+                ],
+                "substantive": true,
+                "verb": "ANTECIPA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-05-13T12:01:04Z",
+            "lapses": [],
+            "name": "TEST-BCB-RES-4-2027: ANTECIPA REPORTE REGULATÓRIO (INSTITUICAO FINANCEIRA)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "entrenched",
+            "detail": "the act weakens obligation cn.d1, entrenched by TEST-CN, without its rule",
+            "path": "obligation:cn.d1"
+          }
+        ],
+        "outputs": [],
+        "reason": "entrenched at obligation:cn.d1: the act weakens obligation cn.d1, entrenched by TEST-CN, without its rule"
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:c2590375778d6109599de00df141bbb91a86b4380f5a5e4b3652d58785a870ab",
+            "act_id": "TEST-BCB-RES-6-2027",
+            "changes": [
+              {
+                "change": "changed",
+                "domain": "reporte",
+                "fields": [
+                  {
+                    "after": "2000",
+                    "before": "1000",
+                    "path": "value"
+                  }
+                ],
+                "id": "p.min",
+                "kind": "parameter",
+                "subjects": [
+                  "instituicao_financeira"
+                ],
+                "substantive": true,
+                "verb": "ELEVA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-05-13T12:01:06Z",
+            "lapses": [],
+            "name": "TEST-BCB-RES-6-2027: ELEVA REPORTE REGULATÓRIO (INSTITUICAO FINANCEIRA)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "entrenched",
+            "detail": "the act weakens obligation cn.d2, entrenched by TEST-CN, without its rule",
+            "path": "obligation:cn.d2"
+          }
+        ],
+        "outputs": [],
+        "reason": "entrenched at obligation:cn.d2: the act weakens obligation cn.d2, entrenched by TEST-CN, without its rule"
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:fd90e58bd95cde68c2886d386a70a3188a54faae5f5fd2531acf323bc1173820",
+            "act_id": "TEST-BCB-RES-8-2027",
+            "changes": [
+              {
+                "change": "changed",
+                "domain": "reporte",
+                "fields": [
+                  {
+                    "after": "60",
+                    "before": "70",
+                    "path": "value"
+                  }
+                ],
+                "id": "p.neg",
+                "kind": "parameter",
+                "subjects": [
+                  "instituicao_financeira"
+                ],
+                "substantive": true,
+                "verb": "REDUZ"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-05-13T12:01:08Z",
+            "lapses": [],
+            "name": "TEST-BCB-RES-8-2027: REDUZ REPORTE REGULATÓRIO (INSTITUICAO FINANCEIRA)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "entrenched",
+            "detail": "the act weakens obligation cn.d3, entrenched by TEST-CN, without its rule",
+            "path": "obligation:cn.d3"
+          }
+        ],
+        "outputs": [],
+        "reason": "entrenched at obligation:cn.d3: the act weakens obligation cn.d3, entrenched by TEST-CN, without its rule"
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "entrenched",
+            "detail": "the act weakens obligation cn.d4, entrenched by TEST-CN, without its rule",
+            "path": "obligation:cn.d4"
+          }
+        ],
+        "outputs": [],
+        "reason": "entrenched at obligation:cn.d4: the act weakens obligation cn.d4, entrenched by TEST-CN, without its rule"
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "entrenched",
+            "detail": "the act weakens obligation cn.d5, entrenched by TEST-CN, without its rule",
+            "path": "obligation:cn.d5"
+          }
+        ],
+        "outputs": [],
+        "reason": "entrenched at obligation:cn.d5: the act weakens obligation cn.d5, entrenched by TEST-CN, without its rule"
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "entrenched",
+            "detail": "the act weakens obligation cn.d7, entrenched by TEST-CN, without its rule",
+            "path": "obligation:cn.d7"
+          }
+        ],
+        "outputs": [],
+        "reason": "entrenched at obligation:cn.d7: the act weakens obligation cn.d7, entrenched by TEST-CN, without its rule"
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:75fbd5d263702e3dc810caa37c6e4e1526f660dcd813bfb6124a0feee536d81e",
+            "act_id": "TEST-BCB-RES-13-2027",
+            "changes": [
+              {
+                "change": "changed",
+                "domain": "reporte",
+                "fields": [
+                  {
+                    "after": "2000",
+                    "before": "1000",
+                    "path": "value"
+                  }
+                ],
+                "id": "p.xlim",
+                "kind": "parameter",
+                "subjects": [
+                  "instituicao_financeira"
+                ],
+                "substantive": true,
+                "verb": "ELEVA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-05-13T12:01:13Z",
+            "lapses": [],
+            "name": "TEST-BCB-RES-13-2027: ELEVA REPORTE REGULATÓRIO (INSTITUICAO FINANCEIRA)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "entrenched",
+            "detail": "the act weakens obligation cn.d1, entrenched by TEST-CN, without its rule",
+            "path": "obligation:cn.d1"
+          }
+        ],
+        "outputs": [],
+        "reason": "entrenched at obligation:cn.d1: the act weakens obligation cn.d1, entrenched by TEST-CN, without its rule"
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "entrenched",
+            "detail": "the act weakens obligation cn.d1, entrenched by TEST-CN, without its rule",
+            "path": "obligation:cn.d1"
+          }
+        ],
+        "outputs": [],
+        "reason": "entrenched at obligation:cn.d1: the act weakens obligation cn.d1, entrenched by TEST-CN, without its rule"
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "schema",
+            "detail": "guards is \"loosening\" or \"any\", on an obligation's entrenchment",
+            "path": "ops[0]"
+          }
+        ],
+        "outputs": [],
+        "reason": "schema at ops[0]: guards is \"loosening\" or \"any\", on an obligation's entrenchment"
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "schema",
+            "detail": "guards is \"loosening\" or \"any\", on an obligation's entrenchment",
+            "path": "ops[0]"
+          }
+        ],
+        "outputs": [],
+        "reason": "schema at ops[0]: guards is \"loosening\" or \"any\", on an obligation's entrenchment"
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "entrenched",
+            "detail": "entrenching obligation:cn.d1 needs an enactment meeting TEST-CN's rule",
+            "path": "ops[0]"
+          }
+        ],
+        "outputs": [],
+        "reason": "entrenched at ops[0]: entrenching obligation:cn.d1 needs an enactment meeting TEST-CN's rule"
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:2e96bb31ed31337f1331b200dcc62b6a62331dec6f64a3930f352a6e23d226f8",
+            "act_id": "TEST-CN-LEI-6-2027",
+            "changes": [
+              {
+                "change": "changed",
+                "fields": [
+                  {
+                    "after": "any",
+                    "before": "loosening",
+                    "path": "guards"
+                  }
+                ],
+                "id": "obligation:cn.d1",
+                "kind": "entrenchment",
+                "substantive": true
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-08-10T12:01:19Z",
+            "lapses": [],
+            "name": "TEST-CN-LEI-6-2027: ESTRUTURAL",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "entrenched",
+            "detail": "the act weakens obligation cn.d1, entrenched by TEST-CN, without its rule",
+            "path": "obligation:cn.d1"
+          }
+        ],
+        "outputs": [],
+        "reason": "entrenched at obligation:cn.d1: the act weakens obligation cn.d1, entrenched by TEST-CN, without its rule"
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:854b36d299ec33a6bc649daab09b97e3d607228e5c2191926055cdf0e54e2ba4",
+            "act_id": "TEST-CN-LEI-7-2027",
+            "changes": [
+              {
+                "change": "changed",
+                "fields": [
+                  {
+                    "after": "any",
+                    "before": "loosening",
+                    "path": "guards"
+                  }
+                ],
+                "id": "obligation:cn.d9",
+                "kind": "entrenchment",
+                "substantive": true
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-11-19T12:01:29Z",
+            "lapses": [],
+            "name": "TEST-CN-LEI-7-2027: ESTRUTURAL",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:377672f7b3ec0dec0f5100dcd992dea46d10657b8be26d35afb18a7df6f8dfab",
+            "act_id": "TEST-BCB-RES-17-2027",
+            "changes": [
+              {
+                "change": "changed",
+                "domain": "reporte",
+                "fields": [
+                  {
+                    "after": "50",
+                    "before": "100",
+                    "path": "value"
+                  }
+                ],
+                "id": "p.later",
+                "kind": "parameter",
+                "subjects": [
+                  "instituicao_financeira"
+                ],
+                "substantive": true,
+                "verb": "REDUZ"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-08-12T12:01:30Z",
+            "lapses": [],
+            "name": "TEST-BCB-RES-17-2027: REDUZ REPORTE REGULATÓRIO (INSTITUICAO FINANCEIRA)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:781091a80ebc61dac781725c9d36153ab428334223688b1da6691a4f2b9d3a73",
+            "act_id": "TEST-CN-LEI-8-2027",
+            "changes": [
+              {
+                "change": "changed",
+                "domain": "reporte",
+                "fields": [
+                  {
+                    "after": {
+                      "attr": "cn.carteira",
+                      "op": "<",
+                      "param": "p.flip"
+                    },
+                    "before": {
+                      "attr": "cn.carteira",
+                      "op": ">=",
+                      "param": "p.flip"
+                    },
+                    "path": "applies_if"
+                  },
+                  {
+                    "after": "An institution whose portfolio is below the limit reports.",
+                    "before": "An institution whose portfolio reaches the limit reports.",
+                    "path": "text"
+                  }
+                ],
+                "id": "cn.d8",
+                "kind": "obligation",
+                "subjects": [
+                  "instituicao_financeira"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-11-19T12:01:31Z",
+            "lapses": [],
+            "name": "TEST-CN-LEI-8-2027: CONDICIONA REPORTE REGULATÓRIO (INSTITUICAO FINANCEIRA)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "entrenched",
+            "detail": "once TEST-CN-LEI-8-2027 takes effect, the act weakens obligation cn.d8, entrenched by TEST-CN, without its rule",
+            "path": "obligation:cn.d8",
+            "ref": "act:TEST-CN-LEI-8-2027"
+          }
+        ],
+        "outputs": [],
+        "reason": "entrenched at obligation:cn.d8: once TEST-CN-LEI-8-2027 takes effect, the act weakens obligation cn.d8, entrenched by TEST-CN, without its rule"
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "entrenched",
+            "detail": "the act weakens obligation cn.d10, entrenched by TEST-CN, without its rule",
+            "path": "obligation:cn.d10"
+          }
+        ],
+        "outputs": [],
+        "reason": "entrenched at obligation:cn.d10: the act weakens obligation cn.d10, entrenched by TEST-CN, without its rule"
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "entrenched",
+            "detail": "the act weakens obligation cn.d10, entrenched by TEST-CN, without its rule",
+            "path": "obligation:cn.d10"
+          }
+        ],
+        "outputs": [],
+        "reason": "entrenched at obligation:cn.d10: the act weakens obligation cn.d10, entrenched by TEST-CN, without its rule"
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "entrenched",
+            "detail": "the act weakens obligation cn.d10, entrenched by TEST-CN, without its rule",
+            "path": "obligation:cn.d10"
+          }
+        ],
+        "outputs": [],
+        "reason": "entrenched at obligation:cn.d10: the act weakens obligation cn.d10, entrenched by TEST-CN, without its rule"
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "schema",
+            "detail": "unknown member guards",
+            "path": "ops[0]"
+          }
+        ],
+        "outputs": [],
+        "reason": "schema at ops[0]: unknown member guards"
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:1eadf75531b5d5db6e9ce7b8e79d60be4ca413921b2f8b12665f4813e6d1a37a",
+            "act_id": "TEST-CN-LEI-10-2027",
+            "changes": [],
+            "findings": [],
+            "in_force_from": "2027-11-10T12:01:36Z",
+            "lapses": [],
+            "name": "TEST-CN-LEI-10-2027: EDITORIAL",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "entrenched",
+            "detail": "the act weakens obligation cn.d1, entrenched by TEST-CN, without its rule",
+            "path": "obligation:cn.d1"
+          }
+        ],
+        "outputs": [],
+        "reason": "entrenched at obligation:cn.d1: the act weakens obligation cn.d1, entrenched by TEST-CN, without its rule"
+      }
+    ],
+    "queries": [],
+    "snapshots": [
+      {
+        "at": "2027-05-12T12:01:22Z",
+        "snapshot": {
+          "at": "2027-05-12T12:01:22Z",
+          "classes": {
+            "instituicao_financeira": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "instituicao_financeira",
+                "label": "Instituição financeira",
+                "text": "Any institution the regulator authorizes."
+              },
+              "owner": "TEST-CN"
+            }
+          },
+          "digest": "sha256:66e507c99ee95dce07c16a95a8bf33607f6a0c83fba65c5a7bc587f82db51cd8",
+          "entrenched": [
+            "obligation:cn.d1",
+            "obligation:cn.d10",
+            "obligation:cn.d2",
+            "obligation:cn.d3",
+            "obligation:cn.d4",
+            "obligation:cn.d5",
+            "obligation:cn.d6",
+            "obligation:cn.d7",
+            "obligation:cn.d8",
+            "obligation:cn.d9"
+          ],
+          "excepted": {
+            "cn.d1": {
+              "cn.x": [
+                "instituicao_financeira"
+              ]
+            },
+            "cn.d10": {
+              "cn.y": [
+                "instituicao_financeira"
+              ]
+            }
+          },
+          "guards": {
+            "obligation:cn.d5": "any"
+          },
+          "lapsed": [],
+          "obligations": {
+            "cn.d1": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": {
+                  "attr": "cn.carteira",
+                  "op": ">=",
+                  "param": "p.lim"
+                },
+                "deadline": {
+                  "within_days": "p.prazo"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.d1",
+                "kind": "must_report",
+                "subject": "instituicao_financeira",
+                "text": "An institution whose portfolio reaches the limit reports within the deadline.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.d10": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": "always",
+                "choice": {
+                  "max": "p.same",
+                  "min": "p.same"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.d10",
+                "kind": "must_do",
+                "subject": "instituicao_financeira",
+                "text": "An institution reports a share of its book fixed by one bound.",
+                "tier": "parameterized"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.d2": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": "always",
+                "choice": {
+                  "max": "p.max",
+                  "min": "p.min"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.d2",
+                "kind": "must_do",
+                "subject": "instituicao_financeira",
+                "text": "An institution reports a share of its book within the bounds.",
+                "tier": "parameterized"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.d3": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": {
+                  "not": {
+                    "attr": "cn.carteira",
+                    "op": "<=",
+                    "param": "p.neg"
+                  }
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.d3",
+                "kind": "must_do",
+                "subject": "instituicao_financeira",
+                "text": "An institution whose portfolio is not at most the limit reports.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.d4": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": {
+                  "attr": "cn.carteira",
+                  "op": "==",
+                  "param": "p.eq"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.d4",
+                "kind": "must_do",
+                "subject": "instituicao_financeira",
+                "text": "An institution whose portfolio equals the limit reports.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.d5": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": {
+                  "attr": "cn.carteira",
+                  "op": ">=",
+                  "param": "p.strict"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.d5",
+                "kind": "must_do",
+                "subject": "instituicao_financeira",
+                "text": "An institution whose portfolio reaches the strict limit reports.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.d6": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": {
+                  "attr": "cn.carteira",
+                  "op": ">=",
+                  "param": "p.two"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.d6",
+                "kind": "must_do",
+                "subject": "instituicao_financeira",
+                "text": "Large institutions report.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.d7": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": {
+                  "attr": "cn.carteira",
+                  "op": "<",
+                  "param": "p.two"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.d7",
+                "kind": "must_do",
+                "subject": "instituicao_financeira",
+                "text": "Small institutions report too.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.d8": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": {
+                  "attr": "cn.carteira",
+                  "op": ">=",
+                  "param": "p.flip"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.d8",
+                "kind": "must_do",
+                "subject": "instituicao_financeira",
+                "text": "An institution whose portfolio reaches the limit reports.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.d9": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": {
+                  "attr": "cn.carteira",
+                  "op": ">=",
+                  "param": "p.later"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.d9",
+                "kind": "must_do",
+                "subject": "instituicao_financeira",
+                "text": "An institution whose portfolio reaches the later limit reports.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.x": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": {
+                  "attr": "cn.carteira",
+                  "op": ">=",
+                  "param": "p.xlim"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.x",
+                "kind": "must_do",
+                "overrides": [
+                  "cn.d1"
+                ],
+                "subject": "instituicao_financeira",
+                "text": "The largest institutions report elsewhere, not under cn.d1.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.y": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": "always",
+                "deadline": {
+                  "within_days": "p.xd"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.y",
+                "kind": "must_report",
+                "overrides": [
+                  "cn.d10"
+                ],
+                "subject": "instituicao_financeira",
+                "text": "Reporting within a deadline instead of the fixed share.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            }
+          },
+          "parameters": {
+            "p.eq": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.eq",
+                "kind": "amount",
+                "text": "A portfolio limit of the central bank's.",
+                "unit": "BRL",
+                "value": "50"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.flip": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.flip",
+                "kind": "amount",
+                "text": "A portfolio limit of the central bank's.",
+                "unit": "BRL",
+                "value": "100"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.later": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.later",
+                "kind": "amount",
+                "text": "A portfolio limit of the central bank's.",
+                "unit": "BRL",
+                "value": "100"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.lim": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.lim",
+                "kind": "amount",
+                "text": "A portfolio limit of the central bank's.",
+                "unit": "BRL",
+                "value": "100"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.max": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.max",
+                "kind": "ratio_bp",
+                "text": "A bound of the central bank's.",
+                "unit": "bp",
+                "value": "5000"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.min": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.min",
+                "kind": "ratio_bp",
+                "text": "A bound of the central bank's.",
+                "unit": "bp",
+                "value": "1000"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.neg": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.neg",
+                "kind": "amount",
+                "text": "A portfolio limit of the central bank's.",
+                "unit": "BRL",
+                "value": "70"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.prazo": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.prazo",
+                "kind": "days",
+                "text": "A deadline of the central bank's.",
+                "unit": "days",
+                "value": "15"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.same": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.same",
+                "kind": "ratio_bp",
+                "text": "A bound of the central bank's.",
+                "unit": "bp",
+                "value": "3000"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.strict": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.strict",
+                "kind": "amount",
+                "text": "A portfolio limit of the central bank's.",
+                "unit": "BRL",
+                "value": "100"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.two": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.two",
+                "kind": "amount",
+                "text": "A portfolio limit of the central bank's.",
+                "unit": "BRL",
+                "value": "100"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.xd": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.xd",
+                "kind": "days",
+                "text": "A deadline of the central bank's.",
+                "unit": "days",
+                "value": "10"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.xlim": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.xlim",
+                "kind": "amount",
+                "text": "A portfolio limit of the central bank's.",
+                "unit": "BRL",
+                "value": "1000"
+              },
+              "owner": "TEST-BCB"
+            }
+          },
+          "purposes_due": [],
+          "terms": {
+            "cn.acao": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "cn.acao",
+                "kind": "action",
+                "label": "Reportar",
+                "text": "Reporting to the congress."
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.carteira": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "cn.carteira",
+                "kind": "attribute",
+                "label": "Carteira",
+                "text": "The portfolio, in reais.",
+                "unit": "BRL"
+              },
+              "owner": "TEST-CN"
+            }
+          }
+        }
+      },
+      {
+        "at": "2027-08-11T12:01:20Z",
+        "snapshot": {
+          "at": "2027-08-11T12:01:20Z",
+          "classes": {
+            "instituicao_financeira": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "instituicao_financeira",
+                "label": "Instituição financeira",
+                "text": "Any institution the regulator authorizes."
+              },
+              "owner": "TEST-CN"
+            }
+          },
+          "digest": "sha256:c83f668363914b54a207274e9d3d58159493067fdccb64c579d6a5e0b5191fdc",
+          "entrenched": [
+            "obligation:cn.d1",
+            "obligation:cn.d10",
+            "obligation:cn.d2",
+            "obligation:cn.d3",
+            "obligation:cn.d4",
+            "obligation:cn.d5",
+            "obligation:cn.d6",
+            "obligation:cn.d7",
+            "obligation:cn.d8",
+            "obligation:cn.d9"
+          ],
+          "excepted": {
+            "cn.d1": {
+              "cn.x": [
+                "instituicao_financeira"
+              ]
+            },
+            "cn.d10": {
+              "cn.y": [
+                "instituicao_financeira"
+              ]
+            }
+          },
+          "guards": {
+            "obligation:cn.d1": "any",
+            "obligation:cn.d5": "any"
+          },
+          "lapsed": [],
+          "obligations": {
+            "cn.d1": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": {
+                  "attr": "cn.carteira",
+                  "op": ">=",
+                  "param": "p.lim"
+                },
+                "deadline": {
+                  "within_days": "p.prazo"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.d1",
+                "kind": "must_report",
+                "subject": "instituicao_financeira",
+                "text": "An institution whose portfolio reaches the limit reports within the deadline.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.d10": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": "always",
+                "choice": {
+                  "max": "p.same",
+                  "min": "p.same"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.d10",
+                "kind": "must_do",
+                "subject": "instituicao_financeira",
+                "text": "An institution reports a share of its book fixed by one bound.",
+                "tier": "parameterized"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.d2": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": "always",
+                "choice": {
+                  "max": "p.max",
+                  "min": "p.min"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.d2",
+                "kind": "must_do",
+                "subject": "instituicao_financeira",
+                "text": "An institution reports a share of its book within the bounds.",
+                "tier": "parameterized"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.d3": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": {
+                  "not": {
+                    "attr": "cn.carteira",
+                    "op": "<=",
+                    "param": "p.neg"
+                  }
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.d3",
+                "kind": "must_do",
+                "subject": "instituicao_financeira",
+                "text": "An institution whose portfolio is not at most the limit reports.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.d4": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": {
+                  "attr": "cn.carteira",
+                  "op": "==",
+                  "param": "p.eq"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.d4",
+                "kind": "must_do",
+                "subject": "instituicao_financeira",
+                "text": "An institution whose portfolio equals the limit reports.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.d5": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": {
+                  "attr": "cn.carteira",
+                  "op": ">=",
+                  "param": "p.strict"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.d5",
+                "kind": "must_do",
+                "subject": "instituicao_financeira",
+                "text": "An institution whose portfolio reaches the strict limit reports.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.d6": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": {
+                  "attr": "cn.carteira",
+                  "op": ">=",
+                  "param": "p.two"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.d6",
+                "kind": "must_do",
+                "subject": "instituicao_financeira",
+                "text": "Large institutions report.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.d7": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": {
+                  "attr": "cn.carteira",
+                  "op": "<",
+                  "param": "p.two"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.d7",
+                "kind": "must_do",
+                "subject": "instituicao_financeira",
+                "text": "Small institutions report too.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.d8": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": {
+                  "attr": "cn.carteira",
+                  "op": ">=",
+                  "param": "p.flip"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.d8",
+                "kind": "must_do",
+                "subject": "instituicao_financeira",
+                "text": "An institution whose portfolio reaches the limit reports.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.d9": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": {
+                  "attr": "cn.carteira",
+                  "op": ">=",
+                  "param": "p.later"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.d9",
+                "kind": "must_do",
+                "subject": "instituicao_financeira",
+                "text": "An institution whose portfolio reaches the later limit reports.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.x": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": {
+                  "attr": "cn.carteira",
+                  "op": ">=",
+                  "param": "p.xlim"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.x",
+                "kind": "must_do",
+                "overrides": [
+                  "cn.d1"
+                ],
+                "subject": "instituicao_financeira",
+                "text": "The largest institutions report elsewhere, not under cn.d1.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.y": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": "always",
+                "deadline": {
+                  "within_days": "p.xd"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.y",
+                "kind": "must_report",
+                "overrides": [
+                  "cn.d10"
+                ],
+                "subject": "instituicao_financeira",
+                "text": "Reporting within a deadline instead of the fixed share.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            }
+          },
+          "parameters": {
+            "p.eq": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.eq",
+                "kind": "amount",
+                "text": "A portfolio limit of the central bank's.",
+                "unit": "BRL",
+                "value": "50"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.flip": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.flip",
+                "kind": "amount",
+                "text": "A portfolio limit of the central bank's.",
+                "unit": "BRL",
+                "value": "100"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.later": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.later",
+                "kind": "amount",
+                "text": "A portfolio limit of the central bank's.",
+                "unit": "BRL",
+                "value": "100"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.lim": {
+              "act": "TEST-BCB-RES-2-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.lim",
+                "kind": "amount",
+                "text": "A portfolio limit of the central bank's.",
+                "unit": "BRL",
+                "value": "50"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.max": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.max",
+                "kind": "ratio_bp",
+                "text": "A bound of the central bank's.",
+                "unit": "bp",
+                "value": "5000"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.min": {
+              "act": "TEST-BCB-RES-6-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.min",
+                "kind": "ratio_bp",
+                "text": "A bound of the central bank's.",
+                "unit": "bp",
+                "value": "2000"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.neg": {
+              "act": "TEST-BCB-RES-8-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.neg",
+                "kind": "amount",
+                "text": "A portfolio limit of the central bank's.",
+                "unit": "BRL",
+                "value": "60"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.prazo": {
+              "act": "TEST-BCB-RES-4-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.prazo",
+                "kind": "days",
+                "text": "A deadline of the central bank's.",
+                "unit": "days",
+                "value": "10"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.same": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.same",
+                "kind": "ratio_bp",
+                "text": "A bound of the central bank's.",
+                "unit": "bp",
+                "value": "3000"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.strict": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.strict",
+                "kind": "amount",
+                "text": "A portfolio limit of the central bank's.",
+                "unit": "BRL",
+                "value": "100"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.two": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.two",
+                "kind": "amount",
+                "text": "A portfolio limit of the central bank's.",
+                "unit": "BRL",
+                "value": "100"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.xd": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.xd",
+                "kind": "days",
+                "text": "A deadline of the central bank's.",
+                "unit": "days",
+                "value": "10"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.xlim": {
+              "act": "TEST-BCB-RES-13-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.xlim",
+                "kind": "amount",
+                "text": "A portfolio limit of the central bank's.",
+                "unit": "BRL",
+                "value": "2000"
+              },
+              "owner": "TEST-BCB"
+            }
+          },
+          "purposes_due": [],
+          "terms": {
+            "cn.acao": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "cn.acao",
+                "kind": "action",
+                "label": "Reportar",
+                "text": "Reporting to the congress."
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.carteira": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "cn.carteira",
+                "kind": "attribute",
+                "label": "Carteira",
+                "text": "The portfolio, in reais.",
+                "unit": "BRL"
+              },
+              "owner": "TEST-CN"
+            }
+          }
+        }
+      },
+      {
+        "at": "2027-11-11T12:01:37Z",
+        "snapshot": {
+          "at": "2027-11-11T12:01:37Z",
+          "classes": {
+            "instituicao_financeira": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "instituicao_financeira",
+                "label": "Instituição financeira",
+                "text": "Any institution the regulator authorizes."
+              },
+              "owner": "TEST-CN"
+            }
+          },
+          "digest": "sha256:ba85aa3e17763410fed540e532122cc9d8bc4ba890ba65a6554fc5ada42daa61",
+          "entrenched": [
+            "obligation:cn.d1",
+            "obligation:cn.d10",
+            "obligation:cn.d2",
+            "obligation:cn.d3",
+            "obligation:cn.d4",
+            "obligation:cn.d5",
+            "obligation:cn.d6",
+            "obligation:cn.d7",
+            "obligation:cn.d8",
+            "obligation:cn.d9"
+          ],
+          "excepted": {
+            "cn.d1": {
+              "cn.x": [
+                "instituicao_financeira"
+              ]
+            },
+            "cn.d10": {
+              "cn.y": [
+                "instituicao_financeira"
+              ]
+            }
+          },
+          "guards": {
+            "obligation:cn.d1": "any",
+            "obligation:cn.d5": "any"
+          },
+          "lapsed": [],
+          "obligations": {
+            "cn.d1": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": {
+                  "attr": "cn.carteira",
+                  "op": ">=",
+                  "param": "p.lim"
+                },
+                "deadline": {
+                  "within_days": "p.prazo"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.d1",
+                "kind": "must_report",
+                "subject": "instituicao_financeira",
+                "text": "An institution whose portfolio reaches the limit reports within the deadline.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.d10": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": "always",
+                "choice": {
+                  "max": "p.same",
+                  "min": "p.same"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.d10",
+                "kind": "must_do",
+                "subject": "instituicao_financeira",
+                "text": "An institution reports a share of its book fixed by one bound.",
+                "tier": "parameterized"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.d2": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": "always",
+                "choice": {
+                  "max": "p.max",
+                  "min": "p.min"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.d2",
+                "kind": "must_do",
+                "subject": "instituicao_financeira",
+                "text": "An institution reports a share of its book within the bounds.",
+                "tier": "parameterized"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.d3": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": {
+                  "not": {
+                    "attr": "cn.carteira",
+                    "op": "<=",
+                    "param": "p.neg"
+                  }
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.d3",
+                "kind": "must_do",
+                "subject": "instituicao_financeira",
+                "text": "An institution whose portfolio is not at most the limit reports.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.d4": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": {
+                  "attr": "cn.carteira",
+                  "op": "==",
+                  "param": "p.eq"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.d4",
+                "kind": "must_do",
+                "subject": "instituicao_financeira",
+                "text": "An institution whose portfolio equals the limit reports.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.d5": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": {
+                  "attr": "cn.carteira",
+                  "op": ">=",
+                  "param": "p.strict"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.d5",
+                "kind": "must_do",
+                "subject": "instituicao_financeira",
+                "text": "An institution whose portfolio reaches the strict limit reports.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.d6": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": {
+                  "attr": "cn.carteira",
+                  "op": ">=",
+                  "param": "p.two"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.d6",
+                "kind": "must_do",
+                "subject": "instituicao_financeira",
+                "text": "Large institutions report.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.d7": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": {
+                  "attr": "cn.carteira",
+                  "op": "<",
+                  "param": "p.two"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.d7",
+                "kind": "must_do",
+                "subject": "instituicao_financeira",
+                "text": "Small institutions report too.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.d8": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": {
+                  "attr": "cn.carteira",
+                  "op": ">=",
+                  "param": "p.flip"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.d8",
+                "kind": "must_do",
+                "subject": "instituicao_financeira",
+                "text": "An institution whose portfolio reaches the limit reports.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.d9": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": {
+                  "attr": "cn.carteira",
+                  "op": ">=",
+                  "param": "p.later"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.d9",
+                "kind": "must_do",
+                "subject": "instituicao_financeira",
+                "text": "An institution whose portfolio reaches the later limit reports.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.x": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": {
+                  "attr": "cn.carteira",
+                  "op": ">=",
+                  "param": "p.xlim"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.x",
+                "kind": "must_do",
+                "overrides": [
+                  "cn.d1"
+                ],
+                "subject": "instituicao_financeira",
+                "text": "The largest institutions report elsewhere, not under cn.d1.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.y": {
+              "act": "TEST-CN-LEI-2-2027",
+              "object": {
+                "action": "cn.acao",
+                "applies_if": "always",
+                "deadline": {
+                  "within_days": "p.xd"
+                },
+                "domain": "reporte",
+                "evidence": "filing",
+                "id": "cn.y",
+                "kind": "must_report",
+                "overrides": [
+                  "cn.d10"
+                ],
+                "subject": "instituicao_financeira",
+                "text": "Reporting within a deadline instead of the fixed share.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            }
+          },
+          "parameters": {
+            "p.eq": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.eq",
+                "kind": "amount",
+                "text": "A portfolio limit of the central bank's.",
+                "unit": "BRL",
+                "value": "50"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.flip": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.flip",
+                "kind": "amount",
+                "text": "A portfolio limit of the central bank's.",
+                "unit": "BRL",
+                "value": "100"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.later": {
+              "act": "TEST-BCB-RES-17-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.later",
+                "kind": "amount",
+                "text": "A portfolio limit of the central bank's.",
+                "unit": "BRL",
+                "value": "50"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.lim": {
+              "act": "TEST-BCB-RES-2-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.lim",
+                "kind": "amount",
+                "text": "A portfolio limit of the central bank's.",
+                "unit": "BRL",
+                "value": "50"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.max": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.max",
+                "kind": "ratio_bp",
+                "text": "A bound of the central bank's.",
+                "unit": "bp",
+                "value": "5000"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.min": {
+              "act": "TEST-BCB-RES-6-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.min",
+                "kind": "ratio_bp",
+                "text": "A bound of the central bank's.",
+                "unit": "bp",
+                "value": "2000"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.neg": {
+              "act": "TEST-BCB-RES-8-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.neg",
+                "kind": "amount",
+                "text": "A portfolio limit of the central bank's.",
+                "unit": "BRL",
+                "value": "60"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.prazo": {
+              "act": "TEST-BCB-RES-4-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.prazo",
+                "kind": "days",
+                "text": "A deadline of the central bank's.",
+                "unit": "days",
+                "value": "10"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.same": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.same",
+                "kind": "ratio_bp",
+                "text": "A bound of the central bank's.",
+                "unit": "bp",
+                "value": "3000"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.strict": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.strict",
+                "kind": "amount",
+                "text": "A portfolio limit of the central bank's.",
+                "unit": "BRL",
+                "value": "100"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.two": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.two",
+                "kind": "amount",
+                "text": "A portfolio limit of the central bank's.",
+                "unit": "BRL",
+                "value": "100"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.xd": {
+              "act": "TEST-BCB-RES-1-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.xd",
+                "kind": "days",
+                "text": "A deadline of the central bank's.",
+                "unit": "days",
+                "value": "10"
+              },
+              "owner": "TEST-BCB"
+            },
+            "p.xlim": {
+              "act": "TEST-BCB-RES-13-2027",
+              "object": {
+                "domain": "reporte",
+                "id": "p.xlim",
+                "kind": "amount",
+                "text": "A portfolio limit of the central bank's.",
+                "unit": "BRL",
+                "value": "2000"
+              },
+              "owner": "TEST-BCB"
+            }
+          },
+          "purposes_due": [],
+          "terms": {
+            "cn.acao": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "cn.acao",
+                "kind": "action",
+                "label": "Reportar",
+                "text": "Reporting to the congress."
+              },
+              "owner": "TEST-CN"
+            },
+            "cn.carteira": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "cn.carteira",
+                "kind": "attribute",
+                "label": "Carteira",
+                "text": "The portfolio, in reais.",
+                "unit": "BRL"
+              },
+              "owner": "TEST-CN"
+            }
+          }
+        }
+      }
+    ]
+  },
+  "network": "rp:vectors"
+}

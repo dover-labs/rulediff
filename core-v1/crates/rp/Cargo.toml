@@ -1,0 +1,10 @@
+[package]
+name = "rp"
+description = "RuleDiff v1 reference core: native acts as diffs, drafting checks, snapshots, impact names, oracle, and interpretation layers"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+envelope.workspace = true

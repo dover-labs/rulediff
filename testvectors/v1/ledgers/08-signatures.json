@@ -1,0 +1,575 @@
+{
+  "about": "Drafts 10 to 12 §2: keys of small order (the identity, and a point of order 2) or with a non-canonical encoding are refused at every place they are listed (an issuer's and a census source's at genesis, an issuer's in a rotation), and signatures that strict verification refuses are refused under C1: S + L, non-canonical base64, a small-order R, and a signature only the cofactored equation accepts.",
+  "entries": [
+    {
+      "note": "refused: the genesis lists a key of small order (the identity), under which anyone could sign for a lenient verifier",
+      "record": {
+        "census_sources": [
+          "dc9eb13143583d8184b733dc60acd06fc42a3e4db8efca0b768fab380abcbbe2"
+        ],
+        "created_at": "2027-02-01T12:00:00Z",
+        "issuers": [
+          {
+            "id": "TEST-BCB",
+            "instruments": [
+              "RES"
+            ],
+            "keys": [
+              "855e2d719fee2f0bb0b524fbb457ec9ae33694aae964fa4b5dad5300f0347fc8",
+              "0100000000000000000000000000000000000000000000000000000000000000"
+            ],
+            "name": "Banco Central (teste)",
+            "rank": "1",
+            "threshold": "1"
+          }
+        ],
+        "network": "rp:vectors",
+        "schema": "rp.genesis/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "P1Tqd4ImW9zW0gZWCNElUNE+W6Uulq1FCOuCB+SMo209vsU3nmU3XMT6rbXmpu3ujVHFlRdzA1G1K2k4TbTtAg=="
+          }
+        ]
+      },
+      "time": "2027-02-01T12:00:00Z"
+    },
+    {
+      "note": "refused: the genesis lists a census source key of small order",
+      "record": {
+        "census_sources": [
+          "0100000000000000000000000000000000000000000000000000000000000000"
+        ],
+        "created_at": "2027-02-01T12:00:00Z",
+        "issuers": [
+          {
+            "id": "TEST-BCB",
+            "instruments": [
+              "RES"
+            ],
+            "keys": [
+              "855e2d719fee2f0bb0b524fbb457ec9ae33694aae964fa4b5dad5300f0347fc8"
+            ],
+            "name": "Banco Central (teste)",
+            "rank": "1",
+            "threshold": "1"
+          }
+        ],
+        "network": "rp:vectors",
+        "schema": "rp.genesis/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "Uyrr5vIrGCcUKUhH77/yiTo76Le9IOzw/5D2BE15Jh9OwrDK15NvXjHOqdU/J0rA2E9hfK/1s5s4WWJL+qoPDQ=="
+          }
+        ]
+      },
+      "time": "2027-02-01T12:00:00Z"
+    },
+    {
+      "note": "refused: the genesis lists a census source key whose encoding is not canonical (draft 12)",
+      "record": {
+        "census_sources": [
+          "f0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f"
+        ],
+        "created_at": "2027-02-01T12:00:00Z",
+        "issuers": [
+          {
+            "id": "TEST-BCB",
+            "instruments": [
+              "RES"
+            ],
+            "keys": [
+              "855e2d719fee2f0bb0b524fbb457ec9ae33694aae964fa4b5dad5300f0347fc8"
+            ],
+            "name": "Banco Central (teste)",
+            "rank": "1",
+            "threshold": "1"
+          }
+        ],
+        "network": "rp:vectors",
+        "schema": "rp.genesis/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "ZbYuHPKiGL/oNNnBMpkGlevWfxHWoqxWbLwqrHMNHIjQkUZyGAsJfYlDG0SF3ntk93TqPcmq8ec7Zm7hmxVQCw=="
+          }
+        ]
+      },
+      "time": "2027-02-01T12:00:00Z"
+    },
+    {
+      "note": "refused: the genesis lists a key of order 2, a small-order point other than the identity (draft 12)",
+      "record": {
+        "census_sources": [
+          "dc9eb13143583d8184b733dc60acd06fc42a3e4db8efca0b768fab380abcbbe2"
+        ],
+        "created_at": "2027-02-01T12:00:00Z",
+        "issuers": [
+          {
+            "id": "TEST-BCB",
+            "instruments": [
+              "RES"
+            ],
+            "keys": [
+              "855e2d719fee2f0bb0b524fbb457ec9ae33694aae964fa4b5dad5300f0347fc8",
+              "ecffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f"
+            ],
+            "name": "Banco Central (teste)",
+            "rank": "1",
+            "threshold": "1"
+          }
+        ],
+        "network": "rp:vectors",
+        "schema": "rp.genesis/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "8mPQcEGTRrjfqcObmsavmdnoHAorM79zy7OkW8hiotrVYw19zTZkfVgbwyrS2EufijeulaNkl22tKrkpHhllCg=="
+          }
+        ]
+      },
+      "time": "2027-02-01T12:00:00Z"
+    },
+    {
+      "note": "refused: the genesis lists a key whose encoding is not canonical (a point's y plus p)",
+      "record": {
+        "census_sources": [
+          "dc9eb13143583d8184b733dc60acd06fc42a3e4db8efca0b768fab380abcbbe2"
+        ],
+        "created_at": "2027-02-01T12:00:00Z",
+        "issuers": [
+          {
+            "id": "TEST-BCB",
+            "instruments": [
+              "RES"
+            ],
+            "keys": [
+              "855e2d719fee2f0bb0b524fbb457ec9ae33694aae964fa4b5dad5300f0347fc8",
+              "f0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f"
+            ],
+            "name": "Banco Central (teste)",
+            "rank": "1",
+            "threshold": "1"
+          }
+        ],
+        "network": "rp:vectors",
+        "schema": "rp.genesis/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "oE8AQ/K90jnAYDsizEQfXsp4CDk8ND2NwrnG6+emgOWs2VdBwE4vAFm1U8XWC5KnD+Pd1t0vMGdBpapzzGJXDA=="
+          }
+        ]
+      },
+      "time": "2027-02-01T12:00:00Z"
+    },
+    {
+      "note": "genesis: one issuer, one key",
+      "record": {
+        "census_sources": [
+          "dc9eb13143583d8184b733dc60acd06fc42a3e4db8efca0b768fab380abcbbe2"
+        ],
+        "created_at": "2027-02-01T12:00:00Z",
+        "issuers": [
+          {
+            "id": "TEST-BCB",
+            "instruments": [
+              "RES"
+            ],
+            "keys": [
+              "855e2d719fee2f0bb0b524fbb457ec9ae33694aae964fa4b5dad5300f0347fc8"
+            ],
+            "name": "Banco Central (teste)",
+            "rank": "1",
+            "threshold": "1"
+          }
+        ],
+        "network": "rp:vectors",
+        "schema": "rp.genesis/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "gorKCN71Tn5oFQDPHqGW4dUZdZ5uFsnF+TpnHQAtH1FOYlcIWo+9tqGv0VZVe2irYM/8ePbfE9V0aPev5fQfDA=="
+          }
+        ]
+      },
+      "time": "2027-02-01T12:00:00Z"
+    },
+    {
+      "note": "refused (signature): the signature with S + L; anyone can make it from a valid one, and a verifier that skips S < L accepts it",
+      "record": {
+        "act_id": "TEST-BCB-RES-1-2027",
+        "in_force_from": "2027-02-02T12:01:40Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "1",
+        "ops": [
+          {
+            "class": {
+              "id": "bcb.a",
+              "label": "A",
+              "text": "A test class."
+            },
+            "op": "put_class"
+          }
+        ],
+        "published_at": "2027-02-01T12:01:40Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "N4hywm+zibZKjcKVx08eaGwSsVu5Pr862SgN4pwNutZBh24nbCVAxcOM8A2fB3fk1T9NaCUWEJV9nzh/8hBrHw=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:01:40Z"
+    },
+    {
+      "note": "refused (signature): the same signature in base64 whose unused bits are not zero; anyone can make it, and a lenient decoder reads the same 64 bytes",
+      "record": {
+        "act_id": "TEST-BCB-RES-1-2027",
+        "in_force_from": "2027-02-02T12:01:40Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "1",
+        "ops": [
+          {
+            "class": {
+              "id": "bcb.a",
+              "label": "A",
+              "text": "A test class."
+            },
+            "op": "put_class"
+          }
+        ],
+        "published_at": "2027-02-01T12:01:40Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "N4hywm+zibZKjcKVx08eaGwSsVu5Pr862SgN4pwNutZUs3jKUcItbe3v+GrADZjP1T9NaCUWEJV9nzh/8hBrD1=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:01:40Z"
+    },
+    {
+      "note": "refused (signature): a signature the key holder made with R of small order (the identity) and S = k·a, which both equations accept; only the small-order check refuses it",
+      "record": {
+        "act_id": "TEST-BCB-RES-1-2027",
+        "in_force_from": "2027-02-02T12:01:40Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "1",
+        "ops": [
+          {
+            "class": {
+              "id": "bcb.a",
+              "label": "A",
+              "text": "A test class."
+            },
+            "op": "put_class"
+          }
+        ],
+        "published_at": "2027-02-01T12:01:40Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACtSzfngeg1XXqeHTGERWRvBcWisOHayHfrWlUCnpmOAQ=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:01:40Z"
+    },
+    {
+      "note": "refused (signature): a signature the key holder made with R carrying a torsion point of order 8; the cofactored equation accepts it and the cofactorless one does not, so two verifiers would split",
+      "record": {
+        "act_id": "TEST-BCB-RES-1-2027",
+        "in_force_from": "2027-02-02T12:01:40Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "1",
+        "ops": [
+          {
+            "class": {
+              "id": "bcb.a",
+              "label": "A",
+              "text": "A test class."
+            },
+            "op": "put_class"
+          }
+        ],
+        "published_at": "2027-02-01T12:01:40Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "J25V6ktYG7cPOwsecpQCOhlWTbvjY8WWO28NvqMb5gIVsZDH5OHVyS06eXqpTmoAxCNPdxfeB8x17W4R0yIMCw=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:01:40Z"
+    },
+    {
+      "note": "the same act, signed as it should be",
+      "record": {
+        "act_id": "TEST-BCB-RES-1-2027",
+        "in_force_from": "2027-02-02T12:01:40Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "1",
+        "ops": [
+          {
+            "class": {
+              "id": "bcb.a",
+              "label": "A",
+              "text": "A test class."
+            },
+            "op": "put_class"
+          }
+        ],
+        "published_at": "2027-02-01T12:01:40Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "N4hywm+zibZKjcKVx08eaGwSsVu5Pr862SgN4pwNutZUs3jKUcItbe3v+GrADZjP1T9NaCUWEJV9nzh/8hBrDw=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:01:40Z"
+    },
+    {
+      "note": "refused: a rotation to a valid key and one whose encoding is not canonical (draft 12)",
+      "record": {
+        "at": "2027-02-01T12:01:49Z",
+        "issuer": "TEST-BCB",
+        "keys": [
+          "e954cf4652e6a02c66717318d27c67fc0ccd8b809cca9944f8453ed18884b784",
+          "f0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f"
+        ],
+        "network": "rp:vectors",
+        "schema": "rp.issuer-keys/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "9XLgkeT7PxAFPfUp6ukTQBq4jZ/PS/amXx4de/2xp2woxH7No20vg6ccw02aCiRwc+LxQjaObBUHeeV3A+VzDQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:c431acacf56e7cffbde70bc115af2fd97b2ef5ba090c8bf6874774c70ce29143",
+            "value": "a+mwOOK9zmwbH+USXActveA71nWNDdFUlr6iXLOeuF76IvlCv5GEkFknlu0xFKYmHh4XH20PgVYIvOew0VEMAA=="
+          }
+        ],
+        "threshold": "1"
+      },
+      "time": "2027-02-01T12:01:49Z"
+    },
+    {
+      "note": "refused: a rotation to a valid key and one of small order, signed by the old key and the valid new one: refused for the small-order key alone",
+      "record": {
+        "at": "2027-02-01T12:01:50Z",
+        "issuer": "TEST-BCB",
+        "keys": [
+          "e954cf4652e6a02c66717318d27c67fc0ccd8b809cca9944f8453ed18884b784",
+          "0100000000000000000000000000000000000000000000000000000000000000"
+        ],
+        "network": "rp:vectors",
+        "schema": "rp.issuer-keys/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "YlV0d+hbJT11x3bQzuHxMvbF3+3lZg9qkxUd9O6AC3n/8AjPDZx798mhPkLqA77gT8XHQDyzSi5b3F2GVU5JDg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:c431acacf56e7cffbde70bc115af2fd97b2ef5ba090c8bf6874774c70ce29143",
+            "value": "2mHgdWjg7GZ5xMF4vzfrd1X6fchtSgHIKjILib82NrxjFS7KrgG+zqk3UBGlAfED9HCVtjrF58wHFAnADiuiCg=="
+          }
+        ],
+        "threshold": "1"
+      },
+      "time": "2027-02-01T12:01:50Z"
+    },
+    {
+      "note": "the same rotation without it, accepted",
+      "record": {
+        "at": "2027-02-01T12:01:51Z",
+        "issuer": "TEST-BCB",
+        "keys": [
+          "e954cf4652e6a02c66717318d27c67fc0ccd8b809cca9944f8453ed18884b784"
+        ],
+        "network": "rp:vectors",
+        "schema": "rp.issuer-keys/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "wDjA0gTNLALt41bkW1APHyjFWVNtG/njxfPpbapBUzIKqgcTThttmSiFjc2oUdqVWMMcTlQMWaHBFasJlhfuDA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:c431acacf56e7cffbde70bc115af2fd97b2ef5ba090c8bf6874774c70ce29143",
+            "value": "z7pfu98aXFtrM9ovHiVijp858Vl45gedSG902IfuL8WVRtiv5CMeoRX8nEm/tArlqzC4IU4WSL5v6o9cSOi/CA=="
+          }
+        ],
+        "threshold": "1"
+      },
+      "time": "2027-02-01T12:01:51Z"
+    }
+  ],
+  "expect": {
+    "diffs": [],
+    "entries": [
+      {
+        "accepted": false,
+        "outputs": [],
+        "reason": "invalid public key"
+      },
+      {
+        "accepted": false,
+        "outputs": [],
+        "reason": "invalid public key"
+      },
+      {
+        "accepted": false,
+        "outputs": [],
+        "reason": "invalid public key"
+      },
+      {
+        "accepted": false,
+        "outputs": [],
+        "reason": "invalid public key"
+      },
+      {
+        "accepted": false,
+        "outputs": [],
+        "reason": "invalid public key"
+      },
+      {
+        "accepted": true,
+        "outputs": []
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "signature",
+            "detail": "a signature fails",
+            "path": "act"
+          }
+        ],
+        "outputs": [],
+        "reason": "signature at act: a signature fails"
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "signature",
+            "detail": "a signature fails",
+            "path": "act"
+          }
+        ],
+        "outputs": [],
+        "reason": "signature at act: a signature fails"
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "signature",
+            "detail": "a signature fails",
+            "path": "act"
+          }
+        ],
+        "outputs": [],
+        "reason": "signature at act: a signature fails"
+      },
+      {
+        "accepted": false,
+        "findings": [
+          {
+            "code": "signature",
+            "detail": "a signature fails",
+            "path": "act"
+          }
+        ],
+        "outputs": [],
+        "reason": "signature at act: a signature fails"
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:a335a88f1c462e8efc16059f442b696525ca0025c6463c9f038696be880e052b",
+            "act_id": "TEST-BCB-RES-1-2027",
+            "changes": [
+              {
+                "change": "created",
+                "fields": [],
+                "id": "bcb.a",
+                "kind": "class",
+                "substantive": true
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-02-02T12:01:40Z",
+            "lapses": [],
+            "name": "TEST-BCB-RES-1-2027: ESTRUTURAL",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": false,
+        "outputs": [],
+        "reason": "invalid public key"
+      },
+      {
+        "accepted": false,
+        "outputs": [],
+        "reason": "invalid public key"
+      },
+      {
+        "accepted": true,
+        "outputs": []
+      }
+    ],
+    "queries": [],
+    "snapshots": []
+  },
+  "network": "rp:vectors"
+}

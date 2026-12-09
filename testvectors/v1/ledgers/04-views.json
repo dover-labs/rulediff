@@ -1,0 +1,3325 @@
+{
+  "about": "Verbs and names: census and newness each deciding an order; FIXA, AMPLIA, REDUZ (amount and set), FIXA for a domain change and for an unordered set, CONDICIONA, EXIGE (action change, creation), VEDA (kind change); oracle answers through any, not, a literal comparison, and unknown values.",
+  "entries": [
+    {
+      "note": "genesis",
+      "record": {
+        "census_sources": [
+          "dc9eb13143583d8184b733dc60acd06fc42a3e4db8efca0b768fab380abcbbe2"
+        ],
+        "created_at": "2027-02-01T12:00:00Z",
+        "issuers": [
+          {
+            "entrenchment": {
+              "delay": "P90D",
+              "majority_bp": "6000",
+              "members": "100"
+            },
+            "id": "TEST-CN",
+            "instruments": [
+              "LEI"
+            ],
+            "keys": [
+              "ad0739494d8214326e6384185f4ff753706f21d6c309ce4325709b5272b3ff44",
+              "b197207799e2b49ca137ec43f3f5759a8e4edb76e56faaab460504e9f77ec747",
+              "302ae67d6af44b94ca3599c4c271d2bddc28f4a900dc3a116d3d321aea517ce0"
+            ],
+            "name": "Congresso (teste)",
+            "rank": "3",
+            "threshold": "2"
+          },
+          {
+            "id": "TEST-BCB",
+            "instruments": [
+              "RES",
+              "CIRC"
+            ],
+            "keys": [
+              "855e2d719fee2f0bb0b524fbb457ec9ae33694aae964fa4b5dad5300f0347fc8",
+              "9edd4b59865bc9c44d4c42d3678a4e5aa75062a0fb6e60f4575f3c4d6348edd4",
+              "67b1130eff0616573b091c6d590a01ae8e5046ef99f6d7b1187ddc8ac6268574"
+            ],
+            "name": "Banco Central (teste)",
+            "rank": "1",
+            "threshold": "2"
+          },
+          {
+            "entrenchment": {
+              "delay": "P30D",
+              "majority_bp": "8000",
+              "members": "5"
+            },
+            "id": "TEST-CVM",
+            "instruments": [
+              "RES"
+            ],
+            "keys": [
+              "146b6b6e044867028ae9d0627393b0e76f264dfb508083f0a115ac18849d76a0"
+            ],
+            "name": "Comissão de Valores (teste)",
+            "rank": "1",
+            "threshold": "1"
+          }
+        ],
+        "network": "rp:vectors",
+        "schema": "rp.genesis/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "8H0Cg0PdlwY6cXV3bCG3fXdwOpasySL1SxgB4RQXCCbP8gAp81mHgawiJz3ExnEDiNv1zFlOhiRpKG2aEjnwDA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "8g9cRX+JegDQYm2stCylMkyqTTIhmk2xrld4iW2uX+QG/RpYQfdL1pDFqs2Pe2KVZP3wg1LVkmC/x4P2N/ZyCg=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "qKbzoC8jippX5vcEA66vjWTJmlADzbcynXFPWUyCrd+LUa24d/F41afTgk9MNFZ+cwotxbR3wMQ0OAOUvOw9DA=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "x/zwvh5YLxzcWjELxs/CCILvrDTxoPwbO4dBJBINYcIwwicnlPFgCe7rYSVZP7+a1e7lz745fggTXY8cwkmnDQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:fe1cb49fff6aaa1a42ffb6637f82c7747dbab7f285338df8bb308160887a76e9",
+            "value": "Q7KOp2+LAcufyCLDka0fznoxd9FxXVd0tqxFumT6ZwAflyu0Df3Ejh/JLLqoTWq4fD5G/zBtQspuV7aJErX5Dw=="
+          }
+        ]
+      },
+      "time": "2027-02-01T12:00:00Z"
+    },
+    {
+      "note": "the founding law",
+      "record": {
+        "act_id": "TEST-CN-LEI-1-2027",
+        "enactment": {
+          "abstentions": "0",
+          "body": "Plenário (teste)",
+          "members": "100",
+          "record_ref": "vote-record-test",
+          "votes_against": "0",
+          "votes_for": "51"
+        },
+        "in_force_from": "2027-02-02T12:01:00Z",
+        "instrument": "LEI",
+        "issuer": "TEST-CN",
+        "network": "rp:vectors",
+        "number": "1",
+        "ops": [
+          {
+            "class": {
+              "id": "instituicao_financeira",
+              "label": "Instituição financeira",
+              "text": "Any institution the regulator authorizes to operate."
+            },
+            "op": "put_class"
+          },
+          {
+            "class": {
+              "id": "credor_autorizado",
+              "label": "Credor autorizado",
+              "parent": "instituicao_financeira",
+              "text": "An institution authorized to lend."
+            },
+            "op": "put_class"
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "compartilhar_dados_sem_consentimento",
+              "kind": "action",
+              "label": "Compartilhar dados sem consentimento",
+              "text": "Passing a customer's personal data to a third party without the customer's consent."
+            }
+          },
+          {
+            "obligation": {
+              "action": "compartilhar_dados_sem_consentimento",
+              "applies_if": "always",
+              "domain": "privacidade",
+              "evidence": "log",
+              "id": "cn.sigilo",
+              "kind": "must_not",
+              "subject": "instituicao_financeira",
+              "text": "A financial institution does not pass a customer's personal data to a third party without the customer's consent.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          }
+        ],
+        "published_at": "2027-02-01T12:01:00Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "consent-complaints",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-02-01T12:01:00Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Customer data stays with the customer unless the customer consents."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:0bcbcdfe20905e21e20190ca3f826eeaaf45f4c269640ed1bea89596de1499d8",
+            "value": "s4ZrWNPDNI0B9EgUXlfl7xWw0iqRIY05uOgQA16P6m2eMnokb3yOf33OTLKvEApvDsX6J2z2AYHi2o2FJuWaBQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:b460bcb8d4925e9b6a95840c206e95943e85844351d6822e9a23f1ef1e7f0bd2",
+            "value": "/JR0taaeVpEqbnIgWz564w3QQVMHzZJwfsO0KIcpO8bq3TkolBtetTOGs8r/4nqZOVzNh8/NI5Q26BItoatBAg=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:01:00Z"
+    },
+    {
+      "note": "the census: 40 lenders, 150 institutions",
+      "record": {
+        "at": "2027-02-01T12:02:00Z",
+        "counts": {
+          "credor_autorizado": "40",
+          "instituicao_financeira": "150"
+        },
+        "network": "rp:vectors",
+        "schema": "rp.census/1",
+        "sig": {
+          "alg": "ed25519",
+          "key_id": "ed25519:69eee9d7e9a661e5559427e2fa24cc9a813b3041dd613c2b0e7dff24df4840d2",
+          "value": "nv48yQoSxTQ/WLYYimODxvDfQl8L6meoMOqArVxEDpztsBzN0htWHyTZ+NijymlTMnvR11898VKJ57E3k8a0DQ=="
+        },
+        "source": "ed25519:69eee9d7e9a661e5559427e2fa24cc9a813b3041dd613c2b0e7dff24df4840d2"
+      },
+      "time": "2027-02-01T12:02:00Z"
+    },
+    {
+      "note": "census decides the order: the principle for 150 institutions (150×1×2 = 300) comes before the executable duties for 40 lenders (40×3×2 = 240); with no census the lenders would come first",
+      "record": {
+        "act_id": "TEST-CVM-RES-1-2027",
+        "in_force_from": "2027-02-03T12:00:00Z",
+        "instrument": "RES",
+        "issuer": "TEST-CVM",
+        "network": "rp:vectors",
+        "number": "1",
+        "ops": [
+          {
+            "op": "put_term",
+            "term": {
+              "id": "manter_politica_conduta",
+              "kind": "action",
+              "label": "Manter código de conduta",
+              "text": "Keeping a code of conduct."
+            }
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "registrar_oferta",
+              "kind": "action",
+              "label": "Registrar oferta",
+              "text": "Registering an offering with the regulator."
+            }
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "oferta_publica",
+              "kind": "activity",
+              "label": "Oferta pública",
+              "text": "Offering securities to the public."
+            }
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "carteira_credito",
+              "kind": "attribute",
+              "label": "Carteira de crédito",
+              "text": "The institution's outstanding credit portfolio, in reais.",
+              "unit": "BRL"
+            }
+          },
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "autorizacao",
+              "id": "limite_oferta",
+              "kind": "amount",
+              "text": "The portfolio from which every lender registers its offerings.",
+              "unit": "BRL",
+              "value": "5000000"
+            }
+          },
+          {
+            "obligation": {
+              "action": "manter_politica_conduta",
+              "applies_if": "always",
+              "domain": "governanca",
+              "evidence": "control",
+              "id": "cvm.politica-conduta",
+              "kind": "must_implement",
+              "subject": "instituicao_financeira",
+              "text": "A financial institution keeps a code of conduct adequate to its business.",
+              "tier": "principle"
+            },
+            "op": "put_obligation"
+          },
+          {
+            "obligation": {
+              "action": "registrar_oferta",
+              "applies_if": {
+                "any": [
+                  {
+                    "activity": "oferta_publica"
+                  },
+                  {
+                    "attr": "carteira_credito",
+                    "op": ">=",
+                    "param": "limite_oferta"
+                  }
+                ]
+              },
+              "domain": "autorizacao",
+              "evidence": "record",
+              "id": "cvm.registro-oferta",
+              "kind": "must_do",
+              "subject": "credor_autorizado",
+              "text": "A lender registers its offerings when it offers to the public or its portfolio reaches the limit.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          }
+        ],
+        "published_at": "2027-02-01T12:03:00Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-03-07T12:00:00Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:fe1cb49fff6aaa1a42ffb6637f82c7747dbab7f285338df8bb308160887a76e9",
+            "value": "lGVM8zuJPgNEhN4UTmDrton7s0SnjRfmYnsp63D6rsUEJR0Xi82afWmJTMX7B/eqZxn3eC1HQKXgekV06BDiBg=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:03:00Z"
+    },
+    {
+      "note": "newness decides the order: creating a lender duty (40×3×2 = 240) outweighs conditioning the institutions' principle (150×1×1 = 150); without the ×2 it would not",
+      "record": {
+        "act_id": "TEST-CVM-RES-2-2027",
+        "in_force_from": "2027-02-04T12:00:00Z",
+        "instrument": "RES",
+        "issuer": "TEST-CVM",
+        "network": "rp:vectors",
+        "number": "2",
+        "ops": [
+          {
+            "op": "put_term",
+            "term": {
+              "id": "distribuicao_propria",
+              "kind": "activity",
+              "label": "Distribuição própria",
+              "text": "Distributing only the institution's own securities."
+            }
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "avisar_cliente",
+              "kind": "action",
+              "label": "Avisar cliente",
+              "text": "Notifying customers of changes in terms."
+            }
+          },
+          {
+            "obligation": {
+              "action": "manter_politica_conduta",
+              "applies_if": {
+                "not": {
+                  "activity": "distribuicao_propria"
+                }
+              },
+              "domain": "governanca",
+              "evidence": "control",
+              "id": "cvm.politica-conduta",
+              "kind": "must_implement",
+              "subject": "instituicao_financeira",
+              "text": "A financial institution keeps a code of conduct adequate to its business.",
+              "tier": "principle"
+            },
+            "op": "put_obligation"
+          },
+          {
+            "obligation": {
+              "action": "avisar_cliente",
+              "applies_if": {
+                "not": {
+                  "attr": "carteira_credito",
+                  "op": "<",
+                  "value": "100000"
+                }
+              },
+              "domain": "protecao_cliente",
+              "evidence": "record",
+              "id": "cvm.aviso-cliente",
+              "kind": "must_do",
+              "subject": "credor_autorizado",
+              "text": "A lender whose portfolio is not below 100 000 reais notifies customers of changes in terms.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          }
+        ],
+        "published_at": "2027-02-01T12:04:00Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-03-07T12:00:00Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:fe1cb49fff6aaa1a42ffb6637f82c7747dbab7f285338df8bb308160887a76e9",
+            "value": "ADBIL5G6Qpik5vNC8MYAiBUyuUQd+JV2gH55EHS8qkBViC1C2MDI6hvrfkXiI/hKuruODHYE2W6u1j30lSStDA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:04:00Z"
+    },
+    {
+      "note": "two parameters no obligation uses: FIXA with no subject",
+      "record": {
+        "act_id": "TEST-BCB-RES-1-2027",
+        "in_force_from": "2027-02-05T12:00:00Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "1",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "custodia",
+              "id": "moedas_aceitas",
+              "kind": "set",
+              "text": "Currencies a custodian may hold.",
+              "unit": "currency",
+              "value": [
+                "BRL",
+                "USD"
+              ]
+            }
+          },
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "custodia",
+              "id": "limite_custodia",
+              "kind": "amount",
+              "text": "The custody limit.",
+              "unit": "BRL",
+              "value": "1000000"
+            }
+          }
+        ],
+        "published_at": "2027-02-01T12:05:00Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "oMJZCE6j/rZdcohpcrhDnBWwnb7FPh66WKaqte7wDMIa/Lm6pD7pRIa95aOUZmYdmsF2FokLs6Wsceg6BwOWBw=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "4H2+ErfTTjO6XkWIR5/JiypE1h0aUING0kanMvx7z6XB4nem4Bw1IfUbk+fjynN7Kp+/PPAJ5fRaVd0whblkAg=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:05:00Z"
+    },
+    {
+      "note": "AMPLIA (a strict superset) and REDUZ (a lower amount)",
+      "record": {
+        "act_id": "TEST-BCB-RES-2-2027",
+        "in_force_from": "2027-02-06T12:00:00Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "2",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "custodia",
+              "id": "moedas_aceitas",
+              "kind": "set",
+              "text": "Currencies a custodian may hold.",
+              "unit": "currency",
+              "value": [
+                "BRL",
+                "EUR",
+                "USD"
+              ]
+            }
+          },
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "custodia",
+              "id": "limite_custodia",
+              "kind": "amount",
+              "text": "The custody limit.",
+              "unit": "BRL",
+              "value": "800000"
+            }
+          }
+        ],
+        "published_at": "2027-02-01T12:06:00Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "RLjWc8tMDf26INBcCI+B9auuIu1Pg2igrCjzY5RLtm+Hxk/ZBKX4kaJPiVf7VEWVPzhqkSas5Tk2vtbmXzi3DQ=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "JuRMlJDhVf56m7tmbi/LAJAMMGn21Zn8vlHJhOAZkGVsL4u5PH9UVgoivG5Dl+qCJzp6osX9ZJ2/yHWHERgnAw=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:06:00Z"
+    },
+    {
+      "note": "REDUZ (a strict subset) and FIXA (same value, another domain)",
+      "record": {
+        "act_id": "TEST-BCB-RES-3-2027",
+        "in_force_from": "2027-02-07T12:00:00Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "3",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "custodia",
+              "id": "moedas_aceitas",
+              "kind": "set",
+              "text": "Currencies a custodian may hold.",
+              "unit": "currency",
+              "value": [
+                "BRL"
+              ]
+            }
+          },
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "capital",
+              "id": "limite_custodia",
+              "kind": "amount",
+              "text": "The custody limit.",
+              "unit": "BRL",
+              "value": "800000"
+            }
+          }
+        ],
+        "published_at": "2027-02-01T12:07:00Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "KGu2a4B5F5EYshdzqFOiOYjSA5Wb9Ql9UPAWJpCHc14jfkD2icGjPLnQNWfbv2y7oNw2kp90yQ1+s85x74ZSDw=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "jv9MJbAWOkGjagdA7/uLe93FSV4m58EKVN40xcsEQETLkJqX9VrKfaNiwJxJm3ZAvdtmo4sjzpRUiqYTNMqxCw=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:07:00Z"
+    },
+    {
+      "note": "FIXA: a set that is neither a superset nor a subset",
+      "record": {
+        "act_id": "TEST-BCB-RES-4-2027",
+        "in_force_from": "2027-02-08T12:00:00Z",
+        "instrument": "RES",
+        "issuer": "TEST-BCB",
+        "network": "rp:vectors",
+        "number": "4",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "custodia",
+              "id": "moedas_aceitas",
+              "kind": "set",
+              "text": "Currencies a custodian may hold.",
+              "unit": "currency",
+              "value": [
+                "CHF"
+              ]
+            }
+          }
+        ],
+        "published_at": "2027-02-01T12:08:00Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:360845cee51888452de230ec0f7449df20bfc6df328006a97eb05c1a23baaeb8",
+            "value": "29sLjRbnIx2rN1gnlGweps40Je+JSQVvtvDnY98GxzYdMWbSjPHtidubAnF0BG+Vr9gPtBwPhUIyolTCELlFBw=="
+          },
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:158a5b7016aef92b17dfc45673621a8cd95d3d41a969205a9b1a3e011224b167",
+            "value": "ft6JJIy6iOZwsaehrNQgW0vtJTEe+BcLXbyXMl/azpdF39h6fKRLaAMuWl7wMR7j7am159WsTNVS8tXvh9+KCQ=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:08:00Z"
+    },
+    {
+      "note": "EXIGE for a changed action and EXIGE for a new duty, merged into one pair (120 + 240)",
+      "record": {
+        "act_id": "TEST-CVM-RES-3-2027",
+        "in_force_from": "2027-02-09T12:00:00Z",
+        "instrument": "RES",
+        "issuer": "TEST-CVM",
+        "network": "rp:vectors",
+        "number": "3",
+        "ops": [
+          {
+            "op": "put_term",
+            "term": {
+              "id": "avisar_cliente_por_escrito",
+              "kind": "action",
+              "label": "Avisar cliente por escrito",
+              "text": "Notifying customers of changes in terms, in writing."
+            }
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "cobrar_taxa_saida",
+              "kind": "action",
+              "label": "Cobrar taxa de saída",
+              "text": "Charging a fee when a customer leaves."
+            }
+          },
+          {
+            "obligation": {
+              "action": "avisar_cliente_por_escrito",
+              "applies_if": {
+                "not": {
+                  "attr": "carteira_credito",
+                  "op": "<",
+                  "value": "100000"
+                }
+              },
+              "domain": "protecao_cliente",
+              "evidence": "record",
+              "id": "cvm.aviso-cliente",
+              "kind": "must_do",
+              "subject": "credor_autorizado",
+              "text": "A lender whose portfolio is not below 100 000 reais notifies customers of changes in terms.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          },
+          {
+            "obligation": {
+              "action": "cobrar_taxa_saida",
+              "applies_if": "always",
+              "domain": "protecao_cliente",
+              "evidence": "filing",
+              "id": "cvm.taxa-saida",
+              "kind": "must_disclose",
+              "subject": "credor_autorizado",
+              "text": "Exit fees.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          }
+        ],
+        "published_at": "2027-02-01T12:09:00Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-03-07T12:00:00Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:fe1cb49fff6aaa1a42ffb6637f82c7747dbab7f285338df8bb308160887a76e9",
+            "value": "obta3B5pJpIQnPt1Yau74Y/WdB4caI/0xQ9EdIg2lumntkT649+dlAFsH41cH6cRn3e9MyiyPDQI4bHtUnRXCw=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:09:00Z"
+    },
+    {
+      "note": "VEDA: the exit fee, once to be disclosed, is now forbidden",
+      "record": {
+        "act_id": "TEST-CVM-RES-4-2027",
+        "in_force_from": "2027-02-10T12:00:00Z",
+        "instrument": "RES",
+        "issuer": "TEST-CVM",
+        "network": "rp:vectors",
+        "number": "4",
+        "ops": [
+          {
+            "obligation": {
+              "action": "cobrar_taxa_saida",
+              "applies_if": "always",
+              "domain": "protecao_cliente",
+              "evidence": "filing",
+              "id": "cvm.taxa-saida",
+              "kind": "must_not",
+              "subject": "credor_autorizado",
+              "text": "Exit fees.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          }
+        ],
+        "published_at": "2027-02-01T12:10:00Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-03-07T12:00:00Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:fe1cb49fff6aaa1a42ffb6637f82c7747dbab7f285338df8bb308160887a76e9",
+            "value": "G5RQOhwimRPXiqAy+FVNVsyfpDOmDcqQ1yBDuvg44MDeskawAhi3nx5gTkBzPgOMs77ZP/N0+z22vhd7a7oDCA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:10:00Z"
+    },
+    {
+      "note": "a deadline added to a duty that had none (the diff shows null before), and a duty whose condition nests all inside any",
+      "record": {
+        "act_id": "TEST-CVM-RES-5-2027",
+        "in_force_from": "2027-02-11T12:00:00Z",
+        "instrument": "RES",
+        "issuer": "TEST-CVM",
+        "network": "rp:vectors",
+        "number": "5",
+        "ops": [
+          {
+            "op": "put_parameter",
+            "parameter": {
+              "domain": "prazos",
+              "id": "prazo_registro",
+              "kind": "days",
+              "text": "Days to register an offering.",
+              "unit": "days",
+              "value": "30"
+            }
+          },
+          {
+            "obligation": {
+              "action": "registrar_oferta",
+              "applies_if": {
+                "any": [
+                  {
+                    "activity": "oferta_publica"
+                  },
+                  {
+                    "attr": "carteira_credito",
+                    "op": ">=",
+                    "param": "limite_oferta"
+                  }
+                ]
+              },
+              "deadline": {
+                "within_days": "prazo_registro"
+              },
+              "domain": "autorizacao",
+              "evidence": "record",
+              "id": "cvm.registro-oferta",
+              "kind": "must_do",
+              "subject": "credor_autorizado",
+              "text": "A lender registers its offerings when it offers to the public or its portfolio reaches the limit.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "patrimonio_liquido",
+              "kind": "attribute",
+              "label": "Patrimônio líquido",
+              "text": "The customer's net worth, in reais.",
+              "unit": "BRL"
+            }
+          },
+          {
+            "op": "put_term",
+            "term": {
+              "id": "avaliar_perfil",
+              "kind": "action",
+              "label": "Avaliar perfil",
+              "text": "Assessing whether a product suits the customer."
+            }
+          },
+          {
+            "obligation": {
+              "action": "avaliar_perfil",
+              "applies_if": {
+                "any": [
+                  {
+                    "attr": "carteira_credito",
+                    "op": ">=",
+                    "value": "1000000"
+                  },
+                  {
+                    "all": [
+                      {
+                        "activity": "oferta_publica"
+                      },
+                      {
+                        "attr": "patrimonio_liquido",
+                        "op": ">=",
+                        "value": "500000"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "domain": "protecao_cliente",
+              "evidence": "record",
+              "id": "cvm.perfil-cliente",
+              "kind": "must_do",
+              "subject": "credor_autorizado",
+              "text": "A lender assesses suitability when its portfolio is large, or when it offers to the public to wealthy customers.",
+              "tier": "executable"
+            },
+            "op": "put_obligation"
+          }
+        ],
+        "published_at": "2027-02-01T12:11:00Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-03-07T12:00:00Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:fe1cb49fff6aaa1a42ffb6637f82c7747dbab7f285338df8bb308160887a76e9",
+            "value": "yxHciDOTzqHEAVwPMxEMTKiTEPnGnMQ11qq5CyIORh4F9CfOCcIMAMtyKO0lQ8v8pJVQpQBZbXIw7UhlyhUYBQ=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:11:00Z"
+    },
+    {
+      "note": "a term redefined: a term's text is its definition, so the change is substantive, and the duty that reads it shows a reach change named FIXA",
+      "record": {
+        "act_id": "TEST-CVM-RES-6-2027",
+        "in_force_from": "2027-02-12T12:00:00Z",
+        "instrument": "RES",
+        "issuer": "TEST-CVM",
+        "network": "rp:vectors",
+        "number": "6",
+        "ops": [
+          {
+            "op": "put_term",
+            "term": {
+              "id": "registrar_oferta",
+              "kind": "action",
+              "label": "Registrar oferta",
+              "text": "Registering an offering with the regulator, and keeping the registration current."
+            }
+          }
+        ],
+        "published_at": "2027-02-01T12:12:00Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:fe1cb49fff6aaa1a42ffb6637f82c7747dbab7f285338df8bb308160887a76e9",
+            "value": "jwlM0PBgdw9UrM8oN6mNtENSgvmkkPh2k2oT00CBmGV05Xcutiwi+oUTMYU/GsG7HB97+w9fK3RoiMK5juoyDg=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:12:00Z"
+    },
+    {
+      "note": "two classes added under the lenders: every duty that binds lenders now binds them (CONDICIONA); neither is in the census, so each counts 1; ties fall to the subject id, and credor.digital sorts before credor_rural although CREDOR RURAL would sort first by display",
+      "record": {
+        "act_id": "TEST-CVM-RES-7-2027",
+        "in_force_from": "2027-02-13T12:00:00Z",
+        "instrument": "RES",
+        "issuer": "TEST-CVM",
+        "network": "rp:vectors",
+        "number": "7",
+        "ops": [
+          {
+            "class": {
+              "id": "credor_rural",
+              "label": "Credor rural",
+              "parent": "credor_autorizado",
+              "text": "A lender to farmers."
+            },
+            "op": "put_class"
+          },
+          {
+            "class": {
+              "id": "credor.digital",
+              "label": "Credor digital",
+              "parent": "credor_autorizado",
+              "text": "A lender operating only online."
+            },
+            "op": "put_class"
+          }
+        ],
+        "published_at": "2027-02-01T12:13:00Z",
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:fe1cb49fff6aaa1a42ffb6637f82c7747dbab7f285338df8bb308160887a76e9",
+            "value": "1K8jeS9lzBoJwUGVDlFYiPXlflj8ctKJWUkJ70yAhJKFAMjU1SnH4rBDjUtQuh3T+cEM5C4kvRxyqD4GuElRBA=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:13:00Z"
+    },
+    {
+      "note": "one act rewords a duty and takes a class out of its reach: the diff lists the editorial change and, for the same duty, the reach change",
+      "record": {
+        "act_id": "TEST-CVM-RES-8-2027",
+        "in_force_from": "2027-02-14T12:00:00Z",
+        "instrument": "RES",
+        "issuer": "TEST-CVM",
+        "network": "rp:vectors",
+        "number": "8",
+        "ops": [
+          {
+            "class": {
+              "id": "credor_rural",
+              "label": "Credor rural",
+              "text": "A lender to farmers, outside the regulator's lender rules."
+            },
+            "op": "put_class"
+          },
+          {
+            "obligation": {
+              "action": "manter_politica_conduta",
+              "applies_if": {
+                "not": {
+                  "activity": "distribuicao_propria"
+                }
+              },
+              "domain": "governanca",
+              "evidence": "control",
+              "id": "cvm.politica-conduta",
+              "kind": "must_implement",
+              "subject": "instituicao_financeira",
+              "text": "A financial institution keeps a written code of conduct adequate to its business.",
+              "tier": "principle"
+            },
+            "op": "put_obligation"
+          }
+        ],
+        "published_at": "2027-02-01T12:14:00Z",
+        "purpose": {
+          "indicators": [
+            {
+              "baseline": "0",
+              "direction": "increase",
+              "id": "ind",
+              "metric": "Volume of reports filed per quarter",
+              "review_at": "2028-03-07T12:00:00Z",
+              "source": "issuer statistics",
+              "target": "1000"
+            }
+          ],
+          "objective": "Test purpose."
+        },
+        "schema": "rp.act/1",
+        "sig_set": [
+          {
+            "alg": "ed25519",
+            "key_id": "ed25519:fe1cb49fff6aaa1a42ffb6637f82c7747dbab7f285338df8bb308160887a76e9",
+            "value": "yt69K012E/NG43hFfmOKzrdW/NCz+6l1r6Et9YBkqFt76CeXbk8yZFucWCN/suzVl5o7Laaao+rN9jX1YiVWCQ=="
+          }
+        ],
+        "status": "enacted",
+        "year": "2027"
+      },
+      "time": "2027-02-01T12:14:00Z"
+    }
+  ],
+  "expect": {
+    "diffs": [
+      {
+        "changes": [
+          {
+            "causes": [
+              "TEST-CVM-RES-5-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "avaliar_perfil",
+            "kind": "term",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-CVM-RES-2-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "avisar_cliente",
+            "kind": "term",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-CVM-RES-3-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "avisar_cliente_por_escrito",
+            "kind": "term",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-CVM-RES-3-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "cobrar_taxa_saida",
+            "kind": "term",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-CVM-RES-2-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "distribuicao_propria",
+            "kind": "term",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-CVM-RES-5-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "patrimonio_liquido",
+            "kind": "term",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-BCB-RES-1-2027",
+              "TEST-BCB-RES-2-2027",
+              "TEST-BCB-RES-3-2027"
+            ],
+            "change": "created",
+            "domain": "capital",
+            "fields": [],
+            "id": "limite_custodia",
+            "kind": "parameter",
+            "subjects": [],
+            "substantive": true,
+            "verb": "FIXA"
+          },
+          {
+            "causes": [
+              "TEST-BCB-RES-1-2027",
+              "TEST-BCB-RES-2-2027",
+              "TEST-BCB-RES-3-2027",
+              "TEST-BCB-RES-4-2027"
+            ],
+            "change": "created",
+            "domain": "custodia",
+            "fields": [],
+            "id": "moedas_aceitas",
+            "kind": "parameter",
+            "subjects": [],
+            "substantive": true,
+            "verb": "FIXA"
+          },
+          {
+            "causes": [
+              "TEST-CVM-RES-5-2027"
+            ],
+            "change": "created",
+            "domain": "prazos",
+            "fields": [],
+            "id": "prazo_registro",
+            "kind": "parameter",
+            "subjects": [
+              "credor_autorizado"
+            ],
+            "substantive": true,
+            "verb": "FIXA"
+          },
+          {
+            "causes": [
+              "TEST-CVM-RES-2-2027",
+              "TEST-CVM-RES-3-2027"
+            ],
+            "change": "created",
+            "domain": "protecao_cliente",
+            "fields": [],
+            "id": "cvm.aviso-cliente",
+            "kind": "obligation",
+            "subjects": [
+              "credor_autorizado"
+            ],
+            "substantive": true,
+            "verb": "EXIGE"
+          },
+          {
+            "causes": [
+              "TEST-CVM-RES-5-2027"
+            ],
+            "change": "created",
+            "domain": "protecao_cliente",
+            "fields": [],
+            "id": "cvm.perfil-cliente",
+            "kind": "obligation",
+            "subjects": [
+              "credor_autorizado"
+            ],
+            "substantive": true,
+            "verb": "EXIGE"
+          },
+          {
+            "causes": [
+              "TEST-CVM-RES-2-2027"
+            ],
+            "change": "changed",
+            "domain": "governanca",
+            "fields": [
+              {
+                "after": {
+                  "not": {
+                    "activity": "distribuicao_propria"
+                  }
+                },
+                "before": "always",
+                "path": "applies_if"
+              }
+            ],
+            "id": "cvm.politica-conduta",
+            "kind": "obligation",
+            "subjects": [
+              "instituicao_financeira"
+            ],
+            "substantive": true,
+            "verb": "CONDICIONA"
+          },
+          {
+            "causes": [
+              "TEST-CVM-RES-5-2027"
+            ],
+            "change": "changed",
+            "domain": "autorizacao",
+            "fields": [
+              {
+                "after": {
+                  "within_days": "prazo_registro"
+                },
+                "before": null,
+                "path": "deadline"
+              }
+            ],
+            "id": "cvm.registro-oferta",
+            "kind": "obligation",
+            "subjects": [
+              "credor_autorizado"
+            ],
+            "substantive": true,
+            "verb": "FIXA"
+          },
+          {
+            "causes": [
+              "TEST-CVM-RES-3-2027",
+              "TEST-CVM-RES-4-2027"
+            ],
+            "change": "created",
+            "domain": "protecao_cliente",
+            "fields": [],
+            "id": "cvm.taxa-saida",
+            "kind": "obligation",
+            "subjects": [
+              "credor_autorizado"
+            ],
+            "substantive": true,
+            "verb": "VEDA"
+          },
+          {
+            "causes": [
+              "TEST-CVM-RES-2-2027"
+            ],
+            "change": "changed",
+            "domain": "governanca",
+            "fields": [
+              {
+                "after": {
+                  "id": "distribuicao_propria",
+                  "kind": "activity",
+                  "text": "Distributing only the institution's own securities."
+                },
+                "before": null,
+                "path": "term:distribuicao_propria"
+              }
+            ],
+            "id": "cvm.politica-conduta",
+            "kind": "reach",
+            "subjects": [
+              "instituicao_financeira"
+            ],
+            "substantive": true,
+            "verb": "CONDICIONA"
+          }
+        ],
+        "from": "2027-02-03T12:00:00Z",
+        "to": "2027-02-11T12:00:00Z"
+      },
+      {
+        "changes": [
+          {
+            "causes": [
+              "TEST-CVM-RES-6-2027"
+            ],
+            "change": "changed",
+            "fields": [
+              {
+                "after": "Registering an offering with the regulator, and keeping the registration current.",
+                "before": "Registering an offering with the regulator.",
+                "path": "text"
+              }
+            ],
+            "id": "registrar_oferta",
+            "kind": "term",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-CVM-RES-7-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "credor.digital",
+            "kind": "class",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-CVM-RES-7-2027",
+              "TEST-CVM-RES-8-2027"
+            ],
+            "change": "created",
+            "fields": [],
+            "id": "credor_rural",
+            "kind": "class",
+            "substantive": true
+          },
+          {
+            "causes": [
+              "TEST-CVM-RES-8-2027"
+            ],
+            "change": "changed",
+            "fields": [
+              {
+                "after": "A financial institution keeps a written code of conduct adequate to its business.",
+                "before": "A financial institution keeps a code of conduct adequate to its business.",
+                "path": "text"
+              }
+            ],
+            "id": "cvm.politica-conduta",
+            "kind": "obligation",
+            "substantive": false
+          },
+          {
+            "causes": [
+              "TEST-CVM-RES-7-2027"
+            ],
+            "change": "changed",
+            "domain": "privacidade",
+            "fields": [
+              {
+                "after": [
+                  "credor.digital",
+                  "credor_autorizado",
+                  "instituicao_financeira"
+                ],
+                "before": [
+                  "credor_autorizado",
+                  "instituicao_financeira"
+                ],
+                "path": "classes"
+              }
+            ],
+            "id": "cn.sigilo",
+            "kind": "reach",
+            "subjects": [
+              "credor.digital"
+            ],
+            "substantive": true,
+            "verb": "CONDICIONA"
+          },
+          {
+            "causes": [
+              "TEST-CVM-RES-7-2027"
+            ],
+            "change": "changed",
+            "domain": "protecao_cliente",
+            "fields": [
+              {
+                "after": [
+                  "credor.digital",
+                  "credor_autorizado"
+                ],
+                "before": [
+                  "credor_autorizado"
+                ],
+                "path": "classes"
+              }
+            ],
+            "id": "cvm.aviso-cliente",
+            "kind": "reach",
+            "subjects": [
+              "credor.digital"
+            ],
+            "substantive": true,
+            "verb": "CONDICIONA"
+          },
+          {
+            "causes": [
+              "TEST-CVM-RES-7-2027"
+            ],
+            "change": "changed",
+            "domain": "protecao_cliente",
+            "fields": [
+              {
+                "after": [
+                  "credor.digital",
+                  "credor_autorizado"
+                ],
+                "before": [
+                  "credor_autorizado"
+                ],
+                "path": "classes"
+              }
+            ],
+            "id": "cvm.perfil-cliente",
+            "kind": "reach",
+            "subjects": [
+              "credor.digital"
+            ],
+            "substantive": true,
+            "verb": "CONDICIONA"
+          },
+          {
+            "causes": [
+              "TEST-CVM-RES-7-2027"
+            ],
+            "change": "changed",
+            "domain": "governanca",
+            "fields": [
+              {
+                "after": [
+                  "credor.digital",
+                  "credor_autorizado",
+                  "instituicao_financeira"
+                ],
+                "before": [
+                  "credor_autorizado",
+                  "instituicao_financeira"
+                ],
+                "path": "classes"
+              }
+            ],
+            "id": "cvm.politica-conduta",
+            "kind": "reach",
+            "subjects": [
+              "credor.digital"
+            ],
+            "substantive": true,
+            "verb": "CONDICIONA"
+          },
+          {
+            "causes": [
+              "TEST-CVM-RES-6-2027",
+              "TEST-CVM-RES-7-2027"
+            ],
+            "change": "changed",
+            "domain": "autorizacao",
+            "fields": [
+              {
+                "after": [
+                  "credor.digital",
+                  "credor_autorizado"
+                ],
+                "before": [
+                  "credor_autorizado"
+                ],
+                "path": "classes"
+              },
+              {
+                "after": {
+                  "id": "registrar_oferta",
+                  "kind": "action",
+                  "text": "Registering an offering with the regulator, and keeping the registration current."
+                },
+                "before": {
+                  "id": "registrar_oferta",
+                  "kind": "action",
+                  "text": "Registering an offering with the regulator."
+                },
+                "path": "term:registrar_oferta"
+              }
+            ],
+            "id": "cvm.registro-oferta",
+            "kind": "reach",
+            "subjects": [
+              "credor.digital",
+              "credor_autorizado"
+            ],
+            "substantive": true,
+            "verb": "CONDICIONA"
+          },
+          {
+            "causes": [
+              "TEST-CVM-RES-7-2027"
+            ],
+            "change": "changed",
+            "domain": "protecao_cliente",
+            "fields": [
+              {
+                "after": [
+                  "credor.digital",
+                  "credor_autorizado"
+                ],
+                "before": [
+                  "credor_autorizado"
+                ],
+                "path": "classes"
+              }
+            ],
+            "id": "cvm.taxa-saida",
+            "kind": "reach",
+            "subjects": [
+              "credor.digital"
+            ],
+            "substantive": true,
+            "verb": "CONDICIONA"
+          }
+        ],
+        "from": "2027-02-11T12:00:00Z",
+        "to": "2027-02-15T12:00:00Z"
+      }
+    ],
+    "entries": [
+      {
+        "accepted": true,
+        "outputs": []
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:a05a2e8716efa9837becf5727688aa731c406b770ead0919183fc59ed8a6f5e4",
+            "act_id": "TEST-CN-LEI-1-2027",
+            "changes": [
+              {
+                "change": "created",
+                "fields": [],
+                "id": "compartilhar_dados_sem_consentimento",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "credor_autorizado",
+                "kind": "class",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "instituicao_financeira",
+                "kind": "class",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "domain": "privacidade",
+                "fields": [],
+                "id": "cn.sigilo",
+                "kind": "obligation",
+                "subjects": [
+                  "instituicao_financeira"
+                ],
+                "substantive": true,
+                "verb": "VEDA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-02-02T12:01:00Z",
+            "lapses": [],
+            "name": "TEST-CN-LEI-1-2027: VEDA PRIVACIDADE E DADOS (INSTITUICAO FINANCEIRA)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "outputs": []
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:dfd6da0b02a213c2af936d92fc6a24d45a5fe2583960e0b3d4d8e311a9d12a20",
+            "act_id": "TEST-CVM-RES-1-2027",
+            "changes": [
+              {
+                "change": "created",
+                "fields": [],
+                "id": "carteira_credito",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "manter_politica_conduta",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "oferta_publica",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "registrar_oferta",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "domain": "autorizacao",
+                "fields": [],
+                "id": "limite_oferta",
+                "kind": "parameter",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "FIXA"
+              },
+              {
+                "change": "created",
+                "domain": "governanca",
+                "fields": [],
+                "id": "cvm.politica-conduta",
+                "kind": "obligation",
+                "subjects": [
+                  "instituicao_financeira"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              },
+              {
+                "change": "created",
+                "domain": "autorizacao",
+                "fields": [],
+                "id": "cvm.registro-oferta",
+                "kind": "obligation",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-02-03T12:00:00Z",
+            "lapses": [],
+            "name": "TEST-CVM-RES-1-2027: EXIGE GOVERNANÇA E PESSOAS (INSTITUICAO FINANCEIRA); EXIGE AUTORIZAÇÃO (CREDOR AUTORIZADO); FIXA AUTORIZAÇÃO (CREDOR AUTORIZADO)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:5e902c0c88ddcf8d69fe02ad6868399de179ab593bb0782102aea1f04aa779b3",
+            "act_id": "TEST-CVM-RES-2-2027",
+            "changes": [
+              {
+                "change": "created",
+                "fields": [],
+                "id": "avisar_cliente",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "distribuicao_propria",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "domain": "protecao_cliente",
+                "fields": [],
+                "id": "cvm.aviso-cliente",
+                "kind": "obligation",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              },
+              {
+                "change": "changed",
+                "domain": "governanca",
+                "fields": [
+                  {
+                    "after": {
+                      "not": {
+                        "activity": "distribuicao_propria"
+                      }
+                    },
+                    "before": "always",
+                    "path": "applies_if"
+                  }
+                ],
+                "id": "cvm.politica-conduta",
+                "kind": "obligation",
+                "subjects": [
+                  "instituicao_financeira"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              },
+              {
+                "change": "changed",
+                "domain": "governanca",
+                "fields": [
+                  {
+                    "after": {
+                      "id": "distribuicao_propria",
+                      "kind": "activity",
+                      "text": "Distributing only the institution's own securities."
+                    },
+                    "before": null,
+                    "path": "term:distribuicao_propria"
+                  }
+                ],
+                "id": "cvm.politica-conduta",
+                "kind": "reach",
+                "subjects": [
+                  "instituicao_financeira"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-02-04T12:00:00Z",
+            "lapses": [],
+            "name": "TEST-CVM-RES-2-2027: CONDICIONA GOVERNANÇA E PESSOAS (INSTITUICAO FINANCEIRA); EXIGE PROTEÇÃO AO CLIENTE (CREDOR AUTORIZADO)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:7de6a11d57d7e172239c730a5b4da6eef38dbe64cc26f9a614b9e3090e165c6e",
+            "act_id": "TEST-BCB-RES-1-2027",
+            "changes": [
+              {
+                "change": "created",
+                "domain": "custodia",
+                "fields": [],
+                "id": "limite_custodia",
+                "kind": "parameter",
+                "subjects": [],
+                "substantive": true,
+                "verb": "FIXA"
+              },
+              {
+                "change": "created",
+                "domain": "custodia",
+                "fields": [],
+                "id": "moedas_aceitas",
+                "kind": "parameter",
+                "subjects": [],
+                "substantive": true,
+                "verb": "FIXA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-02-05T12:00:00Z",
+            "lapses": [],
+            "name": "TEST-BCB-RES-1-2027: FIXA CUSTÓDIA E SEGREGAÇÃO",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:f0a7ffc4d45d0d422a9910a999464404439b9dc33dbb34bb32bc2fa76171d592",
+            "act_id": "TEST-BCB-RES-2-2027",
+            "changes": [
+              {
+                "change": "changed",
+                "domain": "custodia",
+                "fields": [
+                  {
+                    "after": "800000",
+                    "before": "1000000",
+                    "path": "value"
+                  }
+                ],
+                "id": "limite_custodia",
+                "kind": "parameter",
+                "subjects": [],
+                "substantive": true,
+                "verb": "REDUZ"
+              },
+              {
+                "change": "changed",
+                "domain": "custodia",
+                "fields": [
+                  {
+                    "after": [
+                      "BRL",
+                      "EUR",
+                      "USD"
+                    ],
+                    "before": [
+                      "BRL",
+                      "USD"
+                    ],
+                    "path": "value"
+                  }
+                ],
+                "id": "moedas_aceitas",
+                "kind": "parameter",
+                "subjects": [],
+                "substantive": true,
+                "verb": "AMPLIA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-02-06T12:00:00Z",
+            "lapses": [],
+            "name": "TEST-BCB-RES-2-2027: AMPLIA CUSTÓDIA E SEGREGAÇÃO; REDUZ CUSTÓDIA E SEGREGAÇÃO",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:80cbc0cbb99cc5461fba8d16335b82c7e6e4514de157e7485d80f0818aaeb899",
+            "act_id": "TEST-BCB-RES-3-2027",
+            "changes": [
+              {
+                "change": "changed",
+                "domain": "capital",
+                "fields": [
+                  {
+                    "after": "capital",
+                    "before": "custodia",
+                    "path": "domain"
+                  }
+                ],
+                "id": "limite_custodia",
+                "kind": "parameter",
+                "subjects": [],
+                "substantive": true,
+                "verb": "FIXA"
+              },
+              {
+                "change": "changed",
+                "domain": "custodia",
+                "fields": [
+                  {
+                    "after": [
+                      "BRL"
+                    ],
+                    "before": [
+                      "BRL",
+                      "EUR",
+                      "USD"
+                    ],
+                    "path": "value"
+                  }
+                ],
+                "id": "moedas_aceitas",
+                "kind": "parameter",
+                "subjects": [],
+                "substantive": true,
+                "verb": "REDUZ"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-02-07T12:00:00Z",
+            "lapses": [],
+            "name": "TEST-BCB-RES-3-2027: FIXA CAPITAL E RESERVAS; REDUZ CUSTÓDIA E SEGREGAÇÃO",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:31986ed31572175cec1afd5cb806f3b476df1ba07d90ca962792231fbfc15abd",
+            "act_id": "TEST-BCB-RES-4-2027",
+            "changes": [
+              {
+                "change": "changed",
+                "domain": "custodia",
+                "fields": [
+                  {
+                    "after": [
+                      "CHF"
+                    ],
+                    "before": [
+                      "BRL"
+                    ],
+                    "path": "value"
+                  }
+                ],
+                "id": "moedas_aceitas",
+                "kind": "parameter",
+                "subjects": [],
+                "substantive": true,
+                "verb": "FIXA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-02-08T12:00:00Z",
+            "lapses": [],
+            "name": "TEST-BCB-RES-4-2027: FIXA CUSTÓDIA E SEGREGAÇÃO",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:bf6c05de86f76a3799ca954a2f037712a6e05422fc46953a6f65a2f5b1cbdc46",
+            "act_id": "TEST-CVM-RES-3-2027",
+            "changes": [
+              {
+                "change": "created",
+                "fields": [],
+                "id": "avisar_cliente_por_escrito",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "cobrar_taxa_saida",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "changed",
+                "domain": "protecao_cliente",
+                "fields": [
+                  {
+                    "after": "avisar_cliente_por_escrito",
+                    "before": "avisar_cliente",
+                    "path": "action"
+                  }
+                ],
+                "id": "cvm.aviso-cliente",
+                "kind": "obligation",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              },
+              {
+                "change": "created",
+                "domain": "protecao_cliente",
+                "fields": [],
+                "id": "cvm.taxa-saida",
+                "kind": "obligation",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              },
+              {
+                "change": "changed",
+                "domain": "protecao_cliente",
+                "fields": [
+                  {
+                    "after": {
+                      "id": "avisar_cliente_por_escrito",
+                      "kind": "action",
+                      "text": "Notifying customers of changes in terms, in writing."
+                    },
+                    "before": null,
+                    "path": "term:avisar_cliente_por_escrito"
+                  }
+                ],
+                "id": "cvm.aviso-cliente",
+                "kind": "reach",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "FIXA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-02-09T12:00:00Z",
+            "lapses": [],
+            "name": "TEST-CVM-RES-3-2027: EXIGE PROTEÇÃO AO CLIENTE (CREDOR AUTORIZADO); FIXA PROTEÇÃO AO CLIENTE (CREDOR AUTORIZADO)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:fc3699e69251ccf5a94d00cad073b22cf6c47bc7f50c52ae02665550bb05606f",
+            "act_id": "TEST-CVM-RES-4-2027",
+            "changes": [
+              {
+                "change": "changed",
+                "domain": "protecao_cliente",
+                "fields": [
+                  {
+                    "after": "must_not",
+                    "before": "must_disclose",
+                    "path": "kind"
+                  }
+                ],
+                "id": "cvm.taxa-saida",
+                "kind": "obligation",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "VEDA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-02-10T12:00:00Z",
+            "lapses": [],
+            "name": "TEST-CVM-RES-4-2027: VEDA PROTEÇÃO AO CLIENTE (CREDOR AUTORIZADO)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:00939b07ea9796ea6f70da70562c67a99310e8c609db8d1d8e60d5c890a66162",
+            "act_id": "TEST-CVM-RES-5-2027",
+            "changes": [
+              {
+                "change": "created",
+                "fields": [],
+                "id": "avaliar_perfil",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "patrimonio_liquido",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "domain": "prazos",
+                "fields": [],
+                "id": "prazo_registro",
+                "kind": "parameter",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "FIXA"
+              },
+              {
+                "change": "created",
+                "domain": "protecao_cliente",
+                "fields": [],
+                "id": "cvm.perfil-cliente",
+                "kind": "obligation",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "EXIGE"
+              },
+              {
+                "change": "changed",
+                "domain": "autorizacao",
+                "fields": [
+                  {
+                    "after": {
+                      "within_days": "prazo_registro"
+                    },
+                    "before": null,
+                    "path": "deadline"
+                  }
+                ],
+                "id": "cvm.registro-oferta",
+                "kind": "obligation",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "FIXA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-02-11T12:00:00Z",
+            "lapses": [],
+            "name": "TEST-CVM-RES-5-2027: EXIGE PROTEÇÃO AO CLIENTE (CREDOR AUTORIZADO); FIXA PRAZOS (CREDOR AUTORIZADO); FIXA AUTORIZAÇÃO (CREDOR AUTORIZADO)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:6b2d232f6cceb88cb9edd4f650e1bf98c1a333a2138c90f1a8b5ea30681082fb",
+            "act_id": "TEST-CVM-RES-6-2027",
+            "changes": [
+              {
+                "change": "changed",
+                "fields": [
+                  {
+                    "after": "Registering an offering with the regulator, and keeping the registration current.",
+                    "before": "Registering an offering with the regulator.",
+                    "path": "text"
+                  }
+                ],
+                "id": "registrar_oferta",
+                "kind": "term",
+                "substantive": true
+              },
+              {
+                "change": "changed",
+                "domain": "autorizacao",
+                "fields": [
+                  {
+                    "after": {
+                      "id": "registrar_oferta",
+                      "kind": "action",
+                      "text": "Registering an offering with the regulator, and keeping the registration current."
+                    },
+                    "before": {
+                      "id": "registrar_oferta",
+                      "kind": "action",
+                      "text": "Registering an offering with the regulator."
+                    },
+                    "path": "term:registrar_oferta"
+                  }
+                ],
+                "id": "cvm.registro-oferta",
+                "kind": "reach",
+                "subjects": [
+                  "credor_autorizado"
+                ],
+                "substantive": true,
+                "verb": "FIXA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-02-12T12:00:00Z",
+            "lapses": [],
+            "name": "TEST-CVM-RES-6-2027: FIXA AUTORIZAÇÃO (CREDOR AUTORIZADO)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:232180cb5f0e80c5b53c17e5d864600fcda5b58e632e15f2c73980dfcd5fd6ad",
+            "act_id": "TEST-CVM-RES-7-2027",
+            "changes": [
+              {
+                "change": "created",
+                "fields": [],
+                "id": "credor.digital",
+                "kind": "class",
+                "substantive": true
+              },
+              {
+                "change": "created",
+                "fields": [],
+                "id": "credor_rural",
+                "kind": "class",
+                "substantive": true
+              },
+              {
+                "change": "changed",
+                "domain": "privacidade",
+                "fields": [
+                  {
+                    "after": [
+                      "credor.digital",
+                      "credor_autorizado",
+                      "credor_rural",
+                      "instituicao_financeira"
+                    ],
+                    "before": [
+                      "credor_autorizado",
+                      "instituicao_financeira"
+                    ],
+                    "path": "classes"
+                  }
+                ],
+                "id": "cn.sigilo",
+                "kind": "reach",
+                "subjects": [
+                  "credor.digital",
+                  "credor_rural"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              },
+              {
+                "change": "changed",
+                "domain": "protecao_cliente",
+                "fields": [
+                  {
+                    "after": [
+                      "credor.digital",
+                      "credor_autorizado",
+                      "credor_rural"
+                    ],
+                    "before": [
+                      "credor_autorizado"
+                    ],
+                    "path": "classes"
+                  }
+                ],
+                "id": "cvm.aviso-cliente",
+                "kind": "reach",
+                "subjects": [
+                  "credor.digital",
+                  "credor_rural"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              },
+              {
+                "change": "changed",
+                "domain": "protecao_cliente",
+                "fields": [
+                  {
+                    "after": [
+                      "credor.digital",
+                      "credor_autorizado",
+                      "credor_rural"
+                    ],
+                    "before": [
+                      "credor_autorizado"
+                    ],
+                    "path": "classes"
+                  }
+                ],
+                "id": "cvm.perfil-cliente",
+                "kind": "reach",
+                "subjects": [
+                  "credor.digital",
+                  "credor_rural"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              },
+              {
+                "change": "changed",
+                "domain": "governanca",
+                "fields": [
+                  {
+                    "after": [
+                      "credor.digital",
+                      "credor_autorizado",
+                      "credor_rural",
+                      "instituicao_financeira"
+                    ],
+                    "before": [
+                      "credor_autorizado",
+                      "instituicao_financeira"
+                    ],
+                    "path": "classes"
+                  }
+                ],
+                "id": "cvm.politica-conduta",
+                "kind": "reach",
+                "subjects": [
+                  "credor.digital",
+                  "credor_rural"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              },
+              {
+                "change": "changed",
+                "domain": "autorizacao",
+                "fields": [
+                  {
+                    "after": [
+                      "credor.digital",
+                      "credor_autorizado",
+                      "credor_rural"
+                    ],
+                    "before": [
+                      "credor_autorizado"
+                    ],
+                    "path": "classes"
+                  }
+                ],
+                "id": "cvm.registro-oferta",
+                "kind": "reach",
+                "subjects": [
+                  "credor.digital",
+                  "credor_rural"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              },
+              {
+                "change": "changed",
+                "domain": "protecao_cliente",
+                "fields": [
+                  {
+                    "after": [
+                      "credor.digital",
+                      "credor_autorizado",
+                      "credor_rural"
+                    ],
+                    "before": [
+                      "credor_autorizado"
+                    ],
+                    "path": "classes"
+                  }
+                ],
+                "id": "cvm.taxa-saida",
+                "kind": "reach",
+                "subjects": [
+                  "credor.digital",
+                  "credor_rural"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-02-13T12:00:00Z",
+            "lapses": [],
+            "name": "TEST-CVM-RES-7-2027: CONDICIONA PROTEÇÃO AO CLIENTE (CREDOR.DIGITAL); CONDICIONA PROTEÇÃO AO CLIENTE (CREDOR RURAL); CONDICIONA AUTORIZAÇÃO (CREDOR.DIGITAL); CONDICIONA AUTORIZAÇÃO (CREDOR RURAL); CONDICIONA PRIVACIDADE E DADOS (CREDOR.DIGITAL); CONDICIONA PRIVACIDADE E DADOS (CREDOR RURAL); CONDICIONA GOVERNANÇA E PESSOAS (CREDOR.DIGITAL); CONDICIONA GOVERNANÇA E PESSOAS (CREDOR RURAL)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      },
+      {
+        "accepted": true,
+        "findings": [],
+        "outputs": [
+          {
+            "act_digest": "sha256:a3dcb2a3580f8922713638742ac01368e93473101c34484a22b1c8accd72a0ae",
+            "act_id": "TEST-CVM-RES-8-2027",
+            "changes": [
+              {
+                "change": "changed",
+                "fields": [
+                  {
+                    "after": null,
+                    "before": "credor_autorizado",
+                    "path": "parent"
+                  },
+                  {
+                    "after": "A lender to farmers, outside the regulator's lender rules.",
+                    "before": "A lender to farmers.",
+                    "path": "text"
+                  }
+                ],
+                "id": "credor_rural",
+                "kind": "class",
+                "substantive": true
+              },
+              {
+                "change": "changed",
+                "fields": [
+                  {
+                    "after": "A financial institution keeps a written code of conduct adequate to its business.",
+                    "before": "A financial institution keeps a code of conduct adequate to its business.",
+                    "path": "text"
+                  }
+                ],
+                "id": "cvm.politica-conduta",
+                "kind": "obligation",
+                "substantive": false
+              },
+              {
+                "change": "changed",
+                "domain": "privacidade",
+                "fields": [
+                  {
+                    "after": [
+                      "credor.digital",
+                      "credor_autorizado",
+                      "instituicao_financeira"
+                    ],
+                    "before": [
+                      "credor.digital",
+                      "credor_autorizado",
+                      "credor_rural",
+                      "instituicao_financeira"
+                    ],
+                    "path": "classes"
+                  }
+                ],
+                "id": "cn.sigilo",
+                "kind": "reach",
+                "subjects": [
+                  "credor_rural"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              },
+              {
+                "change": "changed",
+                "domain": "protecao_cliente",
+                "fields": [
+                  {
+                    "after": [
+                      "credor.digital",
+                      "credor_autorizado"
+                    ],
+                    "before": [
+                      "credor.digital",
+                      "credor_autorizado",
+                      "credor_rural"
+                    ],
+                    "path": "classes"
+                  }
+                ],
+                "id": "cvm.aviso-cliente",
+                "kind": "reach",
+                "subjects": [
+                  "credor_rural"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              },
+              {
+                "change": "changed",
+                "domain": "protecao_cliente",
+                "fields": [
+                  {
+                    "after": [
+                      "credor.digital",
+                      "credor_autorizado"
+                    ],
+                    "before": [
+                      "credor.digital",
+                      "credor_autorizado",
+                      "credor_rural"
+                    ],
+                    "path": "classes"
+                  }
+                ],
+                "id": "cvm.perfil-cliente",
+                "kind": "reach",
+                "subjects": [
+                  "credor_rural"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              },
+              {
+                "change": "changed",
+                "domain": "governanca",
+                "fields": [
+                  {
+                    "after": [
+                      "credor.digital",
+                      "credor_autorizado",
+                      "instituicao_financeira"
+                    ],
+                    "before": [
+                      "credor.digital",
+                      "credor_autorizado",
+                      "credor_rural",
+                      "instituicao_financeira"
+                    ],
+                    "path": "classes"
+                  }
+                ],
+                "id": "cvm.politica-conduta",
+                "kind": "reach",
+                "subjects": [
+                  "credor_rural"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              },
+              {
+                "change": "changed",
+                "domain": "autorizacao",
+                "fields": [
+                  {
+                    "after": [
+                      "credor.digital",
+                      "credor_autorizado"
+                    ],
+                    "before": [
+                      "credor.digital",
+                      "credor_autorizado",
+                      "credor_rural"
+                    ],
+                    "path": "classes"
+                  }
+                ],
+                "id": "cvm.registro-oferta",
+                "kind": "reach",
+                "subjects": [
+                  "credor_rural"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              },
+              {
+                "change": "changed",
+                "domain": "protecao_cliente",
+                "fields": [
+                  {
+                    "after": [
+                      "credor.digital",
+                      "credor_autorizado"
+                    ],
+                    "before": [
+                      "credor.digital",
+                      "credor_autorizado",
+                      "credor_rural"
+                    ],
+                    "path": "classes"
+                  }
+                ],
+                "id": "cvm.taxa-saida",
+                "kind": "reach",
+                "subjects": [
+                  "credor_rural"
+                ],
+                "substantive": true,
+                "verb": "CONDICIONA"
+              }
+            ],
+            "findings": [],
+            "in_force_from": "2027-02-14T12:00:00Z",
+            "lapses": [],
+            "name": "TEST-CVM-RES-8-2027: CONDICIONA PROTEÇÃO AO CLIENTE (CREDOR RURAL); CONDICIONA AUTORIZAÇÃO (CREDOR RURAL); CONDICIONA PRIVACIDADE E DADOS (CREDOR RURAL); CONDICIONA GOVERNANÇA E PESSOAS (CREDOR RURAL)",
+            "schema": "rp.report/1",
+            "status": "enacted"
+          }
+        ]
+      }
+    ],
+    "queries": [
+      {
+        "answer": {
+          "applicable": [
+            {
+              "obligation": {
+                "action": "compartilhar_dados_sem_consentimento",
+                "applies_if": "always",
+                "domain": "privacidade",
+                "evidence": "log",
+                "id": "cn.sigilo",
+                "kind": "must_not",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution does not pass a customer's personal data to a third party without the customer's consent.",
+                "tier": "executable"
+              },
+              "parameters": {}
+            },
+            {
+              "obligation": {
+                "action": "manter_politica_conduta",
+                "applies_if": {
+                  "not": {
+                    "activity": "distribuicao_propria"
+                  }
+                },
+                "domain": "governanca",
+                "evidence": "control",
+                "id": "cvm.politica-conduta",
+                "kind": "must_implement",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution keeps a written code of conduct adequate to its business.",
+                "tier": "principle"
+              },
+              "parameters": {}
+            },
+            {
+              "obligation": {
+                "action": "registrar_oferta",
+                "applies_if": {
+                  "any": [
+                    {
+                      "activity": "oferta_publica"
+                    },
+                    {
+                      "attr": "carteira_credito",
+                      "op": ">=",
+                      "param": "limite_oferta"
+                    }
+                  ]
+                },
+                "deadline": {
+                  "within_days": "prazo_registro"
+                },
+                "domain": "autorizacao",
+                "evidence": "record",
+                "id": "cvm.registro-oferta",
+                "kind": "must_do",
+                "subject": "credor_autorizado",
+                "text": "A lender registers its offerings when it offers to the public or its portfolio reaches the limit.",
+                "tier": "executable"
+              },
+              "parameters": {
+                "limite_oferta": "5000000",
+                "prazo_registro": "30"
+              }
+            },
+            {
+              "obligation": {
+                "action": "cobrar_taxa_saida",
+                "applies_if": "always",
+                "domain": "protecao_cliente",
+                "evidence": "filing",
+                "id": "cvm.taxa-saida",
+                "kind": "must_not",
+                "subject": "credor_autorizado",
+                "text": "Exit fees.",
+                "tier": "executable"
+              },
+              "parameters": {}
+            }
+          ],
+          "as_of": "2027-02-01T12:14:00Z",
+          "at": "2027-02-15T12:00:00Z",
+          "final": false,
+          "set_aside": [],
+          "snapshot_digest": "sha256:3e480fd951b4d0b9e38572d1e8ec14a83962db7e9b8940927d0553c79359026c",
+          "undetermined": [
+            {
+              "missing": [
+                "carteira_credito"
+              ],
+              "obligation_id": "cvm.aviso-cliente"
+            },
+            {
+              "missing": [
+                "carteira_credito",
+                "patrimonio_liquido"
+              ],
+              "obligation_id": "cvm.perfil-cliente"
+            }
+          ]
+        },
+        "query": {
+          "activities": [
+            "oferta_publica"
+          ],
+          "at": "2027-02-15T12:00:00Z",
+          "attrs": {},
+          "class": "credor_autorizado"
+        }
+      },
+      {
+        "answer": {
+          "applicable": [
+            {
+              "obligation": {
+                "action": "compartilhar_dados_sem_consentimento",
+                "applies_if": "always",
+                "domain": "privacidade",
+                "evidence": "log",
+                "id": "cn.sigilo",
+                "kind": "must_not",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution does not pass a customer's personal data to a third party without the customer's consent.",
+                "tier": "executable"
+              },
+              "parameters": {}
+            },
+            {
+              "obligation": {
+                "action": "manter_politica_conduta",
+                "applies_if": {
+                  "not": {
+                    "activity": "distribuicao_propria"
+                  }
+                },
+                "domain": "governanca",
+                "evidence": "control",
+                "id": "cvm.politica-conduta",
+                "kind": "must_implement",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution keeps a written code of conduct adequate to its business.",
+                "tier": "principle"
+              },
+              "parameters": {}
+            },
+            {
+              "obligation": {
+                "action": "cobrar_taxa_saida",
+                "applies_if": "always",
+                "domain": "protecao_cliente",
+                "evidence": "filing",
+                "id": "cvm.taxa-saida",
+                "kind": "must_not",
+                "subject": "credor_autorizado",
+                "text": "Exit fees.",
+                "tier": "executable"
+              },
+              "parameters": {}
+            }
+          ],
+          "as_of": "2027-02-01T12:14:00Z",
+          "at": "2027-02-15T12:00:00Z",
+          "final": false,
+          "set_aside": [],
+          "snapshot_digest": "sha256:3e480fd951b4d0b9e38572d1e8ec14a83962db7e9b8940927d0553c79359026c",
+          "undetermined": [
+            {
+              "missing": [
+                "carteira_credito"
+              ],
+              "obligation_id": "cvm.aviso-cliente"
+            },
+            {
+              "missing": [
+                "carteira_credito",
+                "patrimonio_liquido"
+              ],
+              "obligation_id": "cvm.perfil-cliente"
+            },
+            {
+              "missing": [
+                "carteira_credito"
+              ],
+              "obligation_id": "cvm.registro-oferta"
+            }
+          ]
+        },
+        "query": {
+          "activities": [],
+          "at": "2027-02-15T12:00:00Z",
+          "attrs": {},
+          "class": "credor_autorizado"
+        }
+      },
+      {
+        "answer": {
+          "applicable": [
+            {
+              "obligation": {
+                "action": "compartilhar_dados_sem_consentimento",
+                "applies_if": "always",
+                "domain": "privacidade",
+                "evidence": "log",
+                "id": "cn.sigilo",
+                "kind": "must_not",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution does not pass a customer's personal data to a third party without the customer's consent.",
+                "tier": "executable"
+              },
+              "parameters": {}
+            },
+            {
+              "obligation": {
+                "action": "manter_politica_conduta",
+                "applies_if": {
+                  "not": {
+                    "activity": "distribuicao_propria"
+                  }
+                },
+                "domain": "governanca",
+                "evidence": "control",
+                "id": "cvm.politica-conduta",
+                "kind": "must_implement",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution keeps a written code of conduct adequate to its business.",
+                "tier": "principle"
+              },
+              "parameters": {}
+            },
+            {
+              "obligation": {
+                "action": "cobrar_taxa_saida",
+                "applies_if": "always",
+                "domain": "protecao_cliente",
+                "evidence": "filing",
+                "id": "cvm.taxa-saida",
+                "kind": "must_not",
+                "subject": "credor_autorizado",
+                "text": "Exit fees.",
+                "tier": "executable"
+              },
+              "parameters": {}
+            }
+          ],
+          "as_of": "2027-02-01T12:14:00Z",
+          "at": "2027-02-15T12:00:00Z",
+          "final": false,
+          "set_aside": [],
+          "snapshot_digest": "sha256:3e480fd951b4d0b9e38572d1e8ec14a83962db7e9b8940927d0553c79359026c",
+          "undetermined": []
+        },
+        "query": {
+          "activities": [],
+          "at": "2027-02-15T12:00:00Z",
+          "attrs": {
+            "carteira_credito": "1000"
+          },
+          "class": "credor_autorizado"
+        }
+      },
+      {
+        "answer": {
+          "applicable": [
+            {
+              "obligation": {
+                "action": "compartilhar_dados_sem_consentimento",
+                "applies_if": "always",
+                "domain": "privacidade",
+                "evidence": "log",
+                "id": "cn.sigilo",
+                "kind": "must_not",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution does not pass a customer's personal data to a third party without the customer's consent.",
+                "tier": "executable"
+              },
+              "parameters": {}
+            },
+            {
+              "obligation": {
+                "action": "avisar_cliente_por_escrito",
+                "applies_if": {
+                  "not": {
+                    "attr": "carteira_credito",
+                    "op": "<",
+                    "value": "100000"
+                  }
+                },
+                "domain": "protecao_cliente",
+                "evidence": "record",
+                "id": "cvm.aviso-cliente",
+                "kind": "must_do",
+                "subject": "credor_autorizado",
+                "text": "A lender whose portfolio is not below 100 000 reais notifies customers of changes in terms.",
+                "tier": "executable"
+              },
+              "parameters": {}
+            },
+            {
+              "obligation": {
+                "action": "cobrar_taxa_saida",
+                "applies_if": "always",
+                "domain": "protecao_cliente",
+                "evidence": "filing",
+                "id": "cvm.taxa-saida",
+                "kind": "must_not",
+                "subject": "credor_autorizado",
+                "text": "Exit fees.",
+                "tier": "executable"
+              },
+              "parameters": {}
+            }
+          ],
+          "as_of": "2027-02-01T12:14:00Z",
+          "at": "2027-02-15T12:00:00Z",
+          "final": false,
+          "set_aside": [],
+          "snapshot_digest": "sha256:3e480fd951b4d0b9e38572d1e8ec14a83962db7e9b8940927d0553c79359026c",
+          "undetermined": []
+        },
+        "query": {
+          "activities": [
+            "distribuicao_propria"
+          ],
+          "at": "2027-02-15T12:00:00Z",
+          "attrs": {
+            "carteira_credito": "200000"
+          },
+          "class": "credor_autorizado"
+        }
+      },
+      {
+        "answer": {
+          "applicable": [
+            {
+              "obligation": {
+                "action": "compartilhar_dados_sem_consentimento",
+                "applies_if": "always",
+                "domain": "privacidade",
+                "evidence": "log",
+                "id": "cn.sigilo",
+                "kind": "must_not",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution does not pass a customer's personal data to a third party without the customer's consent.",
+                "tier": "executable"
+              },
+              "parameters": {}
+            },
+            {
+              "obligation": {
+                "action": "manter_politica_conduta",
+                "applies_if": {
+                  "not": {
+                    "activity": "distribuicao_propria"
+                  }
+                },
+                "domain": "governanca",
+                "evidence": "control",
+                "id": "cvm.politica-conduta",
+                "kind": "must_implement",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution keeps a written code of conduct adequate to its business.",
+                "tier": "principle"
+              },
+              "parameters": {}
+            }
+          ],
+          "as_of": "2027-02-01T12:14:00Z",
+          "at": "2027-02-15T12:00:00Z",
+          "final": false,
+          "set_aside": [],
+          "snapshot_digest": "sha256:3e480fd951b4d0b9e38572d1e8ec14a83962db7e9b8940927d0553c79359026c",
+          "undetermined": []
+        },
+        "query": {
+          "activities": [],
+          "at": "2027-02-15T12:00:00Z",
+          "attrs": {},
+          "class": "instituicao_financeira"
+        }
+      }
+    ],
+    "snapshots": [
+      {
+        "at": "2027-02-15T12:00:00Z",
+        "snapshot": {
+          "at": "2027-02-15T12:00:00Z",
+          "classes": {
+            "credor.digital": {
+              "act": "TEST-CVM-RES-7-2027",
+              "object": {
+                "id": "credor.digital",
+                "label": "Credor digital",
+                "parent": "credor_autorizado",
+                "text": "A lender operating only online."
+              },
+              "owner": "TEST-CVM"
+            },
+            "credor_autorizado": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "credor_autorizado",
+                "label": "Credor autorizado",
+                "parent": "instituicao_financeira",
+                "text": "An institution authorized to lend."
+              },
+              "owner": "TEST-CN"
+            },
+            "credor_rural": {
+              "act": "TEST-CVM-RES-8-2027",
+              "object": {
+                "id": "credor_rural",
+                "label": "Credor rural",
+                "text": "A lender to farmers, outside the regulator's lender rules."
+              },
+              "owner": "TEST-CVM"
+            },
+            "instituicao_financeira": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "instituicao_financeira",
+                "label": "Instituição financeira",
+                "text": "Any institution the regulator authorizes to operate."
+              },
+              "owner": "TEST-CN"
+            }
+          },
+          "digest": "sha256:3e480fd951b4d0b9e38572d1e8ec14a83962db7e9b8940927d0553c79359026c",
+          "entrenched": [],
+          "excepted": {},
+          "lapsed": [],
+          "obligations": {
+            "cn.sigilo": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "action": "compartilhar_dados_sem_consentimento",
+                "applies_if": "always",
+                "domain": "privacidade",
+                "evidence": "log",
+                "id": "cn.sigilo",
+                "kind": "must_not",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution does not pass a customer's personal data to a third party without the customer's consent.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CN"
+            },
+            "cvm.aviso-cliente": {
+              "act": "TEST-CVM-RES-3-2027",
+              "object": {
+                "action": "avisar_cliente_por_escrito",
+                "applies_if": {
+                  "not": {
+                    "attr": "carteira_credito",
+                    "op": "<",
+                    "value": "100000"
+                  }
+                },
+                "domain": "protecao_cliente",
+                "evidence": "record",
+                "id": "cvm.aviso-cliente",
+                "kind": "must_do",
+                "subject": "credor_autorizado",
+                "text": "A lender whose portfolio is not below 100 000 reais notifies customers of changes in terms.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CVM"
+            },
+            "cvm.perfil-cliente": {
+              "act": "TEST-CVM-RES-5-2027",
+              "object": {
+                "action": "avaliar_perfil",
+                "applies_if": {
+                  "any": [
+                    {
+                      "attr": "carteira_credito",
+                      "op": ">=",
+                      "value": "1000000"
+                    },
+                    {
+                      "all": [
+                        {
+                          "activity": "oferta_publica"
+                        },
+                        {
+                          "attr": "patrimonio_liquido",
+                          "op": ">=",
+                          "value": "500000"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "domain": "protecao_cliente",
+                "evidence": "record",
+                "id": "cvm.perfil-cliente",
+                "kind": "must_do",
+                "subject": "credor_autorizado",
+                "text": "A lender assesses suitability when its portfolio is large, or when it offers to the public to wealthy customers.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CVM"
+            },
+            "cvm.politica-conduta": {
+              "act": "TEST-CVM-RES-8-2027",
+              "object": {
+                "action": "manter_politica_conduta",
+                "applies_if": {
+                  "not": {
+                    "activity": "distribuicao_propria"
+                  }
+                },
+                "domain": "governanca",
+                "evidence": "control",
+                "id": "cvm.politica-conduta",
+                "kind": "must_implement",
+                "subject": "instituicao_financeira",
+                "text": "A financial institution keeps a written code of conduct adequate to its business.",
+                "tier": "principle"
+              },
+              "owner": "TEST-CVM"
+            },
+            "cvm.registro-oferta": {
+              "act": "TEST-CVM-RES-5-2027",
+              "object": {
+                "action": "registrar_oferta",
+                "applies_if": {
+                  "any": [
+                    {
+                      "activity": "oferta_publica"
+                    },
+                    {
+                      "attr": "carteira_credito",
+                      "op": ">=",
+                      "param": "limite_oferta"
+                    }
+                  ]
+                },
+                "deadline": {
+                  "within_days": "prazo_registro"
+                },
+                "domain": "autorizacao",
+                "evidence": "record",
+                "id": "cvm.registro-oferta",
+                "kind": "must_do",
+                "subject": "credor_autorizado",
+                "text": "A lender registers its offerings when it offers to the public or its portfolio reaches the limit.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CVM"
+            },
+            "cvm.taxa-saida": {
+              "act": "TEST-CVM-RES-4-2027",
+              "object": {
+                "action": "cobrar_taxa_saida",
+                "applies_if": "always",
+                "domain": "protecao_cliente",
+                "evidence": "filing",
+                "id": "cvm.taxa-saida",
+                "kind": "must_not",
+                "subject": "credor_autorizado",
+                "text": "Exit fees.",
+                "tier": "executable"
+              },
+              "owner": "TEST-CVM"
+            }
+          },
+          "parameters": {
+            "limite_custodia": {
+              "act": "TEST-BCB-RES-3-2027",
+              "object": {
+                "domain": "capital",
+                "id": "limite_custodia",
+                "kind": "amount",
+                "text": "The custody limit.",
+                "unit": "BRL",
+                "value": "800000"
+              },
+              "owner": "TEST-BCB"
+            },
+            "limite_oferta": {
+              "act": "TEST-CVM-RES-1-2027",
+              "object": {
+                "domain": "autorizacao",
+                "id": "limite_oferta",
+                "kind": "amount",
+                "text": "The portfolio from which every lender registers its offerings.",
+                "unit": "BRL",
+                "value": "5000000"
+              },
+              "owner": "TEST-CVM"
+            },
+            "moedas_aceitas": {
+              "act": "TEST-BCB-RES-4-2027",
+              "object": {
+                "domain": "custodia",
+                "id": "moedas_aceitas",
+                "kind": "set",
+                "text": "Currencies a custodian may hold.",
+                "unit": "currency",
+                "value": [
+                  "CHF"
+                ]
+              },
+              "owner": "TEST-BCB"
+            },
+            "prazo_registro": {
+              "act": "TEST-CVM-RES-5-2027",
+              "object": {
+                "domain": "prazos",
+                "id": "prazo_registro",
+                "kind": "days",
+                "text": "Days to register an offering.",
+                "unit": "days",
+                "value": "30"
+              },
+              "owner": "TEST-CVM"
+            }
+          },
+          "purposes_due": [],
+          "terms": {
+            "avaliar_perfil": {
+              "act": "TEST-CVM-RES-5-2027",
+              "object": {
+                "id": "avaliar_perfil",
+                "kind": "action",
+                "label": "Avaliar perfil",
+                "text": "Assessing whether a product suits the customer."
+              },
+              "owner": "TEST-CVM"
+            },
+            "avisar_cliente": {
+              "act": "TEST-CVM-RES-2-2027",
+              "object": {
+                "id": "avisar_cliente",
+                "kind": "action",
+                "label": "Avisar cliente",
+                "text": "Notifying customers of changes in terms."
+              },
+              "owner": "TEST-CVM"
+            },
+            "avisar_cliente_por_escrito": {
+              "act": "TEST-CVM-RES-3-2027",
+              "object": {
+                "id": "avisar_cliente_por_escrito",
+                "kind": "action",
+                "label": "Avisar cliente por escrito",
+                "text": "Notifying customers of changes in terms, in writing."
+              },
+              "owner": "TEST-CVM"
+            },
+            "carteira_credito": {
+              "act": "TEST-CVM-RES-1-2027",
+              "object": {
+                "id": "carteira_credito",
+                "kind": "attribute",
+                "label": "Carteira de crédito",
+                "text": "The institution's outstanding credit portfolio, in reais.",
+                "unit": "BRL"
+              },
+              "owner": "TEST-CVM"
+            },
+            "cobrar_taxa_saida": {
+              "act": "TEST-CVM-RES-3-2027",
+              "object": {
+                "id": "cobrar_taxa_saida",
+                "kind": "action",
+                "label": "Cobrar taxa de saída",
+                "text": "Charging a fee when a customer leaves."
+              },
+              "owner": "TEST-CVM"
+            },
+            "compartilhar_dados_sem_consentimento": {
+              "act": "TEST-CN-LEI-1-2027",
+              "object": {
+                "id": "compartilhar_dados_sem_consentimento",
+                "kind": "action",
+                "label": "Compartilhar dados sem consentimento",
+                "text": "Passing a customer's personal data to a third party without the customer's consent."
+              },
+              "owner": "TEST-CN"
+            },
+            "distribuicao_propria": {
+              "act": "TEST-CVM-RES-2-2027",
+              "object": {
+                "id": "distribuicao_propria",
+                "kind": "activity",
+                "label": "Distribuição própria",
+                "text": "Distributing only the institution's own securities."
+              },
+              "owner": "TEST-CVM"
+            },
+            "manter_politica_conduta": {
+              "act": "TEST-CVM-RES-1-2027",
+              "object": {
+                "id": "manter_politica_conduta",
+                "kind": "action",
+                "label": "Manter código de conduta",
+                "text": "Keeping a code of conduct."
+              },
+              "owner": "TEST-CVM"
+            },
+            "oferta_publica": {
+              "act": "TEST-CVM-RES-1-2027",
+              "object": {
+                "id": "oferta_publica",
+                "kind": "activity",
+                "label": "Oferta pública",
+                "text": "Offering securities to the public."
+              },
+              "owner": "TEST-CVM"
+            },
+            "patrimonio_liquido": {
+              "act": "TEST-CVM-RES-5-2027",
+              "object": {
+                "id": "patrimonio_liquido",
+                "kind": "attribute",
+                "label": "Patrimônio líquido",
+                "text": "The customer's net worth, in reais.",
+                "unit": "BRL"
+              },
+              "owner": "TEST-CVM"
+            },
+            "registrar_oferta": {
+              "act": "TEST-CVM-RES-6-2027",
+              "object": {
+                "id": "registrar_oferta",
+                "kind": "action",
+                "label": "Registrar oferta",
+                "text": "Registering an offering with the regulator, and keeping the registration current."
+              },
+              "owner": "TEST-CVM"
+            }
+          }
+        }
+      }
+    ]
+  },
+  "network": "rp:vectors"
+}
